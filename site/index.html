@@ -211,7 +211,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <tr><td><code>-t:land</code></td><td>A minus sign excludes</td></tr>
   </table>
   <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main, <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
-  <p class="note">Card data and pictures come from the public repositories of the Revolution and MSEM formats, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a> and <a href="https://github.com/cajunwritescode/MSEM" target="_blank" rel="noopener">cajunwritescode/MSEM</a>. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
+  <p class="note">Card data and pictures come from the public repositories of the Revolution and MSEM formats, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a> and <a href="https://github.com/cajunwritescode/MSEM" target="_blank" rel="noopener">cajunwritescode/MSEM</a>, and from designers' own set hubs. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
   <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
 </dialog>
 <dialog id="sync-dlg">
@@ -296,7 +296,7 @@ function hue(id) { let n = 0; for (const ch of id) n = (n * 31 + ch.charCodeAt(0
 /* ---------- pictures ----------
    Pictures are not stored here. Each set records the folder its pictures live in (sets.json "base"),
    usually the format's own public repo pinned to the imported commit; a card records its file name. */
-function picURL(x, c) { const s = SETS[c.src + "_" + c.set]; return s && s.base && x.img ? s.base + x.img : ""; }
+function picURL(x, c) { const s = SETS[c.src + "_" + c.set]; return s && s.base && x.img ? s.base + encodeURIComponent(x.img) : ""; }
 const WIDE = new Set();           // pictures found to be sideways (split cards and the like)
 const isWide = (x, c) => WIDE.has(picURL(x, c)) || c.layout === "split";
 function pictureOf(x, c, alt) {

@@ -1068,5 +1068,15 @@
   "setSize": 370,
   "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MSY/",
   "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "alexdodgerz_ADC": {
+  "src": "alexdodgerz",
+  "srcName": "AlexDodgerZ set hub",
+  "code": "ADC",
+  "name": "Another Day in Cirrusea",
+  "released": "",
+  "setSize": 276,
+  "base": "https://raw.githubusercontent.com/AlexDodgerZ/AlexDodgerZ.github.io/c83bada1fa380a0c1a324fc5411780db2f343a1a/sets/ADC-files/img/",
+  "credit": "https://alexdodgerz.github.io/sets/ADC"
  }
 }

@@ -54,16 +54,33 @@ python3 tools/import_set.py --source msem --repo ../msem --set MS1 --originals-o
 - `--originals-only` keeps only cards that no expert, bundle or champions set contains.
 - `--shared-with rev` is for Blood Like Rivers and Monsters of Chikyu, which both formats have: the Revolution card is kept and marked `also: ["msem"]`.
 
+### Set hubs
+
+Many designers publish sets on a GitHub Pages "set hub" built from the `magictheegg/mse-hub` template, for example
+`https://alexdodgerz.github.io/`. The web pages load their cards with scripts, but the hub's repo holds the data in a fixed
+layout: `lists/all-sets.json`, `sets/<CODE>-files/<CODE>.json` and `sets/<CODE>-files/img/`. A hub at `<owner>.github.io`
+lives in the repo `<owner>/<owner>.github.io`, so a hub's home page address is enough to find every set on it.
+
+```sh
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/<owner>/<owner>.github.io hub
+git -C hub sparse-checkout set --no-cone /lists/ '/sets/*/*.json' && git -C hub checkout
+python3 tools/import_hub.py --repo ../hub --github <owner>/<owner>.github.io            # every set on the hub
+python3 tools/import_hub.py --repo ../hub --github <owner>/<owner>.github.io --set ADC  # chosen sets
+```
+
+Each hub becomes its own source (`cards-<owner>.json`). Tokens are skipped.
+
 ## What is imported
 
 | Format | Sets | Cards |
 | --- | --- | --- |
 | Revolution | the 24 expansion sets | 6,704 |
 | MSEM | 75 regular sets and the new cards from 8 Masters sets | 16,639 |
+| AlexDodgerZ set hub | Another Day in Cirrusea (ADC) | 276 |
 
 Not imported: Revolution's Planechase and Renegades sets; MSEM's Champions, Secret Lair, Mana Pool and other promo sets.
 
 ## Credit
 
-Card data and pictures belong to the Revolution format's designers and artists, who are named on each card in the site.
+Card data and pictures belong to each format's and each set's designers and artists, who are named on each card in the site.
 This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.
