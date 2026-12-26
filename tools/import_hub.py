@@ -128,6 +128,11 @@ def main():
                     rec["img"] = hit
                 else:
                     no_img.append(rec["name"])
+            # Hubs store sideways cards (split cards, battles) turned inside an upright picture. Older set files have no flag for it.
+            if c.get("rotated") is True or (c.get("rotated") is None and "split" in shape):
+                rec["turn"] = 1
+                if two and rec["faces"][0].get("img"):
+                    rec["faces"][0]["turn"] = 1
             cards.append(rec)
 
         for old in [i for i, c in pool.items() if c["set"] == code]:

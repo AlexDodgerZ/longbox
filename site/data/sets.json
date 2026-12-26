@@ -1308,5 +1308,145 @@
   "setSize": 259,
   "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/WAS-files/img/",
   "credit": "https://magictheegg.github.io/sets/WAS"
+ },
+ "dnazangy_BRE": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "BRE",
+  "name": "Kaldheim: Bretagard’s Revival",
+  "released": "",
+  "setSize": 275,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/BRE-files/img/",
+  "credit": "https://dnazangy.github.io/sets/BRE"
+ },
+ "dnazangy_HOD": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "HOD",
+  "name": "Houses of Dewold",
+  "released": "",
+  "setSize": 339,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/HOD-files/img/",
+  "credit": "https://dnazangy.github.io/sets/HOD"
+ },
+ "dnazangy_HTS": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "HTS",
+  "name": "Hatsuniji: We Stare Through the Window, Together, Holding Hands",
+  "released": "",
+  "setSize": 294,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/HTS-files/img/",
+  "credit": "https://dnazangy.github.io/sets/HTS"
+ },
+ "dnazangy_HYD": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "HYD",
+  "name": "Hudrain: Unyielding",
+  "released": "",
+  "setSize": 281,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/HYD-files/img/",
+  "credit": "https://dnazangy.github.io/sets/HYD"
+ },
+ "dnazangy_MSK": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "MSK",
+  "name": "Myths, Masks, and Minutes Spent Apart",
+  "released": "",
+  "setSize": 286,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/MSK-files/img/",
+  "credit": "https://dnazangy.github.io/sets/MSK"
+ },
+ "dnazangy_ORC": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "ORC",
+  "name": "An Oddness in the River Cities",
+  "released": "",
+  "setSize": 292,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/ORC-files/img/",
+  "credit": "https://dnazangy.github.io/sets/ORC"
+ },
+ "dnazangy_RAR": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "RAR",
+  "name": "Ravnica: Resurgence",
+  "released": "",
+  "setSize": 278,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/RAR-files/img/",
+  "credit": "https://dnazangy.github.io/sets/RAR"
+ },
+ "dnazangy_SPX": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "SPX",
+  "name": "Splendor of Excelsior",
+  "released": "",
+  "setSize": 300,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/SPX-files/img/",
+  "credit": "https://dnazangy.github.io/sets/SPX"
+ },
+ "dnazangy_TBC": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "TBC",
+  "name": "Nemyria: The Beautiful Collapse",
+  "released": "",
+  "setSize": 276,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/TBC-files/img/",
+  "credit": "https://dnazangy.github.io/sets/TBC"
+ },
+ "dnazangy_TBP": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "TBP",
+  "name": "Tairngire: Broken Promises",
+  "released": "",
+  "setSize": 288,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/TBP-files/img/",
+  "credit": "https://dnazangy.github.io/sets/TBP"
+ },
+ "dnazangy_TEL": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "TEL",
+  "name": "Theros the Elekteid",
+  "released": "",
+  "setSize": 299,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/TEL-files/img/",
+  "credit": "https://dnazangy.github.io/sets/TEL"
+ },
+ "dnazangy_TOH": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "TOH",
+  "name": "Tacheen: The Open Horizon",
+  "released": "",
+  "setSize": 292,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/TOH-files/img/",
+  "credit": "https://dnazangy.github.io/sets/TOH"
+ },
+ "dnazangy_TRO": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "TRO",
+  "name": "Trovsko",
+  "released": "",
+  "setSize": 308,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/TRO-files/img/",
+  "credit": "https://dnazangy.github.io/sets/TRO"
+ },
+ "dnazangy_ZNU": {
+  "src": "dnazangy",
+  "srcName": "Zangy set hub",
+  "code": "ZNU",
+  "name": "Zendikar Unleashed",
+  "released": "",
+  "setSize": 316,
+  "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/ZNU-files/img/",
+  "credit": "https://dnazangy.github.io/sets/ZNU"
  }
 }
