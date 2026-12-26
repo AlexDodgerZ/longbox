@@ -1,0 +1,242 @@
+{
+ "rev_VST": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "VST",
+  "name": "Vastuum",
+  "released": "2021-04-05",
+  "setSize": 256,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/VST/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_SRC": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "SRC",
+  "name": "Secrets of the River City",
+  "released": "2021-04-06",
+  "setSize": 259,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/SRC/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_MON": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "MON",
+  "name": "Monsters of Chikyu",
+  "released": "2021-04-07",
+  "setSize": 262,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/MON/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_KUT": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "KUT",
+  "name": "Kuutalya",
+  "released": "2021-04-08",
+  "setSize": 277,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/KUT/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_GQC": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "GQC",
+  "name": "Ghariv: the Quaking City",
+  "released": "2021-04-09",
+  "setSize": 259,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/GQC/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_SVG": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "SVG",
+  "name": "Svergard",
+  "released": "2021-04-10",
+  "setSize": 205,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/SVG/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_VRD": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "VRD",
+  "name": "Viridian's Last Mission",
+  "released": "2021-09-01",
+  "setSize": 276,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/VRD/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_KRS": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "KRS",
+  "name": "Karsus",
+  "released": "2022-01-01",
+  "setSize": 274,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/KRS/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_KSV": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "KSV",
+  "name": "Karslav",
+  "released": "2022-05-01",
+  "setSize": 263,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/KSV/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_BLR": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "BLR",
+  "name": "Blood Like Rivers",
+  "released": "2022-09-01",
+  "setSize": 280,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/BLR/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_DOV": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "DOV",
+  "name": "Duelists of Vereaux",
+  "released": "2023-01-01",
+  "setSize": 296,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/DOV/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_POP": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "POP",
+  "name": "Hyperpop",
+  "released": "2023-05-01",
+  "setSize": 278,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/POP/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_TRX": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "TRX",
+  "name": "Theros: Age of Trax",
+  "released": "2023-09-01",
+  "setSize": 305,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/TRX/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_OLD": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "OLD",
+  "name": "Awakening in Oldun",
+  "released": "2024-01-01",
+  "setSize": 282,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/OLD/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_CYB": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "CYB",
+  "name": "Cybaros",
+  "released": "2024-05-01",
+  "setSize": 298,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/CYB/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_CNY": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "CNY",
+  "name": "Cliques of Nylin",
+  "released": "2024-09-01",
+  "setSize": 266,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/CNY/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_CCR": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "CCR",
+  "name": "Chikyu: Chaos Rains",
+  "released": "2025-01-01",
+  "setSize": 281,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/CCR/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_ERR": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "ERR",
+  "name": "Errors in the Weft",
+  "released": "2025-05-01",
+  "setSize": 283,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/ERR/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_KDT": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "KDT",
+  "name": "Kitsuo: Dusk of Time",
+  "released": "2025-05-01",
+  "setSize": 300,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/KDT/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_TWI": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "TWI",
+  "name": "Exalts of Twiltrie",
+  "released": "2025-09-01",
+  "setSize": 313,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/TWI/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_SOL": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "SOL",
+  "name": "Solastere",
+  "released": "2026-01-01",
+  "setSize": 320,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/SOL/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_IWH": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "IWH",
+  "name": "Innistrad: Witching Hour",
+  "released": "2026-05-01",
+  "setSize": 312,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/IWH/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_VLR": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "VLR",
+  "name": "Valir: The Banished Isle",
+  "released": "2026-05-01",
+  "setSize": 277,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/VLR/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "rev_SGP": {
+  "src": "rev",
+  "srcName": "Revolution",
+  "code": "SGP",
+  "name": "Stirrings in Goldport",
+  "released": "2026-09-01",
+  "setSize": 282,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/SGP/",
+  "credit": "https://github.com/cajunwritescode/Revolution"
+ }
+}

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longbox</title>
+<meta name="description" content="A personal cube manager for custom Magic cards: one card pool, many cube lists.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Plan: a card long box. Board-grey shell, paper panel, divider tabs across the top (Pool first, one per cube). One viridian accent; card colors are semantic. */
+:root{--bg:#e2e0d7;--panel:#f6f5f0;--ink:#1d2321;--muted:#616a66;--line:#c8c7bb;--tab:#d3d0c3;--accent:#0d6b5a;--accent-ink:#fff;--warn:#9a3d0c;
+--w:#efe6c2;--u:#b9d5ec;--b:#c3bcc8;--r:#f0baa8;--g:#badab3;--m:#e7d189;--c:#d8dadb;--l:#dcc7aa;
+--display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;--body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#111516;--panel:#1b2123;--ink:#e6e9e4;--muted:#98a19c;--line:#323b3d;--tab:#242c2e;--accent:#58c7ad;--accent-ink:#06231d;--warn:#f0a070;
+--w:#5f593d;--u:#2f4e6a;--b:#48424e;--r:#6d3c30;--g:#36573b;--m:#6c5c27;--c:#484d51;--l:#5c4c37}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111516;--panel:#1b2123;--ink:#e6e9e4;--muted:#98a19c;--line:#323b3d;--tab:#242c2e;--accent:#58c7ad;--accent-ink:#06231d;--warn:#f0a070;
+--w:#5f593d;--u:#2f4e6a;--b:#48424e;--r:#6d3c30;--g:#36573b;--m:#6c5c27;--c:#484d51;--l:#5c4c37}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.4 var(--body);display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:5px 10px;font-weight:600}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.danger{color:var(--warn);border-color:var(--warn)}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:16px;padding:10px 16px 8px;flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:8px}
+.brand h1{font:800 22px/1 var(--display);letter-spacing:-.02em;margin:0}
+.brand small{color:var(--muted);font-size:13px}
+.search{flex:1 1 320px;display:flex;gap:6px;max-width:720px}
+.search input{flex:1;min-width:0;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.sync{margin-left:auto;color:var(--muted);font-size:13px;display:flex;align-items:center;gap:10px}
+.sync .bad{color:var(--warn);font-weight:600}
+</style>
+<header class="top">
+  <div class="brand"><h1>Longbox</h1><small id="pool-size" class="num"></small></div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search cards, e.g. t:creature c:r mv<=2 o:dash" autocomplete="off" spellcheck="false" aria-label="Search cards">
+    <button class="btn" id="help-btn" type="button" aria-label="Search syntax help">?</button>
+  </div>
+  <div class="sync"><span id="sync" role="status"></span> <button class="btn" id="sync-btn" type="button">Sync and backup</button></div>
+</header>
+
+<style>
+.dividers{display:flex;align-items:flex-end;gap:2px;padding:0 16px;overflow-x:auto;scrollbar-width:thin}
+.tab{flex:0 0 auto;border:0;background:var(--tab);color:var(--ink);padding:7px 22px 6px;font:600 15px/1.2 var(--display);clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 100%,0 100%);border-top:4px solid var(--hue,var(--line));display:flex;gap:8px;align-items:baseline;white-space:nowrap}
+.tab .num{font:400 12px var(--body);color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--panel);padding-top:10px}
+.tab.new{background:transparent;border-top-color:transparent;color:var(--accent);clip-path:none;padding-inline:12px}
+</style>
+<nav class="dividers" id="tabs" role="tablist" aria-label="Pool and cubes"></nav>
+
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;background:var(--panel);border-top:1px solid var(--line)}
+.work{display:grid;grid-template-rows:auto minmax(0,1fr);min-width:0;min-height:0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.bar h2{font:800 20px/1.1 var(--display);margin:0;letter-spacing:-.01em}
+.bar label{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px}
+.bar select{padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.bar .grow{flex:1}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:4px 10px;font-weight:600}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.chips{display:inline-flex;gap:3px}
+.chip{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);font-weight:700;font-size:12px;padding:0;background:var(--k)}
+.chip[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:1px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:flex-end;width:100%}
+.mix{display:flex;height:22px;flex:1 1 260px;min-width:200px;border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+.mix span{background:var(--k);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden}
+.curve{display:flex;gap:3px;align-items:flex-end;height:38px}
+.curve div{width:20px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:10px;color:var(--muted);height:100%}
+.curve i{display:block;width:100%;background:var(--accent);border-radius:2px 2px 0 0;min-height:1px}
+.scroll{overflow:auto;min-height:0;padding:14px 16px 40px}
+.empty{color:var(--muted);padding:32px 8px;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.tile{position:relative;border-radius:9px}
+.tile-img{display:block;width:100%;padding:0;border:0;background:var(--line);border-radius:9px;overflow:hidden;aspect-ratio:375/523}
+.tile-img img{display:block;width:100%;height:100%;object-fit:cover}
+.no-pic{display:flex;align-items:center;justify-content:center;height:100%;padding:10px;text-align:center;font-weight:600;color:var(--muted)}
+.tile.is-sel .tile-img{outline:3px solid var(--accent);outline-offset:2px}
+.tile-acts{position:absolute;left:6px;right:6px;bottom:6px;display:flex;gap:4px;opacity:0;transition:opacity .12s}
+.tile:hover .tile-acts,.tile:focus-within .tile-acts{opacity:1}
+.tile-acts button{flex:1;border:0;border-radius:5px;padding:5px 2px;font-weight:700;font-size:12px;background:var(--ink);color:var(--panel)}
+.tile-acts button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.flag{position:absolute;top:26px;right:-4px;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.3)}
+.flag.maybe{background:var(--ink);color:var(--panel)}
+.cols{display:grid;grid-template-columns:repeat(8,minmax(124px,1fr));gap:6px;align-items:start;min-width:1040px}
+.col{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.col>h3{margin:0;padding:6px 8px;background:var(--k);font:600 14px var(--display);display:flex;justify-content:space-between}
+.col h4{margin:0;padding:4px 8px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:1px solid var(--line)}
+.row{display:flex;width:100%;justify-content:space-between;gap:6px;border:0;border-top:1px solid color-mix(in srgb,var(--line) 55%,transparent);background:color-mix(in srgb,var(--k) 38%,var(--panel));padding:3px 8px;text-align:left;font-size:13px}
+.row>span:first-child{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row>span:last-child{flex:none;white-space:nowrap}
+.row:hover{background:var(--k)}
+.row.is-sel{box-shadow:inset 3px 0 0 var(--accent);font-weight:700}
+.more{margin:16px auto;display:block}
+.ms{display:inline-flex;align-items:center;justify-content:center;min-width:1.35em;height:1.35em;padding:0 .2em;border-radius:1em;font-size:.72em;font-weight:700;background:var(--c);color:var(--ink);vertical-align:.08em;margin:0 .5px;line-height:1}
+.ms-w{background:var(--w)}.ms-u{background:var(--u)}.ms-b{background:var(--b)}.ms-r{background:var(--r)}.ms-g{background:var(--g)}.ms-h{background:var(--m)}
+.detail{border-left:1px solid var(--line);overflow:auto;padding:14px 16px 32px;min-height:0}
+.detail img{display:block;width:100%;max-width:308px;border-radius:13px;aspect-ratio:375/523;background:var(--line)}
+.detail h2{font:800 19px/1.15 var(--display);margin:12px 0 2px;text-wrap:balance;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.detail .type{font-weight:600;margin:0 0 6px}
+.detail p{margin:0 0 6px}
+.detail .flavor{font-style:italic;color:var(--muted);white-space:pre-line}
+.detail .meta{color:var(--muted);font-size:13px;margin-top:8px}
+.detail h3{font:600 13px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:16px 0 6px}
+.mem{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 0}
+.mem span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.keys{color:var(--muted);font-size:13px}
+kbd{font:600 12px var(--body);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--bg)}
+.close-detail{display:none}
+@media (max-width:860px){
+  main{grid-template-columns:minmax(0,1fr)}
+  .detail{position:fixed;inset:0;z-index:5;background:var(--panel);border:0;display:none}
+  body.detail-open .detail{display:block}
+  .close-detail{display:inline-block;margin-bottom:10px}
+}
+</style>
+<main>
+  <section class="work" aria-label="Cards">
+    <div class="bar" id="bar"></div>
+    <div class="scroll" id="scroll"><div id="list"><p class="empty">Loading the card pool…</p></div></div>
+  </section>
+  <aside class="detail" id="detail" aria-label="Selected card"></aside>
+</main>
+
+<style>
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);padding:18px 20px;width:min(480px,calc(100vw - 32px))}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+dialog h2{font:800 20px var(--display);margin:0 0 12px}
+dialog label{display:block;font-weight:600;margin:10px 0 4px}
+dialog input,dialog textarea,dialog select{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+dialog textarea{min-height:180px;resize:vertical}
+dialog .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;flex-wrap:wrap}
+dialog a{color:var(--accent)}
+dialog table{border-collapse:collapse;width:100%;font-size:14px}
+dialog td{padding:3px 8px 3px 0;vertical-align:top}
+dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
+.note{color:var(--muted);font-size:13px;margin:8px 0 0;white-space:pre-line}
+.toast{position:fixed;left:16px;bottom:16px;background:var(--ink);color:var(--panel);padding:8px 14px;border-radius:6px;z-index:20;max-width:min(520px,calc(100vw - 32px))}
+</style>
+<dialog id="cube-dlg">
+  <form id="cube-form">
+    <h2 id="cube-dlg-title">New cube</h2>
+    <label for="cube-name">Name</label>
+    <input id="cube-name" required maxlength="60" autocomplete="off">
+    <label for="cube-size">Target size (cards in the main board)</label>
+    <input id="cube-size" type="number" min="1" max="2000" step="1" value="360">
+    <div class="actions">
+      <button class="btn danger" type="button" id="cube-delete" hidden>Delete cube</button>
+      <span style="flex:1"></span>
+      <button class="btn" type="button" data-close>Cancel</button>
+      <button class="btn primary" type="submit" id="cube-save">Create cube</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="del-dlg">
+  <h2>Delete this cube?</h2>
+  <p id="del-text"></p>
+  <div class="actions"><button class="btn" type="button" data-close>Keep it</button><button class="btn danger" type="button" id="del-yes">Delete cube</button></div>
+</dialog>
+<dialog id="paste-dlg">
+  <form id="paste-form">
+    <h2 id="paste-title">Add a list of cards</h2>
+    <label for="paste-text">Card names, one per line</label>
+    <textarea id="paste-text" spellcheck="false" placeholder="Abandoned Astrolabe&#10;Angel of Dismay&#10;Blind Wyvern (VST)"></textarea>
+    <label for="paste-board">Add to</label>
+    <select id="paste-board"><option value="m">Main board</option><option value="y">Maybe board</option></select>
+    <p class="note" id="paste-note">Only cards already in the pool can be added. Put a set code in brackets after a name if two sets share it.</p>
+    <div class="actions"><button class="btn" type="button" data-close>Close</button><button class="btn primary" type="submit">Add cards</button></div>
+  </form>
+</dialog>
+<dialog id="copy-dlg">
+  <h2>Copy this list</h2>
+  <textarea id="copy-text" readonly aria-label="Card list"></textarea>
+  <div class="actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<dialog id="help-dlg">
+  <h2>Search syntax</h2>
+  <table>
+    <tr><td><code>dash wyvern</code></td><td>Words in the card name</td></tr>
+    <tr><td><code>o:mill</code> <code>o:"draw a card"</code></td><td>Rules text</td></tr>
+    <tr><td><code>t:creature</code> <code>t:hyena</code></td><td>Type line</td></tr>
+    <tr><td><code>c:r</code> <code>c=wu</code> <code>c:m</code> <code>c:c</code></td><td>Colors (has, exactly, multicolor, colorless)</td></tr>
+    <tr><td><code>ci:wu</code></td><td>Color identity fits inside white-blue</td></tr>
+    <tr><td><code>mv&lt;=2</code> <code>pow&gt;=4</code> <code>tou=1</code></td><td>Mana value, power, toughness, loyalty (<code>loy</code>)</td></tr>
+    <tr><td><code>r:rare</code> <code>r&gt;=u</code></td><td>Rarity</td></tr>
+    <tr><td><code>s:vst</code> <code>src:rev</code></td><td>Set, source format</td></tr>
+    <tr><td><code>a:korpi</code> <code>d:reuben</code> <code>ft:starry</code></td><td>Artist, designer, flavor text</td></tr>
+    <tr><td><code>in:"my cube"</code> <code>in:none</code> <code>in:any</code></td><td>Cards in a cube, in no cube, in any cube</td></tr>
+    <tr><td><code>is:dfc</code> <code>is:land</code> <code>is:permanent</code></td><td>Also <code>spell</code>, <code>split</code>, <code>promo</code></td></tr>
+    <tr><td><code>-t:land</code></td><td>A minus sign excludes</td></tr>
+  </table>
+  <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main, <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
+  <p class="note">Card data and pictures come from the Revolution format's public repository, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a>. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
+  <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
+</dialog>
+<dialog id="sync-dlg">
+  <h2>Sync and backup</h2>
+  <p id="sync-state"></p>
+  <form id="token-form">
+    <label for="gh-token">GitHub token for this browser</label>
+    <input id="gh-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+    <p class="note">Make a fine-grained token at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens</a>: access to the longbox repository only, with Contents set to Read and write. The token is kept in this browser and is sent only to GitHub. Without one, anyone opening this page sees your saved lists but their changes stay in their own browser.</p>
+    <div class="actions">
+      <button class="btn danger" type="button" id="token-forget" hidden>Remove token from this browser</button>
+      <span style="flex:1"></span>
+      <button class="btn primary" type="submit">Save token</button>
+    </div>
+  </form>
+  <h2 style="margin-top:18px">Backup</h2>
+  <div class="actions" style="justify-content:flex-start;margin-top:8px">
+    <button class="btn" type="button" id="backup-save">Download a backup</button>
+    <label class="btn" for="backup-load" style="margin:0">Restore from a backup</label>
+    <input id="backup-load" type="file" accept="application/json,.json" hidden>
+  </div>
+  <div class="actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<div class="toast" id="toast" role="alert" hidden></div>
+
+<script>
+"use strict";
+/* ---------- state ---------- */
+const S = { tab: "pool", q: { pool: "", cube: "" }, chips: [], set: "", sort: "color", target: "", sel: "", board: "m", view: "cols", hideIn: false };
+let CARDS = [], BYID = new Map(), SETS = {};
+const cubes = new Map();          // id -> {id, name, target, created, updated, cards:{cardId:"m"|"y"|""}}
+const graves = new Map();         // id of a deleted cube -> when it was deleted, so the deletion reaches other devices
+let hover = "", VIEW = [], shown = 0, face = 0, viewKey = "";
+const warned = new Set();
+const PAGE = 240;
+const CATS = [["W", "White", "w"], ["U", "Blue", "u"], ["B", "Black", "b"], ["R", "Red", "r"], ["G", "Green", "g"], ["M", "Multicolor", "m"], ["C", "Colorless", "c"], ["L", "Land", "l"]];
+const CAT_I = Object.fromEntries(CATS.map((c, i) => [c[0], i]));
+const TYPES = ["Creature", "Planeswalker", "Instant", "Sorcery", "Artifact", "Enchantment", "Battle", "Land"];
+const RARITY = { basic: 0, common: 1, uncommon: 2, rare: 3, mythic: 4, special: 5 };
+
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const k in attrs || {}) {
+    const v = attrs[k];
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k === "data") Object.assign(e.dataset, v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) e.append(kid.nodeType ? kid : document.createTextNode(kid));
+  return e;
+}
+const fold = s => String(s).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/['\u2019]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+function mana(str) {
+  const f = document.createDocumentFragment();
+  const re = /\{([^}]+)\}|([^{]+)/g; let m;
+  while ((m = re.exec(str || ""))) {
+    if (m[1] == null) { f.append(m[2]); continue; }
+    const s = m[1].toUpperCase();
+    const cls = /^[WUBRG]$/.test(s) ? "ms-" + s.toLowerCase() : s.includes("/") ? "ms-h" : "";
+    f.append(h("span", { class: "ms " + cls, text: s }));
+  }
+  return f;
+}
+function toast(msg) {
+  const t = $("#toast"); t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 6000);
+}
+function prefs(save) {
+  try {
+    if (save) localStorage.setItem("longbox-prefs", JSON.stringify({ sort: S.sort, view: S.view, target: S.target, hideIn: S.hideIn }));
+    else Object.assign(S, JSON.parse(localStorage.getItem("longbox-prefs") || "{}"));
+  } catch (e) { /* storage is a convenience only */ }
+}
+function hue(id) { let n = 0; for (const ch of id) n = (n * 31 + ch.charCodeAt(0)) % 360; return `hsl(${n} 55% 48%)`; }
+
+/* ---------- pictures ----------
+   Pictures are not stored here. Each set records the folder its pictures live in (sets.json "base"),
+   usually the format's own public repo pinned to the imported commit; a card records its file name. */
+function picURL(x, c) { const s = SETS[c.src + "_" + c.set]; return s && s.base && x.img ? s.base + x.img : ""; }
+function pictureOf(x, c, alt) {
+  const img = h("img", { src: picURL(x, c), alt: alt || "", loading: "lazy", width: 375, height: 523 });
+  img.addEventListener("error", () => img.replaceWith(h("span", { class: "no-pic", text: x.name || c.name })), { once: true });
+  return img;
+}
+
+/* ---------- card model ---------- */
+function prep(c) {
+  const faces = c.faces || [c];
+  c._n = fold(c.faces ? [c.name, ...faces.map(f => f.name)].join(" ") : c.name);
+  c._o = faces.map(f => f.text || "").join("\n").toLowerCase();
+  c._t = (c.type + " " + faces.map(f => f.type).join(" ")).toLowerCase();
+  c._f = faces.map(f => f.flavor || "").join("\n").toLowerCase();
+  const front = faces[0].type || c.type;
+  c._cat = /\bLand\b/.test(front) ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors;
+  c._tg = TYPES.find(t => new RegExp("\\b" + t + "\\b").test(front)) || "Other";
+  return c;
+}
+function member(cubeId, cardId) {
+  return cubes.get(cubeId)?.cards?.[cardId] || "";
+}
+function cubeIds(cubeId, board) {
+  const cube = cubes.get(cubeId); if (!cube) return [];
+  return Object.keys(cube.cards || {}).filter(id => cube.cards[id] === board);
+}
+const sorters = {
+  color: (a, b) => CAT_I[a._cat] - CAT_I[b._cat] || (a._cat === "M" ? a.colors.localeCompare(b.colors) : 0) || a.mv - b.mv || a.name.localeCompare(b.name),
+  name: (a, b) => a.name.localeCompare(b.name),
+  mv: (a, b) => a.mv - b.mv || a.name.localeCompare(b.name),
+  set: (a, b) => a.set.localeCompare(b.set) || (parseInt(a.num) || 0) - (parseInt(b.num) || 0),
+  rarity: (a, b) => (RARITY[b.rarity] ?? 9) - (RARITY[a.rarity] ?? 9) || a.name.localeCompare(b.name),
+};
+
+/* ---------- search ---------- */
+function cmpNum(a, op, b) {
+  if (Number.isNaN(a) || Number.isNaN(b)) return false;
+  return op === "<" ? a < b : op === "<=" ? a <= b : op === ">" ? a > b : op === ">=" ? a >= b : op === "!=" ? a !== b : a === b;
+}
+const CNAME = { white: "W", blue: "U", black: "B", red: "R", green: "G" };
+function cmpColor(have, op, raw, dflt) {
+  const v = raw.toLowerCase();
+  if (v === "m" || v === "multi" || v === "multicolor") return have.length > 1;
+  let want;
+  if (CNAME[v]) want = CNAME[v]; else if (v === "c" || v === "colorless") want = "";
+  else if (/^[wubrg]+$/.test(v)) want = v.toUpperCase(); else return false;
+  const sub = [...have].every(x => want.includes(x)), sup = [...want].every(x => have.includes(x)), eq = sub && sup;
+  if (op === ":") op = want === "" ? "=" : dflt;
+  return op === "=" ? eq : op === "!=" ? !eq : op === ">=" ? sup : op === "<=" ? sub : op === ">" ? sup && !eq : sub && !eq;
+}
+function rarityOf(v) {
+  v = v.toLowerCase();
+  const k = Object.keys(RARITY).find(r => r === v || r[0] === v || r.startsWith(v));
+  return k ? RARITY[k] : NaN;
+}
+function compile(q) {
+  const tests = [];
+  const re = /(-)?(?:([a-zA-Z]+)(<=|>=|!=|:|=|<|>))?(?:"([^"]*)"?|(\S+))/g; let m;
+  while ((m = re.exec(q))) {
+    const neg = !!m[1], key = (m[2] || "").toLowerCase(), op = m[3] || ":", val = m[4] ?? m[5] ?? "";
+    const lv = val.toLowerCase(), n = parseFloat(val);
+    let t;
+    switch (key) {
+      case "": case "name": case "n": { const f = fold(val); t = c => c._n.includes(f); break; }
+      case "o": case "oracle": case "text": t = c => c._o.includes(lv); break;
+      case "t": case "type": t = c => c._t.includes(lv); break;
+      case "ft": case "flavor": t = c => c._f.includes(lv); break;
+      case "a": case "artist": t = c => (c.artist || "").toLowerCase().includes(lv); break;
+      case "d": case "designer": t = c => (c.designer || "").toLowerCase().includes(lv); break;
+      case "c": case "color": case "colors": t = c => cmpColor(c.colors, op, val, ">="); break;
+      case "ci": case "id": case "identity": t = c => cmpColor(c.ci, op, val, "<="); break;
+      case "mv": case "cmc": t = c => cmpNum(c.mv, op, n); break;
+      case "pow": case "power": t = c => cmpNum(parseFloat(c.pow), op, n); break;
+      case "tou": case "toughness": t = c => cmpNum(parseFloat(c.tou), op, n); break;
+      case "loy": case "loyalty": t = c => cmpNum(parseFloat(c.loy), op, n); break;
+      case "r": case "rarity": { const want = rarityOf(val); t = c => cmpNum(RARITY[c.rarity] ?? NaN, op, want); break; }
+      case "s": case "e": case "set": t = c => c.set.toLowerCase() === lv || (SETS[c.src + "_" + c.set]?.name || "").toLowerCase().includes(lv); break;
+      case "src": case "f": case "format": t = c => c.src === lv || (SETS[c.src + "_" + c.set]?.srcName || "").toLowerCase().includes(lv); break;
+      case "m": case "mana": { const w = lv.replace(/[{}]/g, ""); t = c => (c.cost || "").toLowerCase().replace(/[{}]/g, "").includes(w); break; }
+      case "in": case "cube":
+        t = c => {
+          const ids = [...cubes.keys()].filter(id => member(id, c.id));
+          if (lv === "any") return ids.length > 0;
+          if (lv === "none") return ids.length === 0;
+          return ids.some(id => cubes.get(id).name.toLowerCase().includes(lv));
+        }; break;
+      case "is":
+        t = c => lv === "dfc" ? !!c.faces && c.layout !== "split" : lv === "split" ? c.layout === "split" : lv === "promo" ? !!c.promo
+          : lv === "land" ? c._cat === "L" : lv === "nonland" ? c._cat !== "L" : lv === "multicolor" ? c.colors.length > 1 : lv === "colorless" ? c.colors.length === 0
+          : lv === "spell" ? /instant|sorcery/.test(c._t) : lv === "permanent" ? !/^(instant|sorcery)/.test(c._t) : false; break;
+      default: { const f = fold(m[0].replace(/^-/, "")); t = c => c._n.includes(f); }
+    }
+    tests.push(neg ? c => !t(c) : t);
+  }
+  return c => tests.every(t => t(c));
+}
+function filtered(cards, q) {
+  const ok = compile(q);
+  return cards.filter(c => ok(c) && (!S.chips.length || S.chips.includes(c._cat)) && (!S.set || c.src + "_" + c.set === S.set));
+}
+
+/* ---------- saving ----------
+   Cube lists are always kept in this browser. With a GitHub token they are also committed to cubes.json on
+   this site's repository (branch "lists"), which is what carries them to other devices. Anyone can read that
+   file; only a browser holding the token can change it. */
+const REPO = "AlexDodgerZ/longbox", BRANCH = "lists", FILE = "cubes.json";
+const API = `https://api.github.com/repos/${REPO}/contents/${FILE}`;
+const KEY = { lists: "longbox-lists", token: "longbox-token" };
+let token = "", remoteSha = "", dirty = false, rev = 0, pushing = false, pushTimer = 0, syncError = "";
+try { token = localStorage.getItem(KEY.token) || ""; } catch (e) { /* no storage: lists last for this visit only */ }
+
+function snapshot() {
+  const out = { v: 1, cubes: {}, gone: Object.fromEntries(graves) };
+  for (const c of cubes.values()) out.cubes[c.id] = { name: c.name, target: c.target, created: c.created, updated: c.updated, cards: c.cards };
+  return out;
+}
+function adopt(data) {
+  cubes.clear(); graves.clear();
+  for (const [id, t] of Object.entries(data?.gone || {})) graves.set(id, Number(t) || 0);
+  for (const [id, c] of Object.entries(data?.cubes || {})) {
+    if (!c || typeof c !== "object") continue;
+    const cards = {};
+    for (const [k, v] of Object.entries(c.cards || {})) if (v === "m" || v === "y" || v === "") cards[k] = v;
+    cubes.set(id, { id, name: String(c.name || "Untitled cube").slice(0, 60), target: Number(c.target) || 360, created: Number(c.created) || 0, updated: Number(c.updated) || 0, cards });
+  }
+}
+function merge(a, b) {                       // per cube, the more recently changed copy wins; a later deletion beats an earlier edit
+  const out = { v: 1, cubes: {}, gone: {} };
+  for (const d of [a, b]) for (const [id, t] of Object.entries(d?.gone || {})) out.gone[id] = Math.max(out.gone[id] || 0, Number(t) || 0);
+  for (const d of [a, b]) for (const [id, c] of Object.entries(d?.cubes || {})) {
+    if ((out.gone[id] || 0) >= (Number(c.updated) || 0)) continue;
+    if (!out.cubes[id] || (Number(c.updated) || 0) > (Number(out.cubes[id].updated) || 0)) out.cubes[id] = c;
+  }
+  for (const id of Object.keys(out.cubes)) delete out.gone[id];
+  return out;
+}
+const same = (a, b) => JSON.stringify(merge(a, {})) === JSON.stringify(merge(b, {}));
+function saveLocal() { try { localStorage.setItem(KEY.lists, JSON.stringify({ data: snapshot(), dirty })); } catch (e) { syncError = "This browser would not save the lists. Download a backup before closing the page."; } }
+function setSync() {
+  const el = $("#sync");
+  const text = syncError || (!token ? "Lists are saved in this browser only" : pushing || dirty ? "Saving to GitHub…" : "Lists saved to GitHub");
+  el.className = syncError ? "bad" : ""; el.textContent = text;
+}
+function changed(cube) {
+  if (cube) cube.updated = Date.now();
+  dirty = true; rev++; saveLocal(); setSync();
+  clearTimeout(pushTimer); if (token) pushTimer = setTimeout(push, 2500);
+}
+function write(cubeId, patch) {
+  const cube = cubes.get(cubeId); if (!cube) return;
+  if (patch.name != null) cube.name = patch.name;
+  if (patch.target != null) cube.target = patch.target;
+  if (patch.cards) Object.assign(cube.cards, patch.cards);
+  changed(cube);
+}
+function setMember(cubeId, cardId, value) {
+  if (!cubes.has(cubeId)) return;
+  if (member(cubeId, cardId) === value) value = "";       // pressing the same board again takes the card out
+  write(cubeId, { cards: { [cardId]: value } });
+  afterMembership();
+}
+const headers = () => Object.assign({ Accept: "application/vnd.github+json" }, token ? { Authorization: "Bearer " + token } : {});
+function fromBase64(b64) { return new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, "")), ch => ch.charCodeAt(0))); }
+function toBase64(text) { let bin = ""; for (const b of new TextEncoder().encode(text)) bin += String.fromCharCode(b); return btoa(bin); }
+async function pull() {                       // the lists as GitHub has them, or null if there are none yet
+  const r = await fetch(`${API}?ref=${BRANCH}`, { headers: headers(), cache: "no-store" });
+  if (r.status === 404) { remoteSha = ""; return null; }
+  if (!r.ok) throw Object.assign(new Error("GitHub answered " + r.status), { status: r.status });
+  const j = await r.json(); remoteSha = j.sha;
+  return JSON.parse(fromBase64(j.content));
+}
+async function push(retried) {
+  if (!token || pushing || !dirty) return;
+  pushing = true; setSync();
+  const mine = rev;
+  try {
+    const body = { message: "Update cube lists", branch: BRANCH, content: toBase64(JSON.stringify(snapshot(), null, 1) + "\n") };
+    if (remoteSha) body.sha = remoteSha;
+    const r = await fetch(API, { method: "PUT", headers: headers(), body: JSON.stringify(body) });
+    if (r.status === 409 || r.status === 422) {          // GitHub has a newer copy: fold it in and try once more
+      if (retried) throw Object.assign(new Error("conflict"), { status: r.status });
+      const theirs = await pull(); adopt(merge(snapshot(), theirs)); saveLocal(); render();
+      pushing = false; return push(true);
+    }
+    if (!r.ok) throw Object.assign(new Error("GitHub answered " + r.status), { status: r.status });
+    remoteSha = (await r.json()).content.sha; syncError = "";
+    if (rev === mine) { dirty = false; saveLocal(); }
+  } catch (e) {
+    syncError = e.status === 401 || e.status === 403 ? "GitHub refused the token. Open Sync and backup to replace it. Lists are safe in this browser."
+      : e.status === 404 ? "GitHub could not find the lists branch. Lists are safe in this browser."
+      : "Could not reach GitHub. Lists are safe in this browser and will be sent on the next change.";
+  } finally {
+    pushing = false; setSync();
+    if (dirty && rev !== mine && !syncError) { clearTimeout(pushTimer); pushTimer = setTimeout(push, 2500); }
+  }
+}
+async function connect() {
+  let local = null;
+  try { local = JSON.parse(localStorage.getItem(KEY.lists) || "null"); } catch (e) { /* start empty */ }
+  if (local && local.data) { adopt(local.data); dirty = !!local.dirty; }
+  if (!cubes.has(S.target)) S.target = [...cubes.keys()][0] || "";
+  setSync(); render();
+  try {
+    const theirs = await pull();
+    if (theirs) {
+      const mine = snapshot(), both = merge(mine, theirs);
+      if (!same(both, mine)) { adopt(both); if (S.tab !== "pool" && !cubes.has(S.tab)) S.tab = "pool"; if (!cubes.has(S.target)) S.target = [...cubes.keys()][0] || ""; render(); }
+      dirty = !same(both, theirs); saveLocal();
+    } else if (cubes.size || graves.size) dirty = true;
+    syncError = "";
+  } catch (e) { if (token) syncError = "Could not reach GitHub. Showing the lists saved in this browser."; }
+  setSync();
+  if (dirty && token) push();
+}
+window.addEventListener("beforeunload", e => { if (token && (dirty || pushing)) { clearTimeout(pushTimer); push(); e.preventDefault(); } });
+
+/* ---------- rendering ---------- */
+function sortedCubes() { return [...cubes.values()].sort((a, b) => a.created - b.created || a.name.localeCompare(b.name)); }
+function activeCube() { return S.tab === "pool" ? S.target : S.tab; }
+function renderTabs() {
+  const nav = $("#tabs"); nav.replaceChildren();
+  nav.append(h("button", { class: "tab", role: "tab", "aria-selected": String(S.tab === "pool"), style: "--hue:var(--accent)", data: { tab: "pool" } }, "Pool", h("span", { class: "num", text: CARDS.length })));
+  for (const c of sortedCubes()) {
+    nav.append(h("button", { class: "tab", role: "tab", "aria-selected": String(S.tab === c.id), style: "--hue:" + hue(c.id), data: { tab: c.id } },
+      c.name, h("span", { class: "num", text: cubeIds(c.id, "m").length + "/" + c.target })));
+  }
+  nav.append(h("button", { class: "tab new", data: { act: "new-cube" } }, "+ New cube"));
+}
+function seg(label, value, options, name) {
+  return h("span", { class: "seg", role: "group", "aria-label": label }, options.map(([v, text]) =>
+    h("button", { type: "button", "aria-pressed": String(v === value), data: { set: name, val: v } }, text)));
+}
+function select(id, value, options, label) {
+  const s = h("select", { id, "aria-label": label }, options.map(([v, text]) => h("option", { value: v, selected: v === value }, text)));
+  return s;
+}
+function chipRow() {
+  return h("span", { class: "chips", role: "group", "aria-label": "Filter by color" }, CATS.map(([k, name, v]) =>
+    h("button", { type: "button", class: "chip", title: name, "aria-label": name, "aria-pressed": String(S.chips.includes(k)), style: `--k:var(--${v})`, data: { chip: k } }, k)));
+}
+const SORTS = [["color", "Color, then mana value"], ["name", "Name"], ["mv", "Mana value"], ["set", "Set and number"], ["rarity", "Rarity"]];
+function renderBar(count) {
+  const bar = $("#bar"); bar.replaceChildren();
+  const setOpts = [["", "All sets"], ...Object.entries(SETS).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([k, s]) => [k, `${s.name} (${s.code})`])];
+  if (S.tab === "pool") {
+    bar.append(h("h2", { text: "Card pool" }), h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
+      select("set-sel", S.set, setOpts, "Set"), h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }));
+    if (cubes.size) {
+      bar.append(h("label", {}, "Adding to", select("target-sel", S.target, sortedCubes().map(c => [c.id, c.name]), "Cube to add cards to")),
+        h("label", {}, h("input", { type: "checkbox", id: "hide-in", checked: S.hideIn }), "Hide cards already in it"));
+    } else {
+      bar.append(h("button", { class: "btn primary", data: { act: "new-cube" } }, "Make your first cube"));
+    }
+    return;
+  }
+  const cube = cubes.get(S.tab); if (!cube) return;
+  const main = cubeIds(cube.id, "m"), maybe = cubeIds(cube.id, "y");
+  bar.append(h("h2", { text: cube.name }),
+    h("span", { class: "num", text: `${main.length} of ${cube.target} main, ${maybe.length} maybe` }),
+    seg("Board", S.board, [["m", "Main"], ["y", "Maybe"]], "board"), seg("View", S.view, [["cols", "Columns"], ["grid", "Images"]], "view"), chipRow(),
+    S.view === "grid" ? h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")) : "", h("span", { class: "grow" }),
+    h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool"),
+    h("button", { class: "btn", data: { act: "paste" } }, "Add a list"),
+    h("button", { class: "btn", data: { act: "copy" } }, "Copy list"),
+    h("button", { class: "btn", data: { act: "edit-cube" } }, "Rename or resize"));
+  const cards = main.map(id => BYID.get(id)).filter(Boolean);
+  if (cards.length) {
+    const by = Object.fromEntries(CATS.map(c => [c[0], 0])); const curve = Array(8).fill(0);
+    for (const c of cards) { by[c._cat]++; if (c._cat !== "L") curve[Math.min(7, Math.round(c.mv))]++; }
+    const top = Math.max(1, ...curve), creatures = cards.filter(c => c._tg === "Creature").length;
+    bar.append(h("div", { class: "stats" },
+      h("div", { class: "mix", role: "img", "aria-label": "Main board by color: " + CATS.map(([k, n]) => `${n} ${by[k]}`).join(", ") },
+        CATS.filter(([k]) => by[k]).map(([k, n, v]) => h("span", { style: `--k:var(--${v});flex:${by[k]}`, title: `${n}: ${by[k]}` }, `${k} ${by[k]}`))),
+      h("div", { class: "curve", role: "img", "aria-label": "Mana curve of nonland cards: " + curve.map((n, i) => `${i === 7 ? "7 or more" : i}: ${n}`).join(", ") },
+        curve.map((n, i) => h("div", {}, String(n), h("i", { style: `height:${Math.round(n / top * 22)}px` }), i === 7 ? "7+" : String(i)))),
+      h("span", { class: "num", style: "color:var(--muted);font-size:13px", text: `${creatures} creatures, ${cards.length - creatures - by.L} other spells, ${by.L} lands` })));
+  }
+}
+function tile(c) {
+  const cube = activeCube(), m = cube ? member(cube, c.id) : "";
+  const t = h("div", { class: "tile" + (S.sel === c.id ? " is-sel" : ""), data: { id: c.id } },
+    h("button", { class: "tile-img", type: "button", "aria-label": c.name, data: { pick: c.id } },
+      c.img ? pictureOf(c, c) : h("span", { class: "no-pic", text: c.name })));
+  if (cube) {
+    t.append(h("div", { class: "tile-acts" },
+      h("button", { type: "button", "aria-pressed": String(m === "m"), data: { put: "m", id: c.id } }, m === "m" ? "In main" : "Main"),
+      h("button", { type: "button", "aria-pressed": String(m === "y"), data: { put: "y", id: c.id } }, m === "y" ? "In maybe" : "Maybe")));
+    if (m && S.tab === "pool") t.append(h("span", { class: "flag" + (m === "y" ? " maybe" : ""), text: m === "m" ? "Main" : "Maybe" }));
+  }
+  return t;
+}
+function renderGrid(cards) {
+  const list = $("#list"); list.replaceChildren();
+  const grid = h("div", { class: "grid" }); list.append(grid);
+  const keep = Math.max(PAGE, renderGrid.keep || 0); shown = 0;
+  const more = h("button", { class: "btn more", type: "button", data: { act: "more" } });
+  const add = () => {
+    grid.append(...cards.slice(shown, shown + PAGE).map(tile)); shown = Math.min(cards.length, shown + PAGE);
+    if (shown < cards.length) { more.textContent = `Show more (${cards.length - shown} left)`; list.append(more); } else more.remove();
+  };
+  renderGrid.add = add; add();
+  while (shown < keep && shown < cards.length) add();
+}
+function renderCols(cards) {
+  const list = $("#list"); list.replaceChildren();
+  const wrap = h("div", { class: "cols" });
+  for (const [k, name, v] of CATS) {
+    const mine = cards.filter(c => c._cat === k).sort((a, b) => a.mv - b.mv || a.name.localeCompare(b.name));
+    const col = h("div", { class: "col", style: `--k:var(--${v})` }, h("h3", {}, name, h("span", { class: "num", text: mine.length })));
+    for (const tg of [...TYPES, "Other"]) {
+      const rows = mine.filter(c => c._tg === tg); if (!rows.length) continue;
+      col.append(h("h4", { text: `${tg} (${rows.length})` }), ...rows.map(c =>
+        h("button", { class: "row" + (S.sel === c.id ? " is-sel" : ""), type: "button", data: { pick: c.id, id: c.id } }, h("span", { text: c.name }), h("span", {}, mana(c.cost)))));
+    }
+    wrap.append(col);
+  }
+  list.append(wrap);
+}
+function renderList() {
+  const list = $("#list");
+  if (!CARDS.length) return;
+  let cards, emptyMsg;
+  if (S.tab === "pool") {
+    cards = filtered(CARDS, S.q.pool);
+    if (S.hideIn && S.target) cards = cards.filter(c => !member(S.target, c.id));
+    emptyMsg = "No cards in the pool match that search.";
+  } else {
+    const ids = cubeIds(S.tab, S.board);
+    const known = ids.map(id => BYID.get(id)).filter(Boolean);
+    cards = filtered(known, S.q.cube);
+    emptyMsg = !ids.length ? (S.board === "m" ? "This cube's main board is empty. Choose Add from pool, or add a list of names." : "Nothing on the maybe board yet.")
+      : "No cards on this board match that search.";
+    if (known.length < ids.length && !warned.has(S.tab + S.board)) { warned.add(S.tab + S.board); toast(`${ids.length - known.length} card(s) in this cube are no longer in the pool and are not shown.`); }
+  }
+  const colsView = S.tab !== "pool" && S.view === "cols";
+  if (!colsView) cards.sort(sorters[S.sort] || sorters.color);
+  else cards.sort(sorters.color);
+  VIEW = cards.map(c => c.id);
+  const key = [S.tab, S.q.pool, S.q.cube, S.chips, S.set, S.sort, S.board, S.view, S.hideIn].join("|");
+  renderGrid.keep = key === viewKey ? shown : 0;
+  const top = key === viewKey ? $("#scroll").scrollTop : 0; viewKey = key;
+  renderBar(cards.length);
+  requestAnimationFrame(() => { $("#scroll").scrollTop = top; });
+  if (!cards.length) { list.replaceChildren(h("p", { class: "empty", text: emptyMsg })); return; }
+  if (colsView) renderCols(cards); else renderGrid(cards);
+}
+function renderDetail() {
+  const el = $("#detail"); el.replaceChildren();
+  el.append(h("button", { class: "btn close-detail", type: "button", data: { act: "close-detail" } }, "Back to cards"));
+  const c = BYID.get(hover) || BYID.get(S.sel);
+  if (!c) {
+    el.append(h("p", { class: "keys" }, "Pick a card to see it here and file it into your cubes."),
+      h("p", { class: "keys" }, h("kbd", { text: "/" }), " search  ", h("kbd", { text: "←" }), " ", h("kbd", { text: "→" }), " browse  ", h("kbd", { text: "M" }), " main  ", h("kbd", { text: "Y" }), " maybe  ", h("kbd", { text: "X" }), " remove"));
+    return;
+  }
+  const faces = c.faces || [c], withImg = faces.filter(f => f.img), f = faces[Math.min(face, faces.length - 1)];
+  const shown = withImg.length > 1 && f.img ? f : c;
+  if (shown.img) { const im = pictureOf(shown, c, c.name + " card image"); im.removeAttribute("loading"); el.append(im); }
+  if (withImg.length > 1) el.append(h("button", { class: "btn", type: "button", style: "margin-top:8px", data: { act: "flip" } }, "Show other face"));
+  for (const x of (c.layout === "split" || withImg.length < 2 ? faces : [f])) {
+    el.append(h("h2", {}, h("span", { text: x.name }), h("span", {}, mana(x.cost))), h("p", { class: "type", text: x.type }));
+    for (const line of (x.text || "").split("\n")) if (line) el.append(h("p", {}, mana(line)));
+    if (x.pow != null) el.append(h("p", { class: "type num", text: `${x.pow}/${x.tou}` }));
+    if (x.loy != null) el.append(h("p", { class: "type num", text: "Loyalty " + x.loy }));
+    if (x.flavor) el.append(h("p", { class: "flavor", text: x.flavor }));
+  }
+  const s = SETS[c.src + "_" + c.set];
+  el.append(h("p", { class: "meta", text: [s ? s.name : c.set, `${c.set} ${c.num}`, c.rarity, s ? s.srcName : c.src].filter(Boolean).join(" · ") + (c.promo ? " · promo" : "") }),
+    h("p", { class: "meta", text: [c.designer && "Designed by " + c.designer, c.artist && "Art by " + c.artist].filter(Boolean).join(" · ") }));
+  if (cubes.size) {
+    el.append(h("h3", { text: "In your cubes" }));
+    for (const cube of sortedCubes()) {
+      const m = member(cube.id, c.id);
+      el.append(h("div", { class: "mem" }, h("span", { text: cube.name }),
+        h("span", { class: "seg", role: "group", "aria-label": cube.name },
+          [["", "Out"], ["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { type: "button", "aria-pressed": String(m === v), data: { mem: cube.id, val: v, id: c.id } }, text)))));
+    }
+  }
+}
+function render() { renderTabs(); renderList(); renderDetail(); $("#q").value = S.q[S.tab === "pool" ? "pool" : "cube"]; }
+function afterMembership() { render(); }
+function pick(id, scroll) {
+  S.sel = id; face = 0; hover = "";
+  for (const e of document.querySelectorAll(".is-sel")) e.classList.remove("is-sel");
+  const el = $(`#list [data-id="${CSS.escape(id)}"]`);
+  if (el) { el.classList.add("is-sel"); if (scroll) el.scrollIntoView({ block: "nearest" }); }
+  renderDetail();
+}
+
+/* ---------- dialogs ---------- */
+let editing = "";
+function openCubeDialog(id) {
+  editing = id || ""; const cube = cubes.get(editing);
+  $("#cube-dlg-title").textContent = cube ? "Rename or resize" : "New cube";
+  $("#cube-save").textContent = cube ? "Save" : "Create cube";
+  $("#cube-name").value = cube ? cube.name : ""; $("#cube-size").value = cube ? cube.target : 360;
+  $("#cube-delete").hidden = !cube;
+  $("#cube-dlg").showModal(); $("#cube-name").focus();
+}
+$("#cube-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = $("#cube-name").value.trim(), target = Math.max(1, Math.min(2000, parseInt($("#cube-size").value) || 360));
+  if (!name) return;
+  $("#cube-dlg").close();
+  if (editing) { write(editing, { name, target }); render(); return; }
+  const id = "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cube = { id, name, target, created: Date.now(), updated: 0, cards: {} };
+  cubes.set(id, cube); changed(cube);
+  S.tab = id; S.target = id; S.board = "m"; prefs(true); render();
+});
+$("#cube-delete").addEventListener("click", () => {
+  const cube = cubes.get(editing); if (!cube) return;
+  $("#cube-dlg").close();
+  $("#del-text").textContent = `"${cube.name}" and its lists (${cubeIds(cube.id, "m").length} main, ${cubeIds(cube.id, "y").length} maybe) will be removed. The cards stay in the pool. This can't be undone.`;
+  $("#del-dlg").showModal();
+});
+$("#del-yes").addEventListener("click", () => {
+  $("#del-dlg").close();
+  if (!cubes.delete(editing)) return;
+  graves.set(editing, Date.now());
+  if (S.tab === editing) S.tab = "pool";
+  if (S.target === editing) S.target = [...cubes.keys()][0] || "";
+  changed(); render();
+});
+
+/* ---------- sync and backup ---------- */
+$("#sync-btn").addEventListener("click", () => {
+  $("#gh-token").value = "";
+  $("#sync-state").textContent = token ? "This browser has a token and sends every change to GitHub." : "No token in this browser yet. Lists stay here until you add one.";
+  $("#token-forget").hidden = !token;
+  $("#sync-dlg").showModal();
+});
+$("#token-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const t = $("#gh-token").value.trim(); if (!t) return;
+  token = t; syncError = "";
+  try { localStorage.setItem(KEY.token, t); } catch (err) { /* kept for this visit only */ }
+  $("#gh-token").value = ""; $("#sync-dlg").close();
+  connect();
+});
+$("#token-forget").addEventListener("click", () => {
+  token = ""; syncError = "";
+  try { localStorage.removeItem(KEY.token); } catch (err) { /* nothing stored */ }
+  $("#sync-dlg").close(); setSync();
+});
+$("#backup-save").addEventListener("click", () => {
+  const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify(snapshot(), null, 1)], { type: "application/json" })), download: "longbox-lists-" + new Date().toISOString().slice(0, 10) + ".json" });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+});
+$("#backup-load").addEventListener("change", async e => {
+  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  try {
+    const data = JSON.parse(await f.text());
+    if (!data || typeof data.cubes !== "object") throw 0;
+    const now = Date.now();
+    for (const c of Object.values(data.cubes)) c.updated = now;      // a restored cube counts as the newest copy
+    for (const id of Object.keys(data.cubes)) graves.delete(id);
+    adopt(merge(snapshot(), { v: 1, cubes: data.cubes, gone: {} }));
+    changed(); $("#sync-dlg").close(); render();
+    toast("Restored " + Object.keys(data.cubes).length + " cube(s) from the backup.");
+  } catch (err) { toast("That file is not a Longbox backup."); }
+});
+$("#paste-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const cubeId = S.tab, board = $("#paste-board").value, patch = {}, missing = []; let already = 0;
+  for (let line of $("#paste-text").value.split("\n")) {
+    line = line.replace(/#.*/, "").trim().replace(/^\d+x?\s+/i, ""); if (!line) continue;
+    const m = line.match(/^(.*?)\s*[\[(]([A-Za-z0-9]+)[\])]\s*$/), name = fold(m ? m[1] : line), code = m ? m[2].toUpperCase() : "";
+    const hit = CARDS.filter(c => !c.promo && (c._n === name || fold(c.name) === name || (c.faces || []).some(f => fold(f.name) === name)) && (!code || c.set === code))[0];
+    if (!hit) missing.push(line); else if (member(cubeId, hit.id) === board) already++; else patch[hit.id] = board;
+  }
+  const n = Object.keys(patch).length;
+  if (n) { write(cubeId, { cards: patch }); S.board = board; render(); }
+  $("#paste-note").textContent = `Added ${n}.` + (already ? ` ${already} already there.` : "") + (missing.length ? ` Not in the pool (${missing.length}):\n` + missing.join("\n") : "");
+  if (n && !missing.length) $("#paste-text").value = "";
+});
+async function copyList() {
+  const names = cubeIds(S.tab, S.board).map(id => BYID.get(id)).filter(Boolean).sort(sorters.color).map(c => c.name).join("\n");
+  try { await navigator.clipboard.writeText(names); toast("Copied " + (names ? names.split("\n").length : 0) + " card names."); }
+  catch (e) { $("#copy-text").value = names; $("#copy-dlg").showModal(); $("#copy-text").select(); }
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, [data-close]"); if (!t) return;
+  const d = t.dataset;
+  if ("close" in d) { t.closest("dialog").close(); return; }
+  if (d.tab) { S.tab = d.tab; hover = ""; render(); return; }
+  if (d.pick) { pick(d.pick); document.body.classList.add("detail-open"); return; }
+  if (d.put) { setMember(activeCube(), d.id, d.put); return; }
+  if (d.mem) { if (member(d.mem, d.id) !== d.val) { write(d.mem, { cards: { [d.id]: d.val } }); afterMembership(); } return; }
+  if (d.chip) { S.chips = S.chips.includes(d.chip) ? S.chips.filter(x => x !== d.chip) : [...S.chips, d.chip]; renderList(); return; }
+  if (d.set) { S[d.set] = d.val; prefs(true); renderList(); return; }
+  switch (d.act) {
+    case "new-cube": openCubeDialog(""); break;
+    case "edit-cube": openCubeDialog(S.tab); break;
+    case "add-from-pool": S.target = S.tab; S.tab = "pool"; prefs(true); render(); $("#q").focus(); break;
+    case "paste": $("#paste-title").textContent = "Add a list to " + (cubes.get(S.tab)?.name || "this cube"); $("#paste-board").value = S.board; $("#paste-dlg").showModal(); break;
+    case "copy": copyList(); break;
+    case "more": renderGrid.add(); break;
+    case "flip": face = face ? 0 : 1; renderDetail(); break;
+    case "close-detail": document.body.classList.remove("detail-open"); break;
+  }
+});
+$("#help-btn").addEventListener("click", () => $("#help-dlg").showModal());
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "sort-sel") S.sort = t.value; else if (t.id === "set-sel") S.set = t.value;
+  else if (t.id === "target-sel") S.target = t.value; else if (t.id === "hide-in") S.hideIn = t.checked; else return;
+  prefs(true); renderList();
+});
+let qTimer;
+$("#q").addEventListener("input", e => {
+  S.q[S.tab === "pool" ? "pool" : "cube"] = e.target.value;
+  clearTimeout(qTimer); qTimer = setTimeout(renderList, 120);
+});
+$("#list").addEventListener("mouseover", e => {
+  const r = e.target.closest(".row"); if (!r || hover === r.dataset.id) return;
+  hover = r.dataset.id; face = 0; renderDetail();
+});
+$("#list").addEventListener("mouseleave", () => { if (hover) { hover = ""; renderDetail(); } });
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector("dialog[open]")) return;
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || "");
+  if (e.key === "Escape" && typing) { document.activeElement.blur(); return; }
+  if (typing) return;
+  if (e.key === "/") { e.preventDefault(); $("#q").focus(); $("#q").select(); return; }
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+    if (!VIEW.length) return;
+    const i = VIEW.indexOf(S.sel), j = i < 0 ? 0 : Math.max(0, Math.min(VIEW.length - 1, i + (e.key === "ArrowRight" ? 1 : -1)));
+    if (j >= shown && renderGrid.add && !(S.tab !== "pool" && S.view === "cols")) renderGrid.add();
+    e.preventDefault(); pick(VIEW[j], true); return;
+  }
+  const k = e.key.toLowerCase(), cube = activeCube();
+  if (!S.sel || !cube || !"myx".includes(k) || k.length !== 1) return;
+  const i = VIEW.indexOf(S.sel), next = VIEW[i + 1] || VIEW[i - 1] || "";
+  const leaves = S.tab !== "pool" || S.hideIn;          // the card will drop out of the list being shown
+  if (k === "x") { if (member(cube, S.sel)) { write(cube, { cards: { [S.sel]: "" } }); } else return; }
+  else if (member(cube, S.sel) === k) return;
+  else write(cube, { cards: { [S.sel]: k } });
+  if (leaves && !(S.tab === "pool" && k === "x")) S.sel = next;
+  afterMembership();
+});
+/* ---------- boot ---------- */
+async function start() {
+  prefs(false);
+  setSync(); renderDetail();
+  try {
+    const [cards, sets] = await Promise.all([fetch("data/cards.json").then(r => { if (!r.ok) throw 0; return r.json(); }), fetch("data/sets.json").then(r => r.ok ? r.json() : {})]);
+    CARDS = cards.map(prep); BYID = new Map(CARDS.map(c => [c.id, c])); SETS = sets;
+    const n = Object.keys(SETS).length;
+    $("#pool-size").textContent = `${CARDS.length} cards from ${n} ${n === 1 ? "set" : "sets"}`;
+  } catch (e) {
+    $("#list").replaceChildren(h("p", { class: "empty", text: "The card pool file could not be loaded. Reload the page to try again." }));
+    return;
+  }
+  connect();
+}
+start();
+</script>
+</body>
+</html>
