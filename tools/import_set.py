@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add cards from a format's public asset repo to the card pool (site/data/).
+"""Add cards from a format's public asset repo to the card pool (site/data/cards-<source>.json).
 
 A source is a local clone of a format's repo (Revolution, MSEM). Each ships an MTGJSON-style data
 file and rendered card images at img/<SET>/<number>.jpg. Only card data is copied here; the site
@@ -11,6 +11,12 @@ shows each picture straight from the source repo, pinned to the commit that was 
 Without --names the whole set is imported. With --names only the listed cards are (one name per
 line; "1x " counts and "# comments" are ignored). A name that doesn't match is reported with the
 closest names in the set, and nothing is written unless --allow-missing is given.
+
+For a format that reprints its own cards, import its sets oldest first with --first-printing, so a
+card is kept only from the first set it appeared in. --originals-only is for reprint sets (Masters):
+it keeps only cards that no regular set of the format contains. --shared-with SRC is for a set that
+another format in the pool also has: matching cards are not added twice, the existing card is marked
+as belonging to both formats.
 """
 import argparse, difflib, json, os, re, subprocess, sys, unicodedata
 
@@ -140,6 +146,9 @@ def main():
     ap.add_argument("--names", help="text file of card names to import (default: whole set)")
     ap.add_argument("--allow-missing", action="store_true")
     ap.add_argument("--promos", action="store_true", help="include promo and alternate printings in a whole-set import")
+    ap.add_argument("--first-printing", action="store_true", help="skip cards another set of this source already put in the pool")
+    ap.add_argument("--originals-only", action="store_true", help="skip cards that any expert, bundle or champions set of the source contains")
+    ap.add_argument("--shared-with", metavar="SRC", help="skip cards the same set of another pooled source has, and mark those as shared")
     a = ap.parse_args()
     src = SOURCES[a.source]
 
@@ -171,6 +180,42 @@ def main():
     elif not a.promos:
         cards = [c for c in cards if not c.get("promo")]
 
+    os.makedirs(DATA, exist_ok=True)
+    pool_path = os.path.join(DATA, "cards-%s.json" % a.source)
+    pool = {c["id"]: c for c in json.load(open(pool_path, encoding="utf-8"))} if os.path.exists(pool_path) else {}
+    notes = []
+    if a.originals_only:
+        regular = set()
+        for code, s in data.items():
+            if code != a.code and s.get("type") in ("expert", "bundle", "champions"):
+                for c in s["cards"]:
+                    for nm in (c["name"], c.get("faceName") or ""):
+                        regular.add(fold(re.sub(r"\s*\([^()]*\)$", "", clean_name(nm, code).replace("_PRO", ""))))
+        n = len(cards)
+        cards = [c for c in cards if fold(c["name"]) not in regular and not any(fold(f["name"]) in regular for f in c.get("faces", []))]
+        notes.append("%d reprints left out" % (n - len(cards)))
+    if a.first_printing:
+        earlier = {fold(c["name"]) for c in pool.values() if c["set"] != a.code}
+        for f in os.listdir(DATA):          # cards this source shares with another one count as already here
+            if f.startswith("cards-") and f != os.path.basename(pool_path):
+                earlier |= {fold(c["name"]) for c in json.load(open(os.path.join(DATA, f), encoding="utf-8"))
+                            if a.source in c.get("also", []) and c["set"] != a.code}
+        n = len(cards)
+        cards = [c for c in cards if fold(c["name"]) not in earlier]
+        notes.append("%d already in the pool from an earlier set" % (n - len(cards)))
+    if a.shared_with:
+        other_path = os.path.join(DATA, "cards-%s.json" % a.shared_with)
+        other = json.load(open(other_path, encoding="utf-8"))
+        twin = {fold(c["name"]): c for c in other if c["set"] == a.code}
+        shared = [c for c in cards if fold(c["name"]) in twin]
+        for c in shared:
+            t = twin[fold(c["name"])]
+            t["also"] = sorted(set(t.get("also", [])) | {a.source})
+        if shared:
+            write_rows(other_path, other)
+            cards = [c for c in cards if fold(c["name"]) not in twin]
+            notes.append("%d shared with %s" % (len(shared), a.shared_with))
+
     # Pictures stay in the source repo. Record each one's file name; the set records where they live.
     commit = git(a.repo, "rev-parse", "HEAD").strip()
     have = {os.path.basename(p) for p in git(a.repo, "ls-tree", "--name-only", "HEAD", "img/%s/" % a.code).split("\n") if p}
@@ -194,24 +239,23 @@ def main():
         if "img" not in c:
             no_img.append(c["name"])
 
-    os.makedirs(DATA, exist_ok=True)
-    pool_path = os.path.join(DATA, "cards.json")
-    pool = {c["id"]: c for c in json.load(open(pool_path, encoding="utf-8"))} if os.path.exists(pool_path) else {}
     new = sum(1 for c in cards if c["id"] not in pool)
     pool.update({c["id"]: c for c in cards})
     write_rows(pool_path, sorted(pool.values(), key=lambda c: (c["src"], c["set"], c["name"])))
 
     sets_path = os.path.join(DATA, "sets.json")
     sets = json.load(open(sets_path, encoding="utf-8")) if os.path.exists(sets_path) else {}
-    sets["%s_%s" % (a.source, a.code)] = {
+    if cards or "%s_%s" % (a.source, a.code) in sets:
+      sets["%s_%s" % (a.source, a.code)] = {
         "src": a.source, "srcName": src["label"], "code": a.code,
         "name": set_obj.get("name", a.code), "released": set_obj.get("releaseDate", ""), "setSize": set_size,
         "base": "https://raw.githubusercontent.com/%s/%s/img/%s/" % (src["github"], commit, a.code),
         "credit": "https://github.com/%s" % src["github"],
-    }
+      }
     json.dump(sets, open(sets_path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
-    print("%s %s: %d card(s) imported (%d new, %d updated). Pool now %d." % (a.source, a.code, len(cards), new, len(cards) - new, len(pool)))
+    print("%s %s: %d card(s) imported (%d new, %d updated)%s. Pool now %d." % (
+        a.source, a.code, len(cards), new, len(cards) - new, "; " + ", ".join(notes) if notes else "", len(pool)))
     if no_img:
         print("No picture found for: " + "; ".join(no_img))
 

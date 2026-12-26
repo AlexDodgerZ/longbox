@@ -68,7 +68,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;backgro
 .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 16px;border-bottom:1px solid var(--line)}
 .bar h2{font:800 20px/1.1 var(--display);margin:0;letter-spacing:-.01em}
 .bar label{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px}
-.bar select{padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.bar select{padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);max-width:280px}
 .bar .grow{flex:1}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .seg button{border:0;background:transparent;padding:4px 10px;font-weight:600}
@@ -211,7 +211,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <tr><td><code>-t:land</code></td><td>A minus sign excludes</td></tr>
   </table>
   <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main, <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
-  <p class="note">Card data and pictures come from the Revolution format's public repository, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a>. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
+  <p class="note">Card data and pictures come from the public repositories of the Revolution and MSEM formats, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a> and <a href="https://github.com/cajunwritescode/MSEM" target="_blank" rel="noopener">cajunwritescode/MSEM</a>. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
   <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
 </dialog>
 <dialog id="sync-dlg">
@@ -377,7 +377,7 @@ function compile(q) {
       case "loy": case "loyalty": t = c => cmpNum(parseFloat(c.loy), op, n); break;
       case "r": case "rarity": { const want = rarityOf(val); t = c => cmpNum(RARITY[c.rarity] ?? NaN, op, want); break; }
       case "s": case "e": case "set": t = c => c.set.toLowerCase() === lv || (SETS[c.src + "_" + c.set]?.name || "").toLowerCase().includes(lv); break;
-      case "src": case "f": case "format": t = c => c.src === lv || (SETS[c.src + "_" + c.set]?.srcName || "").toLowerCase().includes(lv); break;
+      case "src": case "f": case "format": t = c => c.src === lv || (c.also || []).includes(lv) || (SETS[c.src + "_" + c.set]?.srcName || "").toLowerCase().includes(lv); break;
       case "m": case "mana": { const w = lv.replace(/[{}]/g, ""); t = c => (c.cost || "").toLowerCase().replace(/[{}]/g, "").includes(w); break; }
       case "in": case "cube":
         t = c => {
@@ -543,10 +543,14 @@ function chipRow() {
 const SORTS = [["color", "Color, then mana value"], ["name", "Name"], ["mv", "Mana value"], ["set", "Set and number"], ["rarity", "Rarity"]];
 function renderBar(count) {
   const bar = $("#bar"); bar.replaceChildren();
-  const setOpts = [["", "All sets"], ...Object.entries(SETS).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([k, s]) => [k, `${s.name} (${s.code})`])];
+  const setSel = h("select", { id: "set-sel", "aria-label": "Set" }, h("option", { value: "", selected: !S.set }, "All sets"));
+  for (const src of [...new Set(Object.values(SETS).map(x => x.srcName))].sort()) {          // sets grouped by format, newest first
+    setSel.append(h("optgroup", { label: src }, Object.entries(SETS).filter(([, x]) => x.srcName === src).sort((a, b) => b[1].released.localeCompare(a[1].released) || a[1].name.localeCompare(b[1].name))
+      .map(([k, x]) => h("option", { value: k, selected: k === S.set }, `${x.name} (${x.code})`))));
+  }
   if (S.tab === "pool") {
     bar.append(h("h2", { text: "Card pool" }), h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
-      select("set-sel", S.set, setOpts, "Set"), h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }));
+      setSel, h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }));
     if (cubes.size) {
       bar.append(h("label", {}, "Adding to", select("target-sel", S.target, sortedCubes().map(c => [c.id, c.name]), "Cube to add cards to")),
         h("label", {}, h("input", { type: "checkbox", id: "hide-in", checked: S.hideIn }), "Hide cards already in it"));
@@ -668,7 +672,7 @@ function renderDetail() {
     if (x.flavor) el.append(h("p", { class: "flavor", text: x.flavor }));
   }
   const s = SETS[c.src + "_" + c.set];
-  el.append(h("p", { class: "meta", text: [s ? s.name : c.set, `${c.set} ${c.num}`, c.rarity, s ? s.srcName : c.src].filter(Boolean).join(" · ") + (c.promo ? " · promo" : "") }),
+  el.append(h("p", { class: "meta", text: [s ? s.name : c.set, `${c.set} ${c.num}`, c.rarity, s ? s.srcName : c.src].filter(Boolean).join(" · ") + (c.also ? " · also in " + c.also.map(a => a === "msem" ? "MSEM" : a === "rev" ? "Revolution" : a).join(", ") : "") + (c.promo ? " · promo" : "") }),
     h("p", { class: "meta", text: [c.designer && "Designed by " + c.designer, c.artist && "Art by " + c.artist].filter(Boolean).join(" · ") }));
   if (cubes.size) {
     el.append(h("h3", { text: "In your cubes" }));
@@ -877,7 +881,9 @@ async function start() {
   prefs(false);
   setSync(); renderDetail();
   try {
-    const [cards, sets] = await Promise.all([fetch("data/cards.json").then(r => { if (!r.ok) throw 0; return r.json(); }), fetch("data/sets.json").then(r => r.ok ? r.json() : {})]);
+    const sets = await fetch("data/sets.json").then(r => { if (!r.ok) throw 0; return r.json(); });
+    const sources = [...new Set(Object.values(sets).map(x => x.src))];          // one card file per source format
+    const cards = (await Promise.all(sources.map(src => fetch(`data/cards-${src}.json`).then(r => { if (!r.ok) throw 0; return r.json(); })))).flat();
     CARDS = cards.map(prep); BYID = new Map(CARDS.map(c => [c.id, c])); SETS = sets;
     const n = Object.keys(SETS).length;
     $("#pool-size").textContent = `${CARDS.length} cards from ${n} ${n === 1 ? "set" : "sets"}`;

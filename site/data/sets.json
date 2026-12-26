@@ -238,5 +238,835 @@
   "setSize": 282,
   "base": "https://raw.githubusercontent.com/cajunwritescode/Revolution/192c3ef3a99daad5c7b6fb8499d1d28ed1f2005d/img/SGP/",
   "credit": "https://github.com/cajunwritescode/Revolution"
+ },
+ "msem_AFM": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "AFM",
+  "name": "Aftermath",
+  "released": "2017-06-08",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/AFM/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_GNJ": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "GNJ",
+  "name": "Goliaths of Nangjiao",
+  "released": "2017-06-08",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/GNJ/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_IMP": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "IMP",
+  "name": "Imperial Legacies",
+  "released": "2017-06-08",
+  "setSize": 142,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/IMP/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_K15": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "K15",
+  "name": "K15 Core Set",
+  "released": "2017-06-08",
+  "setSize": 249,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/K15/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_KZD": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "KZD",
+  "name": "Khaliz-Dorahn",
+  "released": "2017-06-08",
+  "setSize": 269,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/KZD/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MIS": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MIS",
+  "name": "Mious",
+  "released": "2017-06-08",
+  "setSize": 249,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MIS/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_OPH": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "OPH",
+  "name": "Ophorio",
+  "released": "2017-06-08",
+  "setSize": 222,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/OPH/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ORP": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ORP",
+  "name": "Oirohpo",
+  "released": "2017-06-08",
+  "setSize": 222,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ORP/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_POA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "POA",
+  "name": "Pyramids of Atuum",
+  "released": "2017-06-08",
+  "setSize": 128,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/POA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SOR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SOR",
+  "name": "Spark of Revolution",
+  "released": "2017-06-08",
+  "setSize": 185,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SOR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SUR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SUR",
+  "name": "Surging Tide",
+  "released": "2017-06-08",
+  "setSize": 183,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SUR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TOW": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TOW",
+  "name": "Tides of War",
+  "released": "2017-06-08",
+  "setSize": 272,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TOW/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TWR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TWR",
+  "name": "A Tourney at Whiterun",
+  "released": "2017-06-08",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TWR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_L": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "L",
+  "name": "The Land Bundle",
+  "released": "2017-06-08",
+  "setSize": 80,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/L/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_KLC": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "KLC",
+  "name": "Kaleidoscope",
+  "released": "2017-10-01",
+  "setSize": 100,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/KLC/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_PSA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "PSA",
+  "name": "Path of Shadows",
+  "released": "2017-10-01",
+  "setSize": 209,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/PSA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ZER": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ZER",
+  "name": "Zero",
+  "released": "2017-10-01",
+  "setSize": 242,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ZER/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_NVA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "NVA",
+  "name": "Novea",
+  "released": "2018-02-01",
+  "setSize": 270,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/NVA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_PFP": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "PFP",
+  "name": "Plagues of Fretport",
+  "released": "2018-02-01",
+  "setSize": 219,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/PFP/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_HI12": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "HI12",
+  "name": "High Noon",
+  "released": "2018-05-01",
+  "setSize": 275,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/HI12/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TOJ": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TOJ",
+  "name": "Tales of Old Jidai",
+  "released": "2018-08-01",
+  "setSize": 184,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TOJ/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_CAC": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "CAC",
+  "name": "Carpe Arcanum",
+  "released": "2018-08-01",
+  "setSize": 85,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/CAC/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_GHQ": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "GHQ",
+  "name": "Glacia: Hail to the Queen",
+  "released": "2018-11-01",
+  "setSize": 264,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/GHQ/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_HVF": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "HVF",
+  "name": "Harvest Festival",
+  "released": "2018-11-01",
+  "setSize": 165,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/HVF/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_UNR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "UNR",
+  "name": "The Unraveling",
+  "released": "2019-01-01",
+  "setSize": 236,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/UNR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_VTM": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "VTM",
+  "name": "Villains: The Musical",
+  "released": "2019-02-01",
+  "setSize": 294,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/VTM/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_101": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "101",
+  "name": "Storytime",
+  "released": "2019-02-01",
+  "setSize": 101,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/101/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_RWR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "RWR",
+  "name": "Rail War",
+  "released": "2019-05-01",
+  "setSize": 180,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/RWR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ATB": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ATB",
+  "name": "Al Tabaq",
+  "released": "2019-05-01",
+  "setSize": 249,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ATB/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_DHL": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "DHL",
+  "name": "Descent from the Highlands",
+  "released": "2019-07-01",
+  "setSize": 137,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/DHL/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_EAU": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "EAU",
+  "name": "Eralou",
+  "released": "2019-08-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/EAU/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MAC": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MAC",
+  "name": "Memorium Arcanum",
+  "released": "2019-08-01",
+  "setSize": 85,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MAC/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_WAY": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "WAY",
+  "name": "Worlds Away",
+  "released": "2019-11-01",
+  "setSize": 262,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/WAY/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_DOA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "DOA",
+  "name": "Discoveries of Akieva",
+  "released": "2019-11-01",
+  "setSize": 193,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/DOA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_LAW": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "LAW",
+  "name": "Lovi Awoken",
+  "released": "2020-03-01",
+  "setSize": 160,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/LAW/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_STN": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "STN",
+  "name": "Survive the Night",
+  "released": "2020-07-01",
+  "setSize": 92,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/STN/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_KOD": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "KOD",
+  "name": "Kahembo: Olde Dawn",
+  "released": "2020-07-01",
+  "setSize": 274,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/KOD/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_LVS": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "LVS",
+  "name": "Love Song",
+  "released": "2020-07-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/LVS/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ALR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ALR",
+  "name": "Alara",
+  "released": "2020-11-01",
+  "setSize": 265,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ALR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SOU": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SOU",
+  "name": "Scriptures of Urshad",
+  "released": "2020-11-01",
+  "setSize": 262,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SOU/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_DSS": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "DSS",
+  "name": "Dark Seas of Shiryen",
+  "released": "2021-03-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/DSS/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_EIA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "EIA",
+  "name": "Elmare: Into the Abyss",
+  "released": "2021-03-01",
+  "setSize": 274,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/EIA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_HZN": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "HZN",
+  "name": "New Horizons",
+  "released": "2021-05-01",
+  "setSize": 75,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/HZN/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_AKD": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "AKD",
+  "name": "Arkadai",
+  "released": "2021-07-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/AKD/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_RVO": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "RVO",
+  "name": "Riddles of Revio",
+  "released": "2021-07-01",
+  "setSize": 271,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/RVO/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_BYK": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "BYK",
+  "name": "Beyond Our Ken",
+  "released": "2021-11-01",
+  "setSize": 211,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/BYK/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ALK": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ALK",
+  "name": "Alkabah",
+  "released": "2021-11-01",
+  "setSize": 302,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ALK/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_OTH": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "OTH",
+  "name": "Over the Horizon",
+  "released": "2022-02-01",
+  "setSize": 340,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/OTH/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ONO": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ONO",
+  "name": "Adventurers of Onora",
+  "released": "2022-02-01",
+  "setSize": 297,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ONO/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SWR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SWR",
+  "name": "Seasons of War",
+  "released": "2022-04-01",
+  "setSize": 343,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SWR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_QRB": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "QRB",
+  "name": "Quest for the Roseblade",
+  "released": "2022-04-01",
+  "setSize": 261,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/QRB/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_FNV": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "FNV",
+  "name": "Feanav: The Apothecary's Progress",
+  "released": "2022-07-01",
+  "setSize": 239,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/FNV/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_KXP": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "KXP",
+  "name": "Karina's Explorations",
+  "released": "2022-07-01",
+  "setSize": 307,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/KXP/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_PAX": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "PAX",
+  "name": "Panxiou",
+  "released": "2022-10-01",
+  "setSize": 292,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/PAX/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_NJB": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "NJB",
+  "name": "Nangjiao In Bloom",
+  "released": "2022-10-01",
+  "setSize": 282,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/NJB/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_VHS": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "VHS",
+  "name": "Video Horror System",
+  "released": "2023-02-01",
+  "setSize": 86,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/VHS/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ACA": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ACA",
+  "name": "Arcanum Academia",
+  "released": "2023-02-01",
+  "setSize": 141,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ACA/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_RCM": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "RCM",
+  "name": "Road to Carü Mapu",
+  "released": "2023-05-01",
+  "setSize": 97,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/RCM/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SPK": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SPK",
+  "name": "Sparks of a Multiverse",
+  "released": "2023-05-01",
+  "setSize": 192,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SPK/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_AVX": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "AVX",
+  "name": "Animus Vox",
+  "released": "2023-09-01",
+  "setSize": 331,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/AVX/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TTR": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TTR",
+  "name": "Theros Triumphant",
+  "released": "2023-09-01",
+  "setSize": 276,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TTR/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ACT": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ACT",
+  "name": "The Stage Presents: The Neverending Act",
+  "released": "2024-01-01",
+  "setSize": 285,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ACT/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_BTB": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "BTB",
+  "name": "Beyond the Blackwall",
+  "released": "2024-05-01",
+  "setSize": 286,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/BTB/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ETF": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ETF",
+  "name": "The Empty Throne of Feanav",
+  "released": "2024-05-01",
+  "setSize": 249,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ETF/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_EOW": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "EOW",
+  "name": "End of Wollensie",
+  "released": "2024-09-01",
+  "setSize": 244,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/EOW/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TMI": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TMI",
+  "name": "Toll Midnight",
+  "released": "2024-09-01",
+  "setSize": 126,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TMI/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_ROS": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "ROS",
+  "name": "Alkabah: The Rise of Soli",
+  "released": "2025-01-01",
+  "setSize": 290,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/ROS/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_INM": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "INM",
+  "name": "Innistrad In Memoriam",
+  "released": "2025-05-01",
+  "setSize": 303,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/INM/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_TPW": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "TPW",
+  "name": "The Petals Wilt",
+  "released": "2025-05-01",
+  "setSize": 301,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/TPW/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_HQZ": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "HQZ",
+  "name": "Hunting Quiet Horizons",
+  "released": "2025-10-01",
+  "setSize": 150,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/HQZ/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_G5L": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "G5L",
+  "name": "Alkabah: Golna's Five Labors",
+  "released": "2026-02-01",
+  "setSize": 290,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/G5L/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_AEK": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "AEK",
+  "name": "Aekyu: Idyllic Days",
+  "released": "2026-06-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/AEK/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_LIP": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "LIP",
+  "name": "Lost in Place",
+  "released": "2026-06-01",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/LIP/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_LRH": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "LRH",
+  "name": "The Long Road Home",
+  "released": "2026-10-01",
+  "setSize": 136,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/LRH/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_SHU": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "SHU",
+  "name": "Shurima: War of the Sands",
+  "released": "2026-10-01",
+  "setSize": 297,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/SHU/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MS1": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MS1",
+  "name": "MSEM Masters 2019",
+  "released": "2019-01-01",
+  "setSize": 277,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MS1/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MS2": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MS2",
+  "name": "MSEM Masters 2020",
+  "released": "2020-01-01",
+  "setSize": 224,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MS2/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MS3": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MS3",
+  "name": "MSEM Masters 2021",
+  "released": "2021-01-01",
+  "setSize": 284,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MS3/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MSC": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MSC",
+  "name": "MSEM Masters Cube",
+  "released": "2022-01-01",
+  "setSize": 604,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MSC/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MSJ": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MSJ",
+  "name": "MSEM Masters: Jumpstart",
+  "released": "2023-02-01",
+  "setSize": 149,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MSJ/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MSL": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MSL",
+  "name": "MSEM Masters: Legends",
+  "released": "2024-01-01",
+  "setSize": 404,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MSL/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MC25": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MC25",
+  "name": "MSEM Masters Cube 2025",
+  "released": "2025-01-01",
+  "setSize": 409,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MC25/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
+ },
+ "msem_MSY": {
+  "src": "msem",
+  "srcName": "MSEM",
+  "code": "MSY",
+  "name": "MSEM Masters: Mystery",
+  "released": "2026-02-01",
+  "setSize": 370,
+  "base": "https://raw.githubusercontent.com/cajunwritescode/MSEM/91c5fec5c7874a6dc9ef3817d7adf0625b4905da/img/MSY/",
+  "credit": "https://github.com/cajunwritescode/MSEM"
  }
 }

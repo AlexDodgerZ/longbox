@@ -6,7 +6,7 @@ Site: https://alexdodgerz.github.io/longbox/
 
 ## How it works
 
-- **The site** is static: `site/index.html` plus the card pool in `site/data/`. A push to `main` deploys it to GitHub Pages.
+- **The site** is static: `site/index.html` plus the card pool in `site/data/` (`cards-<source>.json`, one file per format, and `sets.json`). A push to `main` deploys it to GitHub Pages.
 - **Pictures are not stored here.** Each set in `site/data/sets.json` has a `base` URL, normally the format's own public
   repo pinned to the commit that was imported; a card records its picture's file name. A set from a source with no
   public image host can keep its pictures in `site/img/<source>/<SET>/` and use that folder as its `base`.
@@ -42,7 +42,26 @@ python3 tools/import_set.py --source rev --repo ../revolution --set VST --names 
 A name that doesn't match is reported with the closest names in the set, and nothing is written until the list is clean.
 Alternate printings (promos, showcase versions, repeats of a name) are skipped unless `--promos`.
 
-Imported so far: the 24 Revolution expansion sets, 6,704 cards. Not imported: Planechase: Revolution and Revolution Renegades.
+MSEM reprints its own cards, so its sets were imported oldest first (the order is in `lists/msem-sets.txt`) with:
+
+```sh
+python3 tools/import_set.py --source msem --repo ../msem --set AFM --first-printing                    # regular sets
+python3 tools/import_set.py --source msem --repo ../msem --set BLR --first-printing --shared-with rev  # BLR and MON
+python3 tools/import_set.py --source msem --repo ../msem --set MS1 --originals-only --first-printing   # Masters sets
+```
+
+- `--first-printing` keeps a card only from the first set it appeared in.
+- `--originals-only` keeps only cards that no expert, bundle or champions set contains.
+- `--shared-with rev` is for Blood Like Rivers and Monsters of Chikyu, which both formats have: the Revolution card is kept and marked `also: ["msem"]`.
+
+## What is imported
+
+| Format | Sets | Cards |
+| --- | --- | --- |
+| Revolution | the 24 expansion sets | 6,704 |
+| MSEM | 75 regular sets and the new cards from 8 Masters sets | 16,639 |
+
+Not imported: Revolution's Planechase and Renegades sets; MSEM's Champions, Secret Lair, Mana Pool and other promo sets.
 
 ## Credit
 

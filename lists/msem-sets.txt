@@ -1,0 +1,87 @@
+# MSEM sets in the order they joined the format, oldest first. Import in this order with --first-printing.
+AFM  # Aftermath
+GNJ  # Goliaths of Nangjiao
+IMP  # Imperial Legacies
+K15  # K15 Core Set
+KZD  # Khaliz-Dorahn
+MIS  # Mious
+OPH  # Ophorio
+ORP  # Oirohpo
+POA  # Pyramids of Atuum
+SOR  # Spark of Revolution
+SUR  # Surging Tide
+TOW  # Tides of War
+TWR  # A Tourney at Whiterun
+L  # The Land Bundle
+KLC  # Kaleidoscope
+PSA  # Path of Shadows
+ZER  # Zero
+NVA  # Novea
+PFP  # Plagues of Fretport
+HI12  # High Noon
+TOJ  # Tales of Old Jidai
+CAC  # Carpe Arcanum
+GHQ  # Glacia: Hail to the Queen
+HVF  # Harvest Festival
+UNR  # The Unraveling
+VTM  # Villains: The Musical
+101  # Storytime
+RWR  # Rail War
+ATB  # Al Tabaq
+DHL  # Descent from the Highlands
+EAU  # Eralou
+MAC  # Memorium Arcanum
+WAY  # Worlds Away
+DOA  # Discoveries of Akieva
+LAW  # Lovi Awoken
+STN  # Survive the Night
+KOD  # Kahembo: Olde Dawn
+LVS  # Love Song
+ALR  # Alara
+SOU  # Scriptures of Urshad
+MON  # Monsters of Chikyu
+DSS  # Dark Seas of Shiryen
+EIA  # Elmare: Into the Abyss
+HZN  # New Horizons
+AKD  # Arkadai
+RVO  # Riddles of Revio
+BYK  # Beyond Our Ken
+ALK  # Alkabah
+OTH  # Over the Horizon
+ONO  # Adventurers of Onora
+SWR  # Seasons of War
+QRB  # Quest for the Roseblade
+FNV  # Feanav: The Apothecary's Progress
+KXP  # Karina's Explorations
+PAX  # Panxiou
+NJB  # Nangjiao In Bloom
+VHS  # Video Horror System
+ACA  # Arcanum Academia
+RCM  # Road to Carü Mapu
+SPK  # Sparks of a Multiverse
+AVX  # Animus Vox
+TTR  # Theros Triumphant
+ACT  # The Stage Presents: The Neverending Act
+BTB  # Beyond the Blackwall
+ETF  # The Empty Throne of Feanav
+EOW  # End of Wollensie
+TMI  # Toll Midnight
+ROS  # Alkabah: The Rise of Soli
+INM  # Innistrad In Memoriam
+TPW  # The Petals Wilt
+HQZ  # Hunting Quiet Horizons
+BLR  # Blood Like Rivers
+G5L  # Alkabah: Golna's Five Labors
+AEK  # Aekyu: Idyllic Days
+LIP  # Lost in Place
+LRH  # The Long Road Home
+SHU  # Shurima: War of the Sands
+# Masters sets, oldest first: import after the sets above with --originals-only --first-printing.
+MS1  # MSEM Masters 2019
+MS2  # MSEM Masters 2020
+MS3  # MSEM Masters 2021
+MSC  # MSEM Masters Cube
+MSJ  # MSEM Masters: Jumpstart
+MSL  # MSEM Masters: Legends
+MC25  # MSEM Masters Cube 2025
+MSY  # MSEM Masters: Mystery
