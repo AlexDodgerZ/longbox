@@ -35,7 +35,8 @@ def mana_value(cost):
 
 
 def face(c, n=""):
-    text = "\n".join(t for t in (plain(c.get("rules_text" + n)), plain(c.get("special_text" + n))) if t)   # special_text holds loyalty abilities and the like
+    blocks = [c.get("rules_text" + n), c.get("special_text" + n)] + ([c.get("rules_text3")] if not n else [])   # special_text holds loyalty abilities and the like
+    text = "\n".join(t for t in map(plain, blocks) if t)
     f = {"name": c["card_name" + n].strip(), "cost": c.get("cost" + n) or "", "type": c.get("type" + n) or "", "text": text}
     pt = (c.get("pt" + n) or "").strip()
     if "/" in pt:
@@ -76,6 +77,10 @@ def main():
         if not os.path.exists(path):
             sys.exit("No data file for set %s (looked for %s)." % (code, path))
         data = json.load(open(path, encoding="utf-8-sig"))
+        if data.get("hidden"):
+            print("%s %s is hidden on the hub; skipped." % (source, code))
+            continue
+        by_position = data.get("image_name") == "position"     # newer hubs name pictures by list position, older ones by number and name
         folder = "sets/%s-files/img/" % code
         files = [os.path.basename(p) for p in git(a.repo, "-c", "core.quotePath=false", "ls-tree", "--name-only", "HEAD", folder).split("\n") if p]
         by_stem = {os.path.splitext(f)[0]: f for f in files}
@@ -99,11 +104,12 @@ def main():
                 "colors": "".join(x for x in "WUBRG" if x in (c.get("color") or "")),
                 "ci": "".join(x for x in "WUBRG" if x in (c.get("color_identity") or "")),
                 "rarity": (c.get("rarity") or "").lower(),
-                "layout": "transform" if "double" in shape and "modal" not in shape else "modal_dfc" if "double" in shape else shape if two else "normal",
+                "layout": "transform" if "double" in shape and "modal" not in shape else "modal_dfc" if "double" in shape
+                          else "split" if "spli" in shape else shape if two or shape in ("saga", "class", "leveler", "adventure") else "normal",
             })
             if (c.get("artist") or "").strip():
                 rec["artist"] = c["artist"].strip()
-            stem = "%s_%s" % (c.get("number"), c["card_name"])
+            stem = str(c.get("position")) if by_position else "%s%s_%s" % (c.get("number"), "t" if "token" in shape else "", c["card_name"])
             if two:
                 rec["faces"] = [dict(face(c), num=rec["num"]), dict(face(c, "2"), num=rec["num"])]
                 if stem + "_front" in by_stem:
@@ -115,7 +121,7 @@ def main():
                     rec["cost"] = " // ".join(f["cost"] for f in rec["faces"] if f["cost"])
             if "img" not in rec:
                 hit = by_stem.get(stem) or by_stem.get(stem + "_front")
-                if not hit:        # the hub may have altered punctuation in the file name: fall back to the collector number
+                if not hit and not by_position:        # the hub may have altered punctuation in the file name: fall back to the collector number
                     same = [f for f in files if f.split("_")[0] == str(c.get("number"))]
                     hit = same[0] if len(same) == 1 else None
                 if hit:

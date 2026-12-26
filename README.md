@@ -77,6 +77,7 @@ Each hub becomes its own source (`cards-<owner>.json`). Tokens are skipped.
 | Revolution | the 24 expansion sets | 6,704 |
 | MSEM | 75 regular sets and the new cards from 8 Masters sets | 16,639 |
 | AlexDodgerZ set hub | Another Day in Cirrusea (ADC) | 276 |
+| CanterburyEgg set hub (`magictheegg`) | 23 sets: all but Eggacy Masters and the 8 sets MSEM or Revolution already supplied | 5,332 |
 
 Not imported: Revolution's Planechase and Renegades sets; MSEM's Champions, Secret Lair, Mana Pool and other promo sets.
 

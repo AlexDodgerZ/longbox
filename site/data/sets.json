@@ -1078,5 +1078,235 @@
   "setSize": 276,
   "base": "https://raw.githubusercontent.com/AlexDodgerZ/AlexDodgerZ.github.io/c83bada1fa380a0c1a324fc5411780db2f343a1a/sets/ADC-files/img/",
   "credit": "https://alexdodgerz.github.io/sets/ADC"
+ },
+ "magictheegg_AEX": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "AEX",
+  "name": "Aldmore Explorations",
+  "released": "",
+  "setSize": 274,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/AEX-files/img/",
+  "credit": "https://magictheegg.github.io/sets/AEX"
+ },
+ "magictheegg_AGH": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "AGH",
+  "name": "Aghesh Unraveled",
+  "released": "",
+  "setSize": 160,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/AGH-files/img/",
+  "credit": "https://magictheegg.github.io/sets/AGH"
+ },
+ "magictheegg_AOD": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "AOD",
+  "name": "Ascent of Deities",
+  "released": "",
+  "setSize": 160,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/AOD-files/img/",
+  "credit": "https://magictheegg.github.io/sets/AOD"
+ },
+ "magictheegg_ATR": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "ATR",
+  "name": "The Shattered Pantheon of Atros",
+  "released": "",
+  "setSize": 266,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/ATR-files/img/",
+  "credit": "https://magictheegg.github.io/sets/ATR"
+ },
+ "magictheegg_BLD": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "BLD",
+  "name": "Bloodborne",
+  "released": "",
+  "setSize": 195,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/BLD-files/img/",
+  "credit": "https://magictheegg.github.io/sets/BLD"
+ },
+ "magictheegg_FAE": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "FAE",
+  "name": "Faerie Tales",
+  "released": "",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/FAE-files/img/",
+  "credit": "https://magictheegg.github.io/sets/FAE"
+ },
+ "magictheegg_FAU": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "FAU",
+  "name": "Fields of Gold",
+  "released": "",
+  "setSize": 249,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/FAU-files/img/",
+  "credit": "https://magictheegg.github.io/sets/FAU"
+ },
+ "magictheegg_GLC": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "GLC",
+  "name": "Glacia",
+  "released": "",
+  "setSize": 240,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/GLC-files/img/",
+  "credit": "https://magictheegg.github.io/sets/GLC"
+ },
+ "magictheegg_GOD": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "GOD",
+  "name": "Godspine",
+  "released": "",
+  "setSize": 265,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/GOD-files/img/",
+  "credit": "https://magictheegg.github.io/sets/GOD"
+ },
+ "magictheegg_GSC": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "GSC",
+  "name": "Ghariv, the Sacred City",
+  "released": "",
+  "setSize": 254,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/GSC-files/img/",
+  "credit": "https://magictheegg.github.io/sets/GSC"
+ },
+ "magictheegg_GSM": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "GSM",
+  "name": "Golden Shores of Shiryen (Vehicles)",
+  "released": "",
+  "setSize": 38,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/GSM-files/img/",
+  "credit": "https://magictheegg.github.io/sets/GSM"
+ },
+ "magictheegg_GSS": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "GSS",
+  "name": "Golden Shores of Shiryen",
+  "released": "",
+  "setSize": 221,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/GSS-files/img/",
+  "credit": "https://magictheegg.github.io/sets/GSS"
+ },
+ "magictheegg_ICH": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "ICH",
+  "name": "Ichatca",
+  "released": "",
+  "setSize": 245,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/ICH-files/img/",
+  "credit": "https://magictheegg.github.io/sets/ICH"
+ },
+ "magictheegg_ICO": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "ICO",
+  "name": "Inner Coriansa",
+  "released": "",
+  "setSize": 291,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/ICO-files/img/",
+  "credit": "https://magictheegg.github.io/sets/ICO"
+ },
+ "magictheegg_KND": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "KND",
+  "name": "Kahembo: New Dawn",
+  "released": "",
+  "setSize": 283,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/KND-files/img/",
+  "credit": "https://magictheegg.github.io/sets/KND"
+ },
+ "magictheegg_MSR": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "MSR",
+  "name": "Realms of Mashara",
+  "released": "",
+  "setSize": 240,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/MSR-files/img/",
+  "credit": "https://magictheegg.github.io/sets/MSR"
+ },
+ "magictheegg_MVA": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "MVA",
+  "name": "Multiverse Academy",
+  "released": "",
+  "setSize": 204,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/MVA-files/img/",
+  "credit": "https://magictheegg.github.io/sets/MVA"
+ },
+ "magictheegg_SAS": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "SAS",
+  "name": "Shiryen: Sail and Steam",
+  "released": "",
+  "setSize": 266,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/SAS-files/img/",
+  "credit": "https://magictheegg.github.io/sets/SAS"
+ },
+ "magictheegg_SGB": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "SGB",
+  "name": "Strombo’s Grand Banquet",
+  "released": "",
+  "setSize": 201,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/SGB-files/img/",
+  "credit": "https://magictheegg.github.io/sets/SGB"
+ },
+ "magictheegg_SHF": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "SHF",
+  "name": "The Starholme Frontier",
+  "released": "",
+  "setSize": 277,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/SHF-files/img/",
+  "credit": "https://magictheegg.github.io/sets/SHF"
+ },
+ "magictheegg_TWB": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "TWB",
+  "name": "The World Beneath",
+  "released": "",
+  "setSize": 226,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/TWB-files/img/",
+  "credit": "https://magictheegg.github.io/sets/TWB"
+ },
+ "magictheegg_UND": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "UND",
+  "name": "The Underhalls",
+  "released": "",
+  "setSize": 264,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/UND-files/img/",
+  "credit": "https://magictheegg.github.io/sets/UND"
+ },
+ "magictheegg_WAS": {
+  "src": "magictheegg",
+  "srcName": "CanterburyEgg set hub",
+  "code": "WAS",
+  "name": "Weir Astele",
+  "released": "",
+  "setSize": 259,
+  "base": "https://raw.githubusercontent.com/magictheegg/magictheegg.github.io/d90a2262fa6853bd18a3c6db84cc9a1ed6aca8ee/sets/WAS-files/img/",
+  "credit": "https://magictheegg.github.io/sets/WAS"
  }
 }
