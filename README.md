@@ -79,6 +79,12 @@ Each hub becomes its own source (`cards-<owner>.json`). Tokens are skipped.
 | AlexDodgerZ set hub | Another Day in Cirrusea (ADC) | 276 |
 | CanterburyEgg set hub (`magictheegg`) | 23 sets: all but Eggacy Masters and the 8 sets MSEM or Revolution already supplied | 5,332 |
 | Zangy set hub (`dnazangy`) | 14 sets: all but the two cubes and the 8 sets MSEM or Revolution already supplied | 4,124 |
+| Parasign set hub (`parasign0`) | Evolution on Srai-Val-Nul, Nightmares of Tremethys | 579 |
+| DrChipmunk set hub (`drchipmunk`) | Blood and Velvet, Clearingsong, Escape From Limbo, Perennial Ultimatum | 1,072 |
+| Schwa set hub (`schwa77`) | Seas of Krakonos, Midnight Omens of Xogoa | 482 |
+| Scribbl set hub (`scribbl16`) | Anachrond Reforged | 287 |
+| Provocative set hub (`provocativemtg`) | Confluence, Kitsuo: the Last Bloom, The Solitudines, The Lands Between, Valdrasil: Ascension, Veilweep, Valdrasil: Voyage to Infinity, Wylds of Derrigoa | 2,371 |
+| Mako set hub (`broteinmanganiello`) | Hirokage: Blade of Shadows, Dawn on New Phyrexia | 569 |
 
 Not imported: Revolution's Planechase and Renegades sets; MSEM's Champions, Secret Lair, Mana Pool and other promo sets.
 

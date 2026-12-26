@@ -303,10 +303,12 @@ function hue(id) { let n = 0; for (const ch of id) n = (n * 31 + ch.charCodeAt(0
 function picURL(x, c) { const s = SETS[c.src + "_" + c.set]; return s && s.base && x.img ? s.base + encodeURIComponent(x.img) : ""; }
 const WIDE = new Map();           // picture URL -> whether it turned out to be sideways, once it has loaded
 const isWide = (x, c) => WIDE.has(picURL(x, c)) ? WIDE.get(picURL(x, c)) : c.layout === "split";   // until then, guess from the layout
+const isTurned = (x, c) => !!x.turn && WIDE.get(picURL(x, c)) !== true;   // flagged as turned, unless the picture itself turned out to be sideways
 function pictureOf(x, c, alt) {
   const url = picURL(x, c);
   const img = h("img", { src: url, alt: alt || "", loading: "lazy", width: 375, height: 523, class: isWide(x, c) ? "wide" : null });
-  img.addEventListener("load", () => { const wide = img.naturalWidth > img.naturalHeight; WIDE.set(url, wide); img.classList.toggle("wide", wide); }, { once: true });
+  img.addEventListener("load", () => { const wide = img.naturalWidth > img.naturalHeight; WIDE.set(url, wide); img.classList.toggle("wide", wide);
+    if (wide && img.parentElement && img.parentElement.classList.contains("turned")) img.parentElement.replaceWith(img); }, { once: true });
   img.addEventListener("error", () => img.replaceWith(h("span", { class: "no-pic", text: x.name || c.name })), { once: true });
   return img;
 }
@@ -666,7 +668,7 @@ function renderDetail() {
   }
   const faces = c.faces || [c], withImg = faces.filter(f => f.img), f = faces[Math.min(face, faces.length - 1)];
   const shown = withImg.length > 1 && f.img ? f : c;
-  if (shown.img) { const im = pictureOf(shown, c, c.name + " card image"); im.removeAttribute("loading"); el.append(shown.turn ? h("div", { class: "turned" }, im) : im); }
+  if (shown.img) { const im = pictureOf(shown, c, c.name + " card image"); im.removeAttribute("loading"); el.append(isTurned(shown, c) ? h("div", { class: "turned" }, im) : im); }
   if (withImg.length > 1) el.append(h("button", { class: "btn", type: "button", style: "margin-top:8px", data: { act: "flip" } }, "Show other face"));
   for (const x of (c.layout === "split" || withImg.length < 2 ? faces : [f])) {
     el.append(h("h2", {}, h("span", { text: x.name }), h("span", {}, mana(x.cost))), h("p", { class: "type", text: x.type }));
@@ -830,13 +832,13 @@ $("#list").addEventListener("mouseover", e => {
     if (!t.isConnected) return;
     const p = $("#peek"), r = t.getBoundingClientRect(), gap = 12;
     const faces = (c.faces || []).filter(f => f.img), shown = faces.length > 1 ? faces : [c];
-    const sizes = shown.map(x => isWide(x, c) || x.turn ? [523, 375] : [375, 523]);
+    const sizes = shown.map(x => isWide(x, c) || x.turn ? [523, 375] : [375, 523]);   // sideways either way; isTurned says whether it needs turning
     const fullW = sizes.reduce((n, z) => n + z[0], 0) + 10 * (shown.length - 1), fullH = Math.max(...sizes.map(z => z[1]));
     const k = Math.min(1, (innerWidth - 16) / fullW, (innerHeight - 16) / fullH), W = fullW * k, H = fullH * k;
     if (p.dataset.id !== c.id) {
       p.dataset.id = c.id;
       p.replaceChildren(...shown.map((x, i) => { const box = `width:${sizes[i][0] * k}px;height:${sizes[i][1] * k}px`;
-        return x.turn ? h("div", { class: "turned", style: box }, h("img", { src: picURL(x, c), alt: "" })) : h("img", { src: picURL(x, c), alt: "", style: box }); }));
+        return isTurned(x, c) ? h("div", { class: "turned", style: box }, h("img", { src: picURL(x, c), alt: "" })) : h("img", { src: picURL(x, c), alt: "", style: box }); }));
     }
     let left = r.right + gap;
     if (left + W > innerWidth - 8) left = r.left - gap - W;

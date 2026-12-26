@@ -1448,5 +1448,195 @@
   "setSize": 316,
   "base": "https://raw.githubusercontent.com/dnazangy/dnazangy.github.io/df64900c42e1d802be30756a02e0e4aa28976aba/sets/ZNU-files/img/",
   "credit": "https://dnazangy.github.io/sets/ZNU"
+ },
+ "parasign0_EVO": {
+  "src": "parasign0",
+  "srcName": "Parasign set hub",
+  "code": "EVO",
+  "name": "Evolution on Srai-Val-Nul",
+  "released": "",
+  "setSize": 292,
+  "base": "https://raw.githubusercontent.com/parasign-0/parasign-0.github.io/ef1ecb0ef5f045ddfa5a6d2ff9812736bfd40e1c/sets/EVO-files/img/",
+  "credit": "https://parasign-0.github.io/sets/EVO"
+ },
+ "parasign0_NOT": {
+  "src": "parasign0",
+  "srcName": "Parasign set hub",
+  "code": "NOT",
+  "name": "Nightmares of Tremethys",
+  "released": "",
+  "setSize": 287,
+  "base": "https://raw.githubusercontent.com/parasign-0/parasign-0.github.io/ef1ecb0ef5f045ddfa5a6d2ff9812736bfd40e1c/sets/NOT-files/img/",
+  "credit": "https://parasign-0.github.io/sets/NOT"
+ },
+ "drchipmunk_BLV": {
+  "src": "drchipmunk",
+  "srcName": "DrChipmunk set hub",
+  "code": "BLV",
+  "name": "Blood and Velvet",
+  "released": "",
+  "setSize": 281,
+  "base": "https://raw.githubusercontent.com/drchipmunk/drchipmunk.github.io/fd688ae39bd62161e93422be556d2a91a294ea1a/sets/BLV-files/img/",
+  "credit": "https://drchipmunk.github.io/sets/BLV"
+ },
+ "drchipmunk_CLE": {
+  "src": "drchipmunk",
+  "srcName": "DrChipmunk set hub",
+  "code": "CLE",
+  "name": "Clearingsong",
+  "released": "",
+  "setSize": 276,
+  "base": "https://raw.githubusercontent.com/drchipmunk/drchipmunk.github.io/fd688ae39bd62161e93422be556d2a91a294ea1a/sets/CLE-files/img/",
+  "credit": "https://drchipmunk.github.io/sets/CLE"
+ },
+ "drchipmunk_LIM": {
+  "src": "drchipmunk",
+  "srcName": "DrChipmunk set hub",
+  "code": "LIM",
+  "name": "Escape From Limbo",
+  "released": "",
+  "setSize": 256,
+  "base": "https://raw.githubusercontent.com/drchipmunk/drchipmunk.github.io/fd688ae39bd62161e93422be556d2a91a294ea1a/sets/LIM-files/img/",
+  "credit": "https://drchipmunk.github.io/sets/LIM"
+ },
+ "drchipmunk_PRU": {
+  "src": "drchipmunk",
+  "srcName": "DrChipmunk set hub",
+  "code": "PRU",
+  "name": "Perennial Ultimatum",
+  "released": "",
+  "setSize": 259,
+  "base": "https://raw.githubusercontent.com/drchipmunk/drchipmunk.github.io/fd688ae39bd62161e93422be556d2a91a294ea1a/sets/PRU-files/img/",
+  "credit": "https://drchipmunk.github.io/sets/PRU"
+ },
+ "schwa77_KRK": {
+  "src": "schwa77",
+  "srcName": "Schwa set hub",
+  "code": "KRK",
+  "name": "Seas of Krakonos",
+  "released": "",
+  "setSize": 272,
+  "base": "https://raw.githubusercontent.com/schwa77/schwa77.github.io/82d6e8a77586433ad8d7bc490df2744f983811eb/sets/KRK-files/img/",
+  "credit": "https://schwa77.github.io/sets/KRK"
+ },
+ "schwa77_MOX": {
+  "src": "schwa77",
+  "srcName": "Schwa set hub",
+  "code": "MOX",
+  "name": "Midnight Omens of Xogoa",
+  "released": "",
+  "setSize": 210,
+  "base": "https://raw.githubusercontent.com/schwa77/schwa77.github.io/82d6e8a77586433ad8d7bc490df2744f983811eb/sets/MOX-files/img/",
+  "credit": "https://schwa77.github.io/sets/MOX"
+ },
+ "scribbl16_AND": {
+  "src": "scribbl16",
+  "srcName": "Scribbl set hub",
+  "code": "AND",
+  "name": "Anachrond Reforged",
+  "released": "",
+  "setSize": 287,
+  "base": "https://raw.githubusercontent.com/scribbl16/scribbl16.github.io/bf1ef360d6cc9f79ec0063cd678ec2265af483fd/sets/AND-files/img/",
+  "credit": "https://scribbl16.github.io/sets/AND"
+ },
+ "provocativemtg_CNF": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "CNF",
+  "name": "Confluence",
+  "released": "",
+  "setSize": 311,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/CNF-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/CNF"
+ },
+ "provocativemtg_KLB": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "KLB",
+  "name": "Kitsuo: the Last Bloom",
+  "released": "",
+  "setSize": 300,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/KLB-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/KLB"
+ },
+ "provocativemtg_SOL": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "SOL",
+  "name": "The Solitudines",
+  "released": "",
+  "setSize": 262,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/SOL-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/SOL"
+ },
+ "provocativemtg_TLB": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "TLB",
+  "name": "The Lands Between",
+  "released": "",
+  "setSize": 325,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/TLB-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/TLB"
+ },
+ "provocativemtg_VLA": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "VLA",
+  "name": "Valdrasil: Ascension",
+  "released": "",
+  "setSize": 291,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/VLA-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/VLA"
+ },
+ "provocativemtg_VWP": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "VWP",
+  "name": "Veilweep",
+  "released": "",
+  "setSize": 282,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/VWP-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/VWP"
+ },
+ "provocativemtg_VYI": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "VYI",
+  "name": "Valdrasil: Voyage to Infinity",
+  "released": "",
+  "setSize": 300,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/VYI-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/VYI"
+ },
+ "provocativemtg_WOD": {
+  "src": "provocativemtg",
+  "srcName": "Provocative set hub",
+  "code": "WOD",
+  "name": "Wylds of Derrigoa",
+  "released": "",
+  "setSize": 300,
+  "base": "https://raw.githubusercontent.com/provocativemtg/provocativemtg.github.io/26fa5ca78cdb8570cf799e7eb7e460950f06dbb9/sets/WOD-files/img/",
+  "credit": "https://provocativemtg.github.io/sets/WOD"
+ },
+ "broteinmanganiello_HBS": {
+  "src": "broteinmanganiello",
+  "srcName": "Mako set hub",
+  "code": "HBS",
+  "name": "Hirokage: Blade of Shadows",
+  "released": "",
+  "setSize": 272,
+  "base": "https://raw.githubusercontent.com/brotein-manganiello/brotein-manganiello.github.io/1f7d640c633863e6b19f89f5f9a804a6fba03189/sets/HBS-files/img/",
+  "credit": "https://brotein-manganiello.github.io/sets/HBS"
+ },
+ "broteinmanganiello_DNP": {
+  "src": "broteinmanganiello",
+  "srcName": "Mako set hub",
+  "code": "DNP",
+  "name": "Dawn on New Phyrexia",
+  "released": "",
+  "setSize": 297,
+  "base": "https://raw.githubusercontent.com/brotein-manganiello/brotein-manganiello.github.io/1f7d640c633863e6b19f89f5f9a804a6fba03189/sets/DNP-files/img/",
+  "credit": "https://brotein-manganiello.github.io/sets/DNP"
  }
 }

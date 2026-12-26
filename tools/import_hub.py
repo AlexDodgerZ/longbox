@@ -35,8 +35,11 @@ def mana_value(cost):
 
 
 def face(c, n=""):
-    blocks = [c.get("rules_text" + n), c.get("special_text" + n)] + ([c.get("rules_text3")] if not n else [])   # special_text holds loyalty abilities and the like
-    text = "\n".join(t for t in map(plain, blocks) if t)
+    blocks = [plain(c.get("rules_text" + n)), plain(c.get("special_text" + n))]   # special_text holds loyalty abilities and the like
+    shared = plain(c.get("rules_text3"))          # a text box both halves share (fuse and the like); some sets repeat the back face's text here
+    if shared and not n and shared not in plain(c.get("rules_text")) and shared not in plain(c.get("rules_text2")):
+        blocks.append(shared)
+    text = "\n".join(t for t in blocks if t)
     f = {"name": c["card_name" + n].strip(), "cost": c.get("cost" + n) or "", "type": c.get("type" + n) or "", "text": text}
     pt = (c.get("pt" + n) or "").strip()
     if "/" in pt:
@@ -56,7 +59,9 @@ def main():
     ap.add_argument("--source", help="short id for this hub in the pool (default: the owner's name, lowercased)")
     ap.add_argument("--label", help="name shown for this hub (default: '<owner> set hub')")
     ap.add_argument("--tokens", action="store_true", help="include tokens")
+    ap.add_argument("--name", action="append", default=[], metavar="CODE=Name", help="set name to show, when the hub leaves it blank or in capitals (repeatable)")
     a = ap.parse_args()
+    given = dict(x.split("=", 1) for x in a.name)
     owner, name = a.github.split("/")
     source = a.source or re.sub(r"[^a-z0-9]", "", owner.lower())
     label = a.label or "%s set hub" % owner
@@ -87,7 +92,7 @@ def main():
         cards, seen, skipped, no_img = [], set(), 0, []
         for c in data["cards"]:
             shape = (c.get("shape") or "normal").lower()
-            if not a.tokens and ("token" in shape or (c.get("type") or "").startswith("Token")):
+            if not (c.get("type") or "").strip() or (not a.tokens and ("token" in shape or c["type"].startswith("Token"))):   # no type line: a reminder card, not a card
                 skipped += 1
                 continue
             two = bool(c.get("card_name2"))
@@ -139,7 +144,7 @@ def main():
             del pool[old]
         pool.update({c["id"]: c for c in cards})
         sets["%s_%s" % (source, code)] = {
-            "src": source, "srcName": label, "code": code, "name": data.get("name") or names.get(code, code), "released": "", "setSize": len(cards),
+            "src": source, "srcName": label, "code": code, "name": given.get(code) or data.get("name") or names.get(code) or code, "released": "", "setSize": len(cards),
             "base": "https://raw.githubusercontent.com/%s/%s/%s" % (a.github, commit, folder),
             "credit": "%ssets/%s" % (site, code),
         }
