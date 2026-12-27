@@ -29,6 +29,13 @@ target size: a card is in or out.
   search by list; `in:` looks at cubes only.
 - Lists are saved with the cubes in `cubes.json`. A list's id starts with `l`, a cube's with `c`.
 
+## On a phone
+
+Below 860px wide the site switches to a touch layout: a one-row header, filters folded behind **Options** (with quick
+type, cost and rarity pickers, and S/M/L card size), Main/Maybe buttons under each card, and a full-screen card viewer
+with previous/next, swipe, and the add buttons pinned at the bottom. The browser's Back closes the viewer.
+In DuckDuckGo, fireproof the site, or the Fire Button erases the lists and token kept in the browser.
+
 ## Sources
 
 | Source | Repo | Data file |

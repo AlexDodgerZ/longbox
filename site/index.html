@@ -47,10 +47,10 @@ button{cursor:pointer}
 <header class="top">
   <div class="brand"><h1>Longbox</h1><small id="pool-size" class="num"></small></div>
   <div class="search">
-    <input id="q" type="search" placeholder="Search cards, e.g. t:creature c:r mv<=2 o:dash" autocomplete="off" spellcheck="false" aria-label="Search cards">
+    <input id="q" type="search" placeholder="Search cards, e.g. t:creature c:r mv<=2 o:dash" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search cards">
     <button class="btn" id="help-btn" type="button" aria-label="Search syntax help">?</button>
   </div>
-  <div class="sync"><span id="sync" role="status"></span> <button class="btn" id="sync-btn" type="button">Sync and backup</button></div>
+  <div class="sync"><span id="sync" role="status"></span> <button class="btn" id="sync-btn" type="button" aria-label="Sync and backup"><i class="dot"></i><span class="long">Sync and backup</span><span class="short">Sync</span></button></div>
 </header>
 
 <style>
@@ -86,7 +86,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;backgro
 .curve i{display:block;width:100%;background:var(--accent);border-radius:2px 2px 0 0;min-height:1px}
 .scroll{overflow:auto;min-height:0;padding:14px 16px 40px}
 .empty{color:var(--muted);padding:32px 8px;max-width:56ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--tile,158px),1fr));gap:12px}
 .tile{position:relative;border-radius:9px}
 .tile-img{display:block;width:100%;padding:0;border:0;background:var(--line);border-radius:9px;overflow:hidden;aspect-ratio:375/523}
 .tile-img{position:relative}
@@ -138,13 +138,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;backgro
 .detail select{width:100%;padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
 .keys{color:var(--muted);font-size:13px}
 kbd{font:600 12px var(--body);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--bg)}
-.close-detail{display:none}
-@media (max-width:860px){
-  main{grid-template-columns:minmax(0,1fr)}
-  .detail{position:fixed;inset:0;z-index:5;background:var(--panel);border:0;display:none}
-  body.detail-open .detail{display:block}
-  .close-detail{display:inline-block;margin-bottom:10px}
-}
+
 </style>
 <main>
   <section class="work" aria-label="Cards">
@@ -233,6 +227,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
 <dialog id="sync-dlg">
   <h2>Sync and backup</h2>
   <p id="sync-state"></p>
+  <p class="note" id="ddg-note" hidden>In DuckDuckGo, the Fire Button erases the lists and token kept in this browser unless this site is fireproofed (browser menu, Fireproof This Site). Lists already saved to GitHub come back once the token is entered again.</p>
   <form id="token-form">
     <label for="gh-token">GitHub token for this browser</label>
     <input id="gh-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
@@ -251,13 +246,99 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
   </div>
   <div class="actions"><button class="btn" type="button" data-close>Close</button></div>
 </dialog>
+<style>
+/* ---------- phones and touch ----------
+   Plan: the cards get the screen. One-row header, filters folded behind Options, buttons under each card instead of on hover,
+   and a full-screen card viewer with previous/next, swipe, and the add buttons pinned at the bottom. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation}
+.dnav,.dact,.ctx,.opt-btn,.quick,.short,.dot{display:none}
+#list[data-size="s"] .grid{--tile:118px}
+#list[data-size="l"] .grid{--tile:236px}
+.toast button{margin-left:12px;border:0;background:transparent;color:inherit;font-weight:700;text-decoration:underline;padding:4px 0}
+@media (hover:none){
+  .tile-acts{position:static;opacity:1;margin-top:5px}
+  .tile-acts button{padding:9px 2px;font-size:13px;white-space:nowrap}
+  .tile .flag{top:8px}
+}
+@media (max-width:860px){
+  html{overscroll-behavior:none}
+  body{overflow:hidden}
+  @supports (height:100dvh){body{height:100dvh}}
+  input,select,textarea{font-size:16px!important}          /* anything smaller makes iOS zoom the page when the field is tapped */
+  .btn{padding:8px 11px}
+  .top{gap:8px;padding:8px 10px 6px}
+  .brand small{display:none}
+  .brand h1{font-size:18px}
+  .search{flex:1 1 0;min-width:0;max-width:none}
+  .search input{padding:8px 10px;-webkit-appearance:none;appearance:none}
+  .sync{display:contents}
+  #sync{display:none;order:9;flex-basis:100%}
+  #sync.bad{display:block}
+  .long{display:none}.short{display:inline}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;border:2px solid var(--muted)}
+  #sync-btn[data-state="saved"] .dot{background:var(--accent);border-color:var(--accent)}
+  #sync-btn[data-state="saving"] .dot{background:var(--m);border-color:var(--muted)}
+  #sync-btn[data-state="error"] .dot{background:var(--warn);border-color:var(--warn)}
+  .dividers{padding:0 8px;scrollbar-width:none}
+  .dividers::-webkit-scrollbar{display:none}
+  .tab{padding:9px 20px 8px}
+  .tab[aria-selected="true"]{padding-top:12px}
+  main{grid-template-columns:minmax(0,1fr)}
+  .bar{padding:8px 10px;gap:8px 10px}
+  .bar h2{font-size:18px}
+  .bar .grow{display:none}
+  .opt-btn{display:inline-block;margin-left:auto}
+  .ctx{display:block;flex-basis:100%;margin:0;color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar:not(.open)>:not(.keep){display:none}
+  .bar.open{max-height:64dvh;overflow:auto}
+  .bar.open .ctx{display:none}
+  .bar.open>label{flex:1 1 100%;font-size:14px}
+  .bar.open>label select,.bar.open>select{flex:1;min-width:0;max-width:none;padding:7px 8px}
+  .bar #list-sel{flex:1 1 120px;min-width:0;padding:7px 8px}
+  .quick{display:flex;gap:8px;flex:1 1 100%}
+  .quick select{flex:1;min-width:0;max-width:none;padding:7px 4px}
+  .chips{gap:6px}
+  .chip{width:36px;height:36px;font-size:14px}
+  .seg button{padding:7px 11px}
+  .bar input[type=checkbox]{width:20px;height:20px}
+  .scroll{padding:10px 10px 56px}
+  .cols{grid-template-columns:minmax(0,1fr);min-width:0;gap:10px}
+  .col{overflow:visible}
+  .col>h3{position:sticky;top:-10px;z-index:1;padding:8px 10px;border-radius:5px 5px 0 0}
+  .row{padding:10px;font-size:15px}
+  .detail{position:fixed;inset:0;z-index:5;background:var(--panel);border:0;display:none;padding:0 14px 96px;overscroll-behavior:contain}
+  body.detail-open .detail{display:block}
+  .dnav{display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:2;background:var(--panel);margin:0 -14px 12px;padding:8px 10px;border-bottom:1px solid var(--line)}
+  .dnav .pos{flex:1;text-align:center;color:var(--muted);font-size:13px}
+  .dnav .btn{min-width:46px;min-height:40px}
+  .dnav .btn:disabled{opacity:.4}
+  .detail>img,.detail>.turned{max-width:min(100%,400px);margin:0 auto}
+  .dact{display:flex;align-items:center;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+  .dact .name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+  .dact .btn{padding:11px 16px;min-width:84px}
+  .dact .btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .mem .seg button{padding:8px 12px}
+  .pill button{width:30px;height:30px}
+  dialog{max-height:calc(100dvh - 24px);overflow:auto}
+  .toast{left:10px;right:10px;bottom:12px;max-width:none}
+  body.detail-open .toast{bottom:84px}
+}
+@media (max-width:560px){          /* phones: a set number of cards across, chosen with Size */
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #list[data-size="s"] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  #list[data-size="l"] .grid{grid-template-columns:minmax(0,1fr);gap:18px;max-width:420px;margin:0 auto}
+  #list[data-size="s"] .tile-acts{gap:3px}
+  #list[data-size="s"] .tile-acts button{font-size:11px;padding:9px 0}
+}
+</style>
 <div class="peek" id="peek" hidden></div>
 <div class="toast" id="toast" role="alert" hidden></div>
 
 <script>
 "use strict";
 /* ---------- state ---------- */
-const S = { tab: "pool", q: { pool: "", cube: "", lists: "" }, chips: [], set: "", sort: "color", target: "", list: "", from: "", sel: "", board: "m", view: "cols", hideIn: false };
+const S = { tab: "pool", q: { pool: "", cube: "", lists: "" }, chips: [], set: "", sort: "color", target: "", list: "", from: "", sel: "", board: "m", view: "cols", hideIn: false,
+  size: "m", opts: false, ftype: "", fmv: "", frar: "" };       // size: cards across. opts: the phone's Options panel is open. f*: the phone's quick filters
 // tab: "pool", "lists" or a cube's id. target: the cube or list the pool adds to. list: the list open in the Lists tab. from: the list the pool is narrowed to.
 let CARDS = [], BYID = new Map(), SETS = {};
 const cubes = new Map();          // id -> {id, name, target, created, updated, cards:{cardId:"m"|"y"|""}}; holds the cubes and the lists
@@ -265,6 +346,9 @@ const isList = id => String(id)[0] === "l";   // a list's id starts with "l", a 
 const graves = new Map();         // id of a deleted cube -> when it was deleted, so the deletion reaches other devices
 let hover = "", VIEW = [], shown = 0, face = 0, viewKey = "";
 const warned = new Set();
+const MOBILE = matchMedia("(max-width:860px)");          // the phone layout; keep in step with the CSS
+// Multicolor cards run in this order under the default sort: the ten pairs, the ten trios, then four and five colors.
+const MULTI = ["WU", "UB", "BR", "RG", "GW", "WB", "UR", "BG", "RW", "GU", "WUG", "WUB", "UBR", "BRG", "RGW", "WBR", "URG", "BWG", "RWU", "GUB"].map(x => [...x].sort().join(""));
 const PAGE = 240;
 const CATS = [["W", "White", "w"], ["U", "Blue", "u"], ["B", "Black", "b"], ["R", "Red", "r"], ["G", "Green", "g"], ["M", "Multicolor", "m"], ["C", "Colorless", "c"], ["L", "Land", "l"]];
 const CAT_I = Object.fromEntries(CATS.map((c, i) => [c[0], i]));
@@ -299,13 +383,15 @@ function mana(str) {
   }
   return f;
 }
-function toast(msg) {
-  const t = $("#toast"); t.textContent = msg; t.hidden = false;
-  clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 6000);
+function toast(msg, undo) {          // undo: what to run if the Undo button is pressed
+  const t = $("#toast"); t.replaceChildren(msg);
+  if (undo) t.append(h("button", { type: "button", onclick: () => { t.hidden = true; undo(); } }, "Undo"));
+  t.hidden = false;
+  clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, undo ? 8000 : 6000);
 }
 function prefs(save) {
   try {
-    if (save) localStorage.setItem("longbox-prefs", JSON.stringify({ sort: S.sort, view: S.view, target: S.target, hideIn: S.hideIn, list: S.list, from: S.from }));
+    if (save) localStorage.setItem("longbox-prefs", JSON.stringify({ sort: S.sort, view: S.view, target: S.target, hideIn: S.hideIn, list: S.list, from: S.from, size: S.size }));
     else Object.assign(S, JSON.parse(localStorage.getItem("longbox-prefs") || "{}"));
   } catch (e) { /* storage is a convenience only */ }
 }
@@ -337,6 +423,7 @@ function prep(c) {
   const front = faces[0].type || c.type;
   c._cat = /\bLand\b/.test(front) ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors;
   c._tg = TYPES.find(t => new RegExp("\\b" + t + "\\b").test(front)) || "Other";
+  const mr = MULTI.indexOf([...c.colors].sort().join("")); c._mr = mr < 0 ? MULTI.length : mr;
   return c;
 }
 function member(cubeId, cardId) {
@@ -347,7 +434,7 @@ function cubeIds(cubeId, board) {
   return Object.keys(cube.cards || {}).filter(id => cube.cards[id] === board);
 }
 const sorters = {
-  color: (a, b) => CAT_I[a._cat] - CAT_I[b._cat] || (a._cat === "M" ? a.colors.localeCompare(b.colors) : 0) || a.mv - b.mv || a.name.localeCompare(b.name),
+  color: (a, b) => CAT_I[a._cat] - CAT_I[b._cat] || (a._cat === "M" ? a._mr - b._mr || a.colors.localeCompare(b.colors) : 0) || a.mv - b.mv || a.name.localeCompare(b.name),
   name: (a, b) => a.name.localeCompare(b.name),
   mv: (a, b) => a.mv - b.mv || a.name.localeCompare(b.name),
   set: (a, b) => a.set.localeCompare(b.set) || (parseInt(a.num) || 0) - (parseInt(b.num) || 0),
@@ -418,8 +505,8 @@ function compile(q) {
   return c => tests.every(t => t(c));
 }
 function filtered(cards, q) {
-  const ok = compile(q);
-  return cards.filter(c => ok(c) && (!S.chips.length || S.chips.includes(c._cat)) && (S.tab !== "pool" || !S.set || c.src + "_" + c.set === S.set));   // the set picker belongs to the pool
+  const ok = compile(q), quick = MOBILE.matches && (S.ftype || S.fmv !== "" || S.frar), type = S.ftype.toLowerCase();
+  return cards.filter(c => ok(c) && (!quick || ((!type || c._t.includes(type)) && (S.fmv === "" || (S.fmv === "7" ? c.mv >= 7 : Math.round(c.mv) === +S.fmv)) && (!S.frar || c.rarity === S.frar))) && (!S.chips.length || S.chips.includes(c._cat)) && (S.tab !== "pool" || !S.set || c.src + "_" + c.set === S.set));   // the set picker belongs to the pool
 }
 
 /* ---------- saving ----------
@@ -463,6 +550,7 @@ function setSync() {
   const el = $("#sync");
   const text = syncError || (!token ? "Lists are saved in this browser only" : pushing || dirty ? "Saving to GitHub…" : "Lists saved to GitHub");
   el.className = syncError ? "bad" : ""; el.textContent = text;
+  $("#sync-btn").dataset.state = syncError ? "error" : !token ? "local" : pushing || dirty ? "saving" : "saved";
 }
 function changed(cube) {
   if (cube) cube.updated = Date.now();
@@ -573,58 +661,77 @@ function chipRow() {
     h("button", { type: "button", class: "chip", title: name, "aria-label": name, "aria-pressed": String(S.chips.includes(k)), style: `--k:var(--${v})`, data: { chip: k } }, k)));
 }
 const SORTS = [["color", "Color, then mana value"], ["name", "Name"], ["mv", "Mana value"], ["set", "Set and number"], ["rarity", "Rarity"]];
+const QUICK_MV = [["", "Any cost"], ...["0", "1", "2", "3", "4", "5", "6"].map(n => [n, "Cost " + n]), ["7", "Cost 7+"]];
+const QUICK_RARITY = [["", "Any rarity"], ["common", "Common"], ["uncommon", "Uncommon"], ["rare", "Rare"], ["mythic", "Mythic"]];
+const activeFilters = () => S.chips.length + (S.tab === "pool" && S.set ? 1 : 0) + (MOBILE.matches ? !!S.ftype + (S.fmv !== "") + !!S.frar : 0);
 function renderBar(count) {
-  const bar = $("#bar"); bar.replaceChildren();
-  const setSel = h("select", { id: "set-sel", "aria-label": "Set" }, h("option", { value: "", selected: !S.set }, "All sets"));
-  for (const src of [...new Set(Object.values(SETS).map(x => x.srcName))].sort()) {          // sets grouped by format, newest first
-    setSel.append(h("optgroup", { label: src }, Object.entries(SETS).filter(([, x]) => x.srcName === src).sort((a, b) => b[1].released.localeCompare(a[1].released) || a[1].name.localeCompare(b[1].name))
-      .map(([k, x]) => h("option", { value: k, selected: k === S.set }, `${x.name} (${x.code})`))));
-  }
+  const bar = $("#bar"); bar.replaceChildren(); bar.classList.toggle("open", S.opts);
+  // On a phone the bar shows only what is marked "keep"; the rest folds behind the Options button.
+  const keep = e => { e.classList.add("keep"); return e; };
+  const nf = activeFilters();
+  const opt = keep(h("button", { class: "btn opt-btn", type: "button", "aria-expanded": String(S.opts), data: { act: "options" } }, S.opts ? "Done" : nf ? `Options (${nf})` : "Options"));
+  const quick = h("span", { class: "quick", role: "group", "aria-label": "Quick filters" },
+    select("ftype-sel", S.ftype, [["", "Any type"], ...TYPES.map(t => [t, t])], "Card type"),
+    select("fmv-sel", S.fmv, QUICK_MV, "Mana value"), select("frar-sel", S.frar, QUICK_RARITY, "Rarity"));
+  const sort = () => h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort"));
+  const size = () => h("label", {}, "Size", seg("Card size", S.size, [["s", "S"], ["m", "M"], ["l", "L"]], "size"));
+  const clear = nf ? h("button", { class: "btn", type: "button", data: { act: "clear-filters" } }, "Clear filters") : "";
+  const counted = text => keep(h("span", { class: "num", id: "count", text }));
+  const n = count + (count === 1 ? " card" : " cards");
   if (S.tab === "pool") {
-    bar.append(h("h2", { text: "Card pool" }), h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
-      setSel, h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }));
-    const lists = sortedLists(), mine = sortedCubes();
+    const setSel = h("select", { id: "set-sel", "aria-label": "Set" }, h("option", { value: "", selected: !S.set }, "All sets"));
+    for (const src of [...new Set(Object.values(SETS).map(x => x.srcName))].sort()) {          // sets grouped by format, newest first
+      setSel.append(h("optgroup", { label: src }, Object.entries(SETS).filter(([, x]) => x.srcName === src).sort((a, b) => b[1].released.localeCompare(a[1].released) || a[1].name.localeCompare(b[1].name))
+        .map(([k, x]) => h("option", { value: k, selected: k === S.set }, `${x.name} (${x.code})`))));
+    }
+    const lists = sortedLists(), mine = sortedCubes(), tgt = cubes.get(S.target), from = cubes.get(S.from);
+    bar.append(keep(h("h2", { text: "Card pool" })), counted(n), opt);
+    const ctx = [tgt && "Adding to " + tgt.name, from && "showing only " + from.name, tgt && S.hideIn && "hiding cards already in it"].filter(Boolean).join(" \u00b7 ");
+    if (ctx) bar.append(keep(h("p", { class: "ctx", text: ctx })));
+    bar.append(chipRow(), quick, setSel, sort(), size(), h("span", { class: "grow" }));
     if (lists.length) {          // narrow the pool to one list while filling a cube
-      const from = select("from-sel", S.from, [["", "Whole pool"], ...listOptions()], "Show the whole pool or one list");
-      if (S.from) from.className = "on";
-      bar.append(h("label", {}, "Show", from));
+      const fromSel = select("from-sel", S.from, [["", "Whole pool"], ...listOptions()], "Show the whole pool or one list");
+      if (S.from) fromSel.className = "on";
+      bar.append(h("label", {}, "Show", fromSel));
     }
     if (cubes.size) {
-      const tgt = h("select", { id: "target-sel", "aria-label": "Cube or list to add cards to" });
-      if (mine.length) tgt.append(h("optgroup", { label: "Cubes" }, mine.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
-      if (lists.length) tgt.append(h("optgroup", { label: "Lists" }, lists.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
-      bar.append(h("label", {}, "Adding to", tgt),
+      const tgtSel = h("select", { id: "target-sel", "aria-label": "Cube or list to add cards to" });
+      if (mine.length) tgtSel.append(h("optgroup", { label: "Cubes" }, mine.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
+      if (lists.length) tgtSel.append(h("optgroup", { label: "Lists" }, lists.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
+      bar.append(h("label", {}, "Adding to", tgtSel),
         h("label", {}, h("input", { type: "checkbox", id: "hide-in", checked: S.hideIn }), "Hide cards already in it"));
     } else {
-      bar.append(h("button", { class: "btn primary", data: { act: "new-cube" } }, "Make your first cube"));
+      bar.append(keep(h("button", { class: "btn primary", data: { act: "new-cube" } }, "Make your first cube")));
     }
+    bar.append(clear);
     return;
   }
   if (S.tab === "lists") {
     const list = cubes.get(S.list);
-    bar.append(h("h2", { text: "Lists" }));
+    bar.append(keep(h("h2", { text: "Lists" })));
     if (list) {
-      bar.append(select("list-sel", S.list, listOptions(), "List to look at"),
-        h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
-        h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }),
-        h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool"),
+      bar.append(keep(select("list-sel", S.list, listOptions(), "List to look at")), counted(n),
+        keep(h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool")), opt,
+        chipRow(), quick, sort(), size(), h("span", { class: "grow" }),
         h("button", { class: "btn", data: { act: "paste" } }, "Add names"),
         h("button", { class: "btn", data: { act: "copy" } }, "Copy list"),
         h("button", { class: "btn", data: { act: "edit-list" } }, "Rename or delete"));
     }
-    bar.append(h("button", { class: "btn" + (list ? "" : " primary"), data: { act: "new-list" } }, "New list"));
+    const fresh = h("button", { class: "btn" + (list ? "" : " primary"), data: { act: "new-list" } }, "New list");
+    bar.append(list ? fresh : keep(fresh), clear);
     return;
   }
   const cube = cubes.get(S.tab); if (!cube) return;
   const main = cubeIds(cube.id, "m"), maybe = cubeIds(cube.id, "y");
-  bar.append(h("h2", { text: cube.name }),
-    h("span", { class: "num", text: `${main.length} of ${cube.target} main, ${maybe.length} maybe` }),
-    seg("Board", S.board, [["m", "Main"], ["y", "Maybe"]], "board"), seg("View", S.view, [["cols", "Columns"], ["grid", "Images"]], "view"), chipRow(),
-    S.view === "grid" ? h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")) : "", h("span", { class: "grow" }),
-    h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool"),
+  bar.append(keep(h("h2", { text: cube.name })),
+    keep(h("span", { class: "num", text: `${main.length} of ${cube.target} main, ${maybe.length} maybe` })),
+    keep(seg("Board", S.board, [["m", "Main"], ["y", "Maybe"]], "board")),
+    keep(h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool")), opt,
+    seg("View", S.view, [["cols", "Columns"], ["grid", "Images"]], "view"), chipRow(), quick,
+    ...(S.view === "grid" ? [sort(), size()] : []), h("span", { class: "grow" }),
     h("button", { class: "btn", data: { act: "paste" } }, "Add a list"),
     h("button", { class: "btn", data: { act: "copy" } }, "Copy list"),
-    h("button", { class: "btn", data: { act: "edit-cube" } }, "Rename or resize"));
+    h("button", { class: "btn", data: { act: "edit-cube" } }, "Rename or resize"), clear);
   const cards = main.map(id => BYID.get(id)).filter(Boolean);
   if (cards.length) {
     const by = Object.fromEntries(CATS.map(c => [c[0], 0])); const curve = Array(8).fill(0);
@@ -668,7 +775,7 @@ function renderCols(cards) {
   const list = $("#list"); list.replaceChildren();
   const wrap = h("div", { class: "cols" });
   for (const [k, name, v] of CATS) {
-    const mine = cards.filter(c => c._cat === k).sort((a, b) => a.mv - b.mv || a.name.localeCompare(b.name));
+    const mine = cards.filter(c => c._cat === k).sort((a, b) => (k === "M" ? a._mr - b._mr || a.colors.localeCompare(b.colors) : 0) || a.mv - b.mv || a.name.localeCompare(b.name));
     const col = h("div", { class: "col", style: `--k:var(--${v})` }, h("h3", {}, name, h("span", { class: "num", text: mine.length })));
     for (const tg of [...TYPES, "Other"]) {
       const rows = mine.filter(c => c._tg === tg); if (!rows.length) continue;
@@ -703,7 +810,8 @@ function renderList() {
   if (!colsView()) cards.sort(sorters[S.sort] || sorters.color);
   else cards.sort(sorters.color);
   VIEW = cards.map(c => c.id);
-  const key = [S.tab, S.q.pool, S.q.cube, S.q.lists, S.list, S.from, S.chips, S.set, S.sort, S.board, S.view, S.hideIn].join("|");
+  list.dataset.size = S.size;
+  const key = [S.tab, S.q.pool, S.q.cube, S.q.lists, S.list, S.from, S.chips, S.set, S.sort, S.board, S.view, S.hideIn, S.ftype, S.fmv, S.frar].join("|");
   renderGrid.keep = key === viewKey ? shown : 0;
   const top = key === viewKey ? $("#scroll").scrollTop : 0; viewKey = key;
   renderBar(cards.length);
@@ -713,7 +821,12 @@ function renderList() {
 }
 function renderDetail() {
   const el = $("#detail"); el.replaceChildren();
-  el.append(h("button", { class: "btn close-detail", type: "button", data: { act: "close-detail" } }, "Back to cards"));
+  const at = VIEW.indexOf(S.sel);          // phones: this panel is the whole screen, so it carries its own way back and on
+  el.append(h("div", { class: "dnav" },
+    h("button", { class: "btn", type: "button", data: { act: "close-detail" } }, "‹ Cards"),
+    h("span", { class: "pos num", text: at >= 0 ? `${at + 1} of ${VIEW.length}` : "" }),
+    h("button", { class: "btn", type: "button", "aria-label": "Previous card", disabled: at === 0, data: { act: "prev" } }, "←"),
+    h("button", { class: "btn", type: "button", "aria-label": "Next card", disabled: at === VIEW.length - 1, data: { act: "next" } }, "→")));
   const c = BYID.get(hover) || BYID.get(S.sel);
   if (!c) {
     el.append(h("p", { class: "keys" }, "Pick a card to see it here and file it into your cubes and lists."),
@@ -751,11 +864,33 @@ function renderDetail() {
         h("span", { class: "seg", role: "group", "aria-label": cube.name },
           [["", "Out"], ["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { type: "button", "aria-pressed": String(m === v), data: { mem: cube.id, val: v, id: c.id } }, text)))));
     }
+  }  const tgt = cubes.get(activeCube());
+  if (tgt) {          // phones: the add buttons for the cube or list in use, pinned to the bottom of the screen
+    const m = member(tgt.id, c.id);
+    el.append(h("div", { class: "dact" }, h("span", { class: "name", text: tgt.name }), isList(tgt.id)
+      ? h("button", { class: "btn", type: "button", "aria-pressed": String(!!m), data: { put: "m", id: c.id } }, m ? "In list" : "Add to list")
+      : [["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { class: "btn", type: "button", "aria-pressed": String(m === v), data: { put: v, id: c.id } }, m === v ? "In " + text.toLowerCase() : text))));
   }
 }
 function render() { renderTabs(); renderList(); renderDetail(); $("#q").value = S.q[qKey()]; }
 function afterMembership() { render(); }
+let selAt = 0;          // where the selected card sat in the list, for when it has since left the list
+function step(dir) {          // to the next or previous card
+  if (!VIEW.length) return;
+  const i = VIEW.indexOf(S.sel), j = Math.max(0, Math.min(VIEW.length - 1, i < 0 ? (dir > 0 ? selAt : selAt - 1) : i + dir));
+  if (j >= shown && renderGrid.add && !colsView()) renderGrid.add();
+  pick(VIEW[j], true);
+}
+function openDetail() {          // phones: the card takes the screen, and the browser's Back (button or swipe) returns to the cards
+  if (!MOBILE.matches || document.body.classList.contains("detail-open")) return;
+  document.body.classList.add("detail-open");
+  history.pushState({ detail: 1 }, "");
+}
+function closeDetail() { if (history.state && history.state.detail) history.back(); else document.body.classList.remove("detail-open"); }
+window.addEventListener("popstate", () => document.body.classList.remove("detail-open"));
 function pick(id, scroll) {
+  const i = VIEW.indexOf(id); if (i >= 0) selAt = i;
+  $("#detail").scrollTop = 0;
   S.sel = id; face = 0; hover = "";
   for (const e of document.querySelectorAll(".is-sel")) e.classList.remove("is-sel");
   const el = $(`#list [data-id="${CSS.escape(id)}"]`);
@@ -810,6 +945,7 @@ $("#sync-btn").addEventListener("click", () => {
   $("#gh-token").value = "";
   $("#sync-state").textContent = token ? "This browser has a token and sends every change to GitHub." : "No token in this browser yet. Lists stay here until you add one.";
   $("#token-forget").hidden = !token;
+  $("#ddg-note").hidden = !(/DuckDuckGo/i.test(navigator.userAgent) || "duckduckgo" in navigator);
   $("#sync-dlg").showModal();
 });
 $("#token-form").addEventListener("submit", e => {
@@ -868,9 +1004,20 @@ document.addEventListener("click", e => {
   const t = e.target.closest("button, [data-close]"); if (!t) return;
   const d = t.dataset;
   if ("close" in d) { t.closest("dialog").close(); return; }
-  if (d.tab) { S.tab = d.tab; hover = ""; render(); return; }
-  if (d.pick) { pick(d.pick); document.body.classList.add("detail-open"); return; }
-  if (d.put) { setMember(activeCube(), d.id, d.put); return; }
+  if (d.tab) {
+    if (S.tab === d.tab) { $("#scroll").scrollTo({ top: 0, behavior: "smooth" }); return; }          // tapping the open tab again goes back to the top
+    S.tab = d.tab; S.opts = false; hover = ""; render(); return;
+  }
+  if (d.pick) { pick(d.pick); openDetail(); return; }
+  if (d.put) {
+    const cube = activeCube(), was = member(cube, d.id);
+    setMember(cube, d.id, d.put);
+    if (was && !member(cube, d.id)) {          // one tap took the card out: offer the way back
+      const c = BYID.get(d.id);
+      toast(`Removed ${c ? c.name : "the card"} from ${cubes.get(cube).name}.`, () => { write(cube, { cards: { [d.id]: was } }); afterMembership(); });
+    }
+    return;
+  }
   if (d.mem) { if (member(d.mem, d.id) !== d.val) { write(d.mem, { cards: { [d.id]: d.val } }); afterMembership(); } return; }
   if (d.chip) { S.chips = S.chips.includes(d.chip) ? S.chips.filter(x => x !== d.chip) : [...S.chips, d.chip]; renderList(); return; }
   if (d.set) { S[d.set] = d.val; prefs(true); renderList(); return; }
@@ -879,13 +1026,17 @@ document.addEventListener("click", e => {
     case "new-list": openCubeDialog("", "list"); break;
     case "edit-cube": openCubeDialog(S.tab); break;
     case "edit-list": openCubeDialog(S.list); break;
-    case "add-from-pool": S.target = activeCube(); if (S.from === S.target) S.from = ""; S.tab = "pool"; prefs(true); render(); $("#q").focus(); break;
+    case "options": S.opts = !S.opts; renderBar(VIEW.length); break;
+    case "clear-filters": S.chips = []; S.set = ""; S.ftype = S.fmv = S.frar = ""; renderList(); break;
+    case "prev": step(-1); break;
+    case "next": step(1); break;
+    case "add-from-pool": S.opts = false; S.target = activeCube(); if (S.from === S.target) S.from = ""; S.tab = "pool"; prefs(true); render(); $("#q").focus(); break;
     case "paste": $("#paste-title").textContent = (S.tab === "lists" ? "Add cards to " : "Add a list to ") + (cubes.get(activeCube())?.name || "this cube");
       $("#paste-board-row").hidden = S.tab === "lists"; $("#paste-board").value = S.board; $("#paste-dlg").showModal(); break;
     case "copy": copyList(); break;
     case "more": renderGrid.add(); break;
     case "flip": face = face ? 0 : 1; renderDetail(); break;
-    case "close-detail": document.body.classList.remove("detail-open"); break;
+    case "close-detail": closeDetail(); break;
   }
 });
 $("#help-btn").addEventListener("click", () => $("#help-dlg").showModal());
@@ -894,6 +1045,7 @@ document.addEventListener("change", e => {
   if (t.id === "list-add") { if (t.value) { write(t.value, { cards: { [t.dataset.id]: "m" } }); afterMembership(); } return; }
   if (t.id === "sort-sel") S.sort = t.value; else if (t.id === "set-sel") S.set = t.value;
   else if (t.id === "from-sel") S.from = t.value; else if (t.id === "list-sel") S.list = t.value;
+  else if (t.id === "ftype-sel") S.ftype = t.value; else if (t.id === "fmv-sel") S.fmv = t.value; else if (t.id === "frar-sel") S.frar = t.value;
   else if (t.id === "target-sel") S.target = t.value; else if (t.id === "hide-in") S.hideIn = t.checked; else return;
   prefs(true); renderList();
 });
@@ -945,9 +1097,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "/") { e.preventDefault(); $("#q").focus(); $("#q").select(); return; }
   if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
     if (!VIEW.length) return;
-    const i = VIEW.indexOf(S.sel), j = i < 0 ? 0 : Math.max(0, Math.min(VIEW.length - 1, i + (e.key === "ArrowRight" ? 1 : -1)));
-    if (j >= shown && renderGrid.add && !colsView()) renderGrid.add();
-    e.preventDefault(); pick(VIEW[j], true); return;
+    e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); return;
   }
   const k = e.key.toLowerCase(), cube = activeCube();
   if (!S.sel || !cube || !"myx".includes(k) || k.length !== 1) return;
@@ -960,9 +1110,23 @@ document.addEventListener("keydown", e => {
   if (leaves && !(S.tab === "pool" && k === "x")) S.sel = next;
   afterMembership();
 });
+/* Phones: swipe the open card left or right for the next or previous one. */
+let swipe = null;
+$("#detail").addEventListener("touchstart", e => { swipe = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() } : null; }, { passive: true });
+$("#detail").addEventListener("touchend", e => {
+  const s = swipe; swipe = null;
+  if (!s || !document.body.classList.contains("detail-open") || e.target.closest("select, .dact, .dnav")) return;
+  if (window.visualViewport && visualViewport.scale > 1.05) return;          // zoomed in: the finger is panning, not paging
+  const dx = e.changedTouches[0].clientX - s.x, dy = e.changedTouches[0].clientY - s.y;
+  if (Date.now() - s.t < 700 && Math.abs(dx) > 56 && Math.abs(dx) > 2 * Math.abs(dy)) step(dx < 0 ? 1 : -1);
+}, { passive: true });
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter") e.target.blur(); });          // puts the phone keyboard away
+MOBILE.addEventListener("change", () => { if (!MOBILE.matches) document.body.classList.remove("detail-open"); if (CARDS.length) renderList(); });
 /* ---------- boot ---------- */
 async function start() {
   prefs(false);
+  if (!"sml".includes(S.size) || S.size.length !== 1) S.size = "m";
+  if (MOBILE.matches) $("#q").placeholder = "Search cards";
   setSync(); renderDetail();
   try {
     const sets = await fetch("data/sets.json").then(r => { if (!r.ok) throw 0; return r.json(); });
