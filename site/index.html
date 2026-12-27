@@ -60,7 +60,7 @@ button{cursor:pointer}
 .tab[aria-selected="true"]{background:var(--panel);padding-top:10px}
 .tab.new{background:transparent;border-top-color:transparent;color:var(--accent);clip-path:none;padding-inline:12px}
 </style>
-<nav class="dividers" id="tabs" role="tablist" aria-label="Pool and cubes"></nav>
+<nav class="dividers" id="tabs" role="tablist" aria-label="Pool, lists and cubes"></nav>
 
 <style>
 main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;background:var(--panel);border-top:1px solid var(--line)}
@@ -70,6 +70,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;backgro
 .bar label{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px}
 .bar select{padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);max-width:280px}
 .bar .grow{flex:1}
+.bar select.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .seg button{border:0;background:transparent;padding:4px 10px;font-weight:600}
 .seg button+button{border-left:1px solid var(--line)}
@@ -129,6 +130,12 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0;backgro
 .detail h3{font:600 13px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:16px 0 6px}
 .mem{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 0}
 .mem span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.pill{display:inline-flex;align-items:center;gap:2px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:1px 3px 1px 10px;font-size:13px;background:var(--bg)}
+.pill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill button{flex:none;border:0;background:transparent;border-radius:50%;width:22px;height:22px;line-height:1;padding:0;font-weight:700;color:var(--muted)}
+.pill button:hover{background:var(--line);color:var(--ink)}
+.detail select{width:100%;padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
 .keys{color:var(--muted);font-size:13px}
 kbd{font:600 12px var(--body);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--bg)}
 .close-detail{display:none}
@@ -167,8 +174,10 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <h2 id="cube-dlg-title">New cube</h2>
     <label for="cube-name">Name</label>
     <input id="cube-name" required maxlength="60" autocomplete="off">
-    <label for="cube-size">Target size (cards in the main board)</label>
-    <input id="cube-size" type="number" min="1" max="2000" step="1" value="360">
+    <div id="cube-size-row">
+      <label for="cube-size">Target size (cards in the main board)</label>
+      <input id="cube-size" type="number" min="1" max="2000" step="1" value="360">
+    </div>
     <div class="actions">
       <button class="btn danger" type="button" id="cube-delete" hidden>Delete cube</button>
       <span style="flex:1"></span>
@@ -178,7 +187,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
   </form>
 </dialog>
 <dialog id="del-dlg">
-  <h2>Delete this cube?</h2>
+  <h2 id="del-title">Delete this cube?</h2>
   <p id="del-text"></p>
   <div class="actions"><button class="btn" type="button" data-close>Keep it</button><button class="btn danger" type="button" id="del-yes">Delete cube</button></div>
 </dialog>
@@ -187,8 +196,10 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <h2 id="paste-title">Add a list of cards</h2>
     <label for="paste-text">Card names, one per line</label>
     <textarea id="paste-text" spellcheck="false" placeholder="Abandoned Astrolabe&#10;Angel of Dismay&#10;Blind Wyvern (VST)"></textarea>
-    <label for="paste-board">Add to</label>
-    <select id="paste-board"><option value="m">Main board</option><option value="y">Maybe board</option></select>
+    <div id="paste-board-row">
+      <label for="paste-board">Add to</label>
+      <select id="paste-board"><option value="m">Main board</option><option value="y">Maybe board</option></select>
+    </div>
     <p class="note" id="paste-note">Only cards already in the pool can be added. Put a set code in brackets after a name if two sets share it.</p>
     <div class="actions"><button class="btn" type="button" data-close>Close</button><button class="btn primary" type="submit">Add cards</button></div>
   </form>
@@ -211,10 +222,11 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <tr><td><code>s:vst</code> <code>src:rev</code></td><td>Set, source format</td></tr>
     <tr><td><code>a:korpi</code> <code>d:reuben</code> <code>ft:starry</code></td><td>Artist, designer, flavor text</td></tr>
     <tr><td><code>in:"my cube"</code> <code>in:none</code> <code>in:any</code></td><td>Cards in a cube, in no cube, in any cube</td></tr>
+    <tr><td><code>list:"white one-drops"</code> <code>list:none</code> <code>list:any</code></td><td>Cards in a list, in no list, in any list</td></tr>
     <tr><td><code>is:dfc</code> <code>is:land</code> <code>is:permanent</code></td><td>Also <code>spell</code>, <code>split</code>, <code>promo</code></td></tr>
     <tr><td><code>-t:land</code></td><td>A minus sign excludes</td></tr>
   </table>
-  <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main, <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
+  <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main (or add, when adding to a list), <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
   <p class="note">Card data and pictures come from the public repositories of the Revolution and MSEM formats, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a> and <a href="https://github.com/cajunwritescode/MSEM" target="_blank" rel="noopener">cajunwritescode/MSEM</a>, and from designers' own set hubs. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
   <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
 </dialog>
@@ -245,9 +257,11 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
 <script>
 "use strict";
 /* ---------- state ---------- */
-const S = { tab: "pool", q: { pool: "", cube: "" }, chips: [], set: "", sort: "color", target: "", sel: "", board: "m", view: "cols", hideIn: false };
+const S = { tab: "pool", q: { pool: "", cube: "", lists: "" }, chips: [], set: "", sort: "color", target: "", list: "", from: "", sel: "", board: "m", view: "cols", hideIn: false };
+// tab: "pool", "lists" or a cube's id. target: the cube or list the pool adds to. list: the list open in the Lists tab. from: the list the pool is narrowed to.
 let CARDS = [], BYID = new Map(), SETS = {};
-const cubes = new Map();          // id -> {id, name, target, created, updated, cards:{cardId:"m"|"y"|""}}
+const cubes = new Map();          // id -> {id, name, target, created, updated, cards:{cardId:"m"|"y"|""}}; holds the cubes and the lists
+const isList = id => String(id)[0] === "l";   // a list's id starts with "l", a cube's with "c": the kind travels with the id, so no copy of the file can lose it
 const graves = new Map();         // id of a deleted cube -> when it was deleted, so the deletion reaches other devices
 let hover = "", VIEW = [], shown = 0, face = 0, viewKey = "";
 const warned = new Set();
@@ -291,7 +305,7 @@ function toast(msg) {
 }
 function prefs(save) {
   try {
-    if (save) localStorage.setItem("longbox-prefs", JSON.stringify({ sort: S.sort, view: S.view, target: S.target, hideIn: S.hideIn }));
+    if (save) localStorage.setItem("longbox-prefs", JSON.stringify({ sort: S.sort, view: S.view, target: S.target, hideIn: S.hideIn, list: S.list, from: S.from }));
     else Object.assign(S, JSON.parse(localStorage.getItem("longbox-prefs") || "{}"));
   } catch (e) { /* storage is a convenience only */ }
 }
@@ -385,13 +399,14 @@ function compile(q) {
       case "s": case "e": case "set": t = c => c.set.toLowerCase() === lv || (SETS[c.src + "_" + c.set]?.name || "").toLowerCase().includes(lv); break;
       case "src": case "f": case "format": t = c => c.src === lv || (c.also || []).includes(lv) || (SETS[c.src + "_" + c.set]?.srcName || "").toLowerCase().includes(lv); break;
       case "m": case "mana": { const w = lv.replace(/[{}]/g, ""); t = c => (c.cost || "").toLowerCase().replace(/[{}]/g, "").includes(w); break; }
-      case "in": case "cube":
+      case "in": case "cube": case "list": {
+        const lists = key === "list";
         t = c => {
-          const ids = [...cubes.keys()].filter(id => member(id, c.id));
+          const ids = [...cubes.keys()].filter(id => isList(id) === lists && member(id, c.id));
           if (lv === "any") return ids.length > 0;
           if (lv === "none") return ids.length === 0;
           return ids.some(id => cubes.get(id).name.toLowerCase().includes(lv));
-        }; break;
+        }; break; }
       case "is":
         t = c => lv === "dfc" ? !!c.faces && c.layout !== "split" : lv === "split" ? c.layout === "split" : lv === "promo" ? !!c.promo
           : lv === "land" ? c._cat === "L" : lv === "nonland" ? c._cat !== "L" : lv === "multicolor" ? c.colors.length > 1 : lv === "colorless" ? c.colors.length === 0
@@ -404,7 +419,7 @@ function compile(q) {
 }
 function filtered(cards, q) {
   const ok = compile(q);
-  return cards.filter(c => ok(c) && (!S.chips.length || S.chips.includes(c._cat)) && (!S.set || c.src + "_" + c.set === S.set));
+  return cards.filter(c => ok(c) && (!S.chips.length || S.chips.includes(c._cat)) && (S.tab !== "pool" || !S.set || c.src + "_" + c.set === S.set));   // the set picker belongs to the pool
 }
 
 /* ---------- saving ----------
@@ -429,7 +444,7 @@ function adopt(data) {
     if (!c || typeof c !== "object") continue;
     const cards = {};
     for (const [k, v] of Object.entries(c.cards || {})) if (v === "m" || v === "y" || v === "") cards[k] = v;
-    cubes.set(id, { id, name: String(c.name || "Untitled cube").slice(0, 60), target: Number(c.target) || 360, created: Number(c.created) || 0, updated: Number(c.updated) || 0, cards });
+    cubes.set(id, { id, name: String(c.name || (isList(id) ? "Untitled list" : "Untitled cube")).slice(0, 60), target: Number(c.target) || 360, created: Number(c.created) || 0, updated: Number(c.updated) || 0, cards });
   }
 }
 function merge(a, b) {                       // per cube, the more recently changed copy wins; a later deletion beats an earlier edit
@@ -487,7 +502,7 @@ async function push(retried) {
     const r = await fetch(API, { method: "PUT", headers: headers(), body: JSON.stringify(body) });
     if (r.status === 409 || r.status === 422) {          // GitHub has a newer copy: fold it in and try once more
       if (retried) throw Object.assign(new Error("conflict"), { status: r.status });
-      const theirs = await pull(); adopt(merge(snapshot(), theirs)); saveLocal(); render();
+      const theirs = await pull(); adopt(merge(snapshot(), theirs)); fixState(); saveLocal(); render();
       pushing = false; return push(true);
     }
     if (!r.ok) throw Object.assign(new Error("GitHub answered " + r.status), { status: r.status });
@@ -506,13 +521,13 @@ async function connect() {
   let local = null;
   try { local = JSON.parse(localStorage.getItem(KEY.lists) || "null"); } catch (e) { /* start empty */ }
   if (local && local.data) { adopt(local.data); dirty = !!local.dirty; }
-  if (!cubes.has(S.target)) S.target = [...cubes.keys()][0] || "";
+  fixState();
   setSync(); render();
   try {
     const theirs = await pull();
     if (theirs) {
       const mine = snapshot(), both = merge(mine, theirs);
-      if (!same(both, mine)) { adopt(both); if (S.tab !== "pool" && !cubes.has(S.tab)) S.tab = "pool"; if (!cubes.has(S.target)) S.target = [...cubes.keys()][0] || ""; render(); }
+      if (!same(both, mine)) { adopt(both); fixState(); render(); }
       dirty = !same(both, theirs); saveLocal();
     } else if (cubes.size || graves.size) dirty = true;
     syncError = "";
@@ -523,16 +538,27 @@ async function connect() {
 window.addEventListener("beforeunload", e => { if (token && (dirty || pushing)) { clearTimeout(pushTimer); push(); e.preventDefault(); } });
 
 /* ---------- rendering ---------- */
-function sortedCubes() { return [...cubes.values()].sort((a, b) => a.created - b.created || a.name.localeCompare(b.name)); }
-function activeCube() { return S.tab === "pool" ? S.target : S.tab; }
+function sortedCubes() { return [...cubes.values()].filter(c => !isList(c.id)).sort((a, b) => a.created - b.created || a.name.localeCompare(b.name)); }
+function sortedLists() { return [...cubes.values()].filter(c => isList(c.id)).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" })); }
+function activeCube() { return S.tab === "pool" ? S.target : S.tab === "lists" ? S.list : S.tab; }      // the cube or list that Add, M and X act on
+const qKey = () => S.tab === "pool" ? "pool" : S.tab === "lists" ? "lists" : "cube";
+const colsView = () => S.tab !== "pool" && S.tab !== "lists" && S.view === "cols";
+const listOptions = () => sortedLists().map(l => [l.id, `${l.name} (${cubeIds(l.id, "m").length})`]);
+function fixState() {          // after cubes or lists come, go or merge: point every selection at something that still exists
+  if (S.tab !== "pool" && S.tab !== "lists" && !(cubes.has(S.tab) && !isList(S.tab))) S.tab = "pool";
+  if (!cubes.has(S.target)) S.target = (sortedCubes()[0] || sortedLists()[0] || {}).id || "";
+  if (!(cubes.has(S.list) && isList(S.list))) S.list = (sortedLists()[0] || {}).id || "";
+  if (S.from && !(cubes.has(S.from) && isList(S.from))) S.from = "";
+}
 function renderTabs() {
   const nav = $("#tabs"); nav.replaceChildren();
   nav.append(h("button", { class: "tab", role: "tab", "aria-selected": String(S.tab === "pool"), style: "--hue:var(--accent)", data: { tab: "pool" } }, "Pool", h("span", { class: "num", text: CARDS.length })));
+  nav.append(h("button", { class: "tab", role: "tab", "aria-selected": String(S.tab === "lists"), style: "--hue:var(--muted)", data: { tab: "lists" } }, "Lists", h("span", { class: "num", text: sortedLists().length })));
   for (const c of sortedCubes()) {
     nav.append(h("button", { class: "tab", role: "tab", "aria-selected": String(S.tab === c.id), style: "--hue:" + hue(c.id), data: { tab: c.id } },
       c.name, h("span", { class: "num", text: cubeIds(c.id, "m").length + "/" + c.target })));
   }
-  nav.append(h("button", { class: "tab new", data: { act: "new-cube" } }, "+ New cube"));
+  nav.append(h("button", { class: "tab new", data: { act: "new-cube" } }, "+ New cube"), h("button", { class: "tab new", data: { act: "new-list" } }, "+ New list"));
 }
 function seg(label, value, options, name) {
   return h("span", { class: "seg", role: "group", "aria-label": label }, options.map(([v, text]) =>
@@ -557,12 +583,36 @@ function renderBar(count) {
   if (S.tab === "pool") {
     bar.append(h("h2", { text: "Card pool" }), h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
       setSel, h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }));
+    const lists = sortedLists(), mine = sortedCubes();
+    if (lists.length) {          // narrow the pool to one list while filling a cube
+      const from = select("from-sel", S.from, [["", "Whole pool"], ...listOptions()], "Show the whole pool or one list");
+      if (S.from) from.className = "on";
+      bar.append(h("label", {}, "Show", from));
+    }
     if (cubes.size) {
-      bar.append(h("label", {}, "Adding to", select("target-sel", S.target, sortedCubes().map(c => [c.id, c.name]), "Cube to add cards to")),
+      const tgt = h("select", { id: "target-sel", "aria-label": "Cube or list to add cards to" });
+      if (mine.length) tgt.append(h("optgroup", { label: "Cubes" }, mine.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
+      if (lists.length) tgt.append(h("optgroup", { label: "Lists" }, lists.map(c => h("option", { value: c.id, selected: c.id === S.target }, c.name))));
+      bar.append(h("label", {}, "Adding to", tgt),
         h("label", {}, h("input", { type: "checkbox", id: "hide-in", checked: S.hideIn }), "Hide cards already in it"));
     } else {
       bar.append(h("button", { class: "btn primary", data: { act: "new-cube" } }, "Make your first cube"));
     }
+    return;
+  }
+  if (S.tab === "lists") {
+    const list = cubes.get(S.list);
+    bar.append(h("h2", { text: "Lists" }));
+    if (list) {
+      bar.append(select("list-sel", S.list, listOptions(), "List to look at"),
+        h("span", { class: "num", id: "count", text: count + (count === 1 ? " card" : " cards") }), chipRow(),
+        h("label", {}, "Sort", select("sort-sel", S.sort, SORTS, "Sort")), h("span", { class: "grow" }),
+        h("button", { class: "btn primary", data: { act: "add-from-pool" } }, "Add from pool"),
+        h("button", { class: "btn", data: { act: "paste" } }, "Add names"),
+        h("button", { class: "btn", data: { act: "copy" } }, "Copy list"),
+        h("button", { class: "btn", data: { act: "edit-list" } }, "Rename or delete"));
+    }
+    bar.append(h("button", { class: "btn" + (list ? "" : " primary"), data: { act: "new-list" } }, "New list"));
     return;
   }
   const cube = cubes.get(S.tab); if (!cube) return;
@@ -589,15 +639,16 @@ function renderBar(count) {
   }
 }
 function tile(c) {
-  const cube = activeCube(), m = cube ? member(cube, c.id) : "";
+  const cube = activeCube(), m = cube ? member(cube, c.id) : "", list = isList(cube);
   const t = h("div", { class: "tile" + (S.sel === c.id ? " is-sel" : ""), data: { id: c.id } },
     h("button", { class: "tile-img", type: "button", "aria-label": c.name, data: { pick: c.id } },
       c.img ? pictureOf(c, c) : h("span", { class: "no-pic", text: c.name })));
   if (cube) {
-    t.append(h("div", { class: "tile-acts" },
-      h("button", { type: "button", "aria-pressed": String(m === "m"), data: { put: "m", id: c.id } }, m === "m" ? "In main" : "Main"),
-      h("button", { type: "button", "aria-pressed": String(m === "y"), data: { put: "y", id: c.id } }, m === "y" ? "In maybe" : "Maybe")));
-    if (m && S.tab === "pool") t.append(h("span", { class: "flag" + (m === "y" ? " maybe" : ""), text: m === "m" ? "Main" : "Maybe" }));
+    t.append(h("div", { class: "tile-acts" }, list
+      ? h("button", { type: "button", "aria-pressed": String(!!m), data: { put: "m", id: c.id } }, !m ? "Add to list" : S.tab === "lists" ? "Remove" : "In list")
+      : [h("button", { type: "button", "aria-pressed": String(m === "m"), data: { put: "m", id: c.id } }, m === "m" ? "In main" : "Main"),
+         h("button", { type: "button", "aria-pressed": String(m === "y"), data: { put: "y", id: c.id } }, m === "y" ? "In maybe" : "Maybe")]));
+    if (m && S.tab === "pool") t.append(h("span", { class: "flag" + (m === "y" ? " maybe" : ""), text: list ? "In list" : m === "m" ? "Main" : "Maybe" }));
   }
   return t;
 }
@@ -634,35 +685,38 @@ function renderList() {
   if (!CARDS.length) return;
   let cards, emptyMsg;
   if (S.tab === "pool") {
-    cards = filtered(CARDS, S.q.pool);
+    const from = cubes.has(S.from) ? S.from : "";
+    cards = filtered(from ? cubeIds(from, "m").map(id => BYID.get(id)).filter(Boolean) : CARDS, S.q.pool);
     if (S.hideIn && S.target) cards = cards.filter(c => !member(S.target, c.id));
-    emptyMsg = "No cards in the pool match that search.";
+    emptyMsg = from ? "No cards in that list match. Set Show to Whole pool to look at everything." : "No cards in the pool match that search.";
   } else {
-    const ids = cubeIds(S.tab, S.board);
+    const lists = S.tab === "lists", id = lists ? S.list : S.tab, board = lists ? "m" : S.board;
+    const ids = cubeIds(id, board);
     const known = ids.map(id => BYID.get(id)).filter(Boolean);
-    cards = filtered(known, S.q.cube);
-    emptyMsg = !ids.length ? (S.board === "m" ? "This cube's main board is empty. Choose Add from pool, or add a list of names." : "Nothing on the maybe board yet.")
+    cards = filtered(known, S.q[qKey()]);
+    emptyMsg = lists ? (!cubes.has(id) ? "No lists yet. A list is a short stack of cards pulled from the pool, such as your best white one-drops. Make one with New list; later, while you fill a cube, you can narrow the pool to it."
+        : !ids.length ? "This list is empty. Choose Add from pool, or add card names." : "No cards in this list match that search.")
+      : !ids.length ? (S.board === "m" ? "This cube's main board is empty. Choose Add from pool, or add a list of names." : "Nothing on the maybe board yet.")
       : "No cards on this board match that search.";
-    if (known.length < ids.length && !warned.has(S.tab + S.board)) { warned.add(S.tab + S.board); toast(`${ids.length - known.length} card(s) in this cube are no longer in the pool and are not shown.`); }
+    if (known.length < ids.length && !warned.has(id + board)) { warned.add(id + board); toast(`${ids.length - known.length} card(s) in this ${lists ? "list" : "cube"} are no longer in the pool and are not shown.`); }
   }
-  const colsView = S.tab !== "pool" && S.view === "cols";
-  if (!colsView) cards.sort(sorters[S.sort] || sorters.color);
+  if (!colsView()) cards.sort(sorters[S.sort] || sorters.color);
   else cards.sort(sorters.color);
   VIEW = cards.map(c => c.id);
-  const key = [S.tab, S.q.pool, S.q.cube, S.chips, S.set, S.sort, S.board, S.view, S.hideIn].join("|");
+  const key = [S.tab, S.q.pool, S.q.cube, S.q.lists, S.list, S.from, S.chips, S.set, S.sort, S.board, S.view, S.hideIn].join("|");
   renderGrid.keep = key === viewKey ? shown : 0;
   const top = key === viewKey ? $("#scroll").scrollTop : 0; viewKey = key;
   renderBar(cards.length);
   requestAnimationFrame(() => { $("#scroll").scrollTop = top; });
   if (!cards.length) { list.replaceChildren(h("p", { class: "empty", text: emptyMsg })); return; }
-  if (colsView) renderCols(cards); else renderGrid(cards);
+  if (colsView()) renderCols(cards); else renderGrid(cards);
 }
 function renderDetail() {
   const el = $("#detail"); el.replaceChildren();
   el.append(h("button", { class: "btn close-detail", type: "button", data: { act: "close-detail" } }, "Back to cards"));
   const c = BYID.get(hover) || BYID.get(S.sel);
   if (!c) {
-    el.append(h("p", { class: "keys" }, "Pick a card to see it here and file it into your cubes."),
+    el.append(h("p", { class: "keys" }, "Pick a card to see it here and file it into your cubes and lists."),
       h("p", { class: "keys" }, h("kbd", { text: "/" }), " search  ", h("kbd", { text: "←" }), " ", h("kbd", { text: "→" }), " browse  ", h("kbd", { text: "M" }), " main  ", h("kbd", { text: "Y" }), " maybe  ", h("kbd", { text: "X" }), " remove"));
     return;
   }
@@ -680,7 +734,16 @@ function renderDetail() {
   const s = SETS[c.src + "_" + c.set];
   el.append(h("p", { class: "meta", text: [s ? s.name : c.set, `${c.set} ${c.num}`, c.rarity, s ? s.srcName : c.src].filter(Boolean).join(" · ") + (c.also ? " · also in " + c.also.map(a => a === "msem" ? "MSEM" : a === "rev" ? "Revolution" : a).join(", ") : "") + (c.promo ? " · promo" : "") }),
     h("p", { class: "meta", text: [c.designer && "Designed by " + c.designer, c.artist && "Art by " + c.artist].filter(Boolean).join(" · ") }));
-  if (cubes.size) {
+  const lists = sortedLists();
+  if (lists.length) {          // there may be dozens: show the ones holding this card, and a picker for the rest
+    const holds = lists.filter(l => member(l.id, c.id)), rest = lists.filter(l => !member(l.id, c.id));
+    el.append(h("h3", { text: "In your lists" }));
+    if (holds.length) el.append(h("div", { class: "pills" }, holds.map(l => h("span", { class: "pill" }, h("span", { text: l.name }),
+      h("button", { type: "button", "aria-label": "Remove from " + l.name, title: "Remove from this list", data: { mem: l.id, val: "", id: c.id } }, "\u00d7")))));
+    if (rest.length) el.append(h("select", { id: "list-add", "aria-label": "Add this card to a list", data: { id: c.id } },
+      h("option", { value: "" }, holds.length ? "Add to another list\u2026" : "Add to a list\u2026"), rest.map(l => h("option", { value: l.id }, l.name))));
+  }
+  if (sortedCubes().length) {
     el.append(h("h3", { text: "In your cubes" }));
     for (const cube of sortedCubes()) {
       const m = member(cube.id, c.id);
@@ -690,7 +753,7 @@ function renderDetail() {
     }
   }
 }
-function render() { renderTabs(); renderList(); renderDetail(); $("#q").value = S.q[S.tab === "pool" ? "pool" : "cube"]; }
+function render() { renderTabs(); renderList(); renderDetail(); $("#q").value = S.q[qKey()]; }
 function afterMembership() { render(); }
 function pick(id, scroll) {
   S.sel = id; face = 0; hover = "";
@@ -701,13 +764,16 @@ function pick(id, scroll) {
 }
 
 /* ---------- dialogs ---------- */
-let editing = "";
-function openCubeDialog(id) {
+let editing = "", editList = false;
+function openCubeDialog(id, kind) {          // one dialog makes and renames both cubes and lists; a list has no target size
   editing = id || ""; const cube = cubes.get(editing);
-  $("#cube-dlg-title").textContent = cube ? "Rename or resize" : "New cube";
-  $("#cube-save").textContent = cube ? "Save" : "Create cube";
-  $("#cube-name").value = cube ? cube.name : ""; $("#cube-size").value = cube ? cube.target : 360;
-  $("#cube-delete").hidden = !cube;
+  editList = cube ? isList(editing) : kind === "list";
+  $("#cube-dlg-title").textContent = cube ? (editList ? "Rename list" : "Rename or resize") : editList ? "New list" : "New cube";
+  $("#cube-save").textContent = cube ? "Save" : editList ? "Create list" : "Create cube";
+  $("#cube-name").value = cube ? cube.name : ""; $("#cube-size").value = cube && !editList ? cube.target : 360;
+  $("#cube-name").placeholder = editList ? "Top-tier white one-drops" : "";
+  $("#cube-size-row").hidden = editList;
+  $("#cube-delete").hidden = !cube; $("#cube-delete").textContent = editList ? "Delete list" : "Delete cube";
   $("#cube-dlg").showModal(); $("#cube-name").focus();
 }
 $("#cube-form").addEventListener("submit", e => {
@@ -715,23 +781,27 @@ $("#cube-form").addEventListener("submit", e => {
   const name = $("#cube-name").value.trim(), target = Math.max(1, Math.min(2000, parseInt($("#cube-size").value) || 360));
   if (!name) return;
   $("#cube-dlg").close();
-  if (editing) { write(editing, { name, target }); render(); return; }
-  const id = "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cube = { id, name, target, created: Date.now(), updated: 0, cards: {} };
+  if (editing) { write(editing, editList ? { name } : { name, target }); render(); return; }
+  const id = (editList ? "l" : "c") + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cube = { id, name, target, created: Date.now(), updated: 0, cards: {} };
   cubes.set(id, cube); changed(cube);
-  S.tab = id; S.target = id; S.board = "m"; prefs(true); render();
+  if (!editList) { S.tab = id; S.target = id; S.board = "m"; }
+  else if (S.tab === "pool") { S.list = id; S.target = id; toast(`Cards you add from the pool now go to "${name}".`); }      // made mid-search: start filling it right here
+  else { S.list = id; S.tab = "lists"; }
+  prefs(true); render();
 });
 $("#cube-delete").addEventListener("click", () => {
   const cube = cubes.get(editing); if (!cube) return;
   $("#cube-dlg").close();
-  $("#del-text").textContent = `"${cube.name}" and its lists (${cubeIds(cube.id, "m").length} main, ${cubeIds(cube.id, "y").length} maybe) will be removed. The cards stay in the pool. This can't be undone.`;
+  $("#del-title").textContent = editList ? "Delete this list?" : "Delete this cube?"; $("#del-yes").textContent = editList ? "Delete list" : "Delete cube";
+  $("#del-text").textContent = editList ? `"${cube.name}" (${cubeIds(cube.id, "m").length} cards) will be removed. The cards stay in the pool and in your cubes. This can't be undone.`
+    : `"${cube.name}" and its lists (${cubeIds(cube.id, "m").length} main, ${cubeIds(cube.id, "y").length} maybe) will be removed. The cards stay in the pool. This can't be undone.`;
   $("#del-dlg").showModal();
 });
 $("#del-yes").addEventListener("click", () => {
   $("#del-dlg").close();
   if (!cubes.delete(editing)) return;
   graves.set(editing, Date.now());
-  if (S.tab === editing) S.tab = "pool";
-  if (S.target === editing) S.target = [...cubes.keys()][0] || "";
+  fixState(); prefs(true);
   changed(); render();
 });
 
@@ -767,14 +837,14 @@ $("#backup-load").addEventListener("change", async e => {
     const now = Date.now();
     for (const c of Object.values(data.cubes)) c.updated = now;      // a restored cube counts as the newest copy
     for (const id of Object.keys(data.cubes)) graves.delete(id);
-    adopt(merge(snapshot(), { v: 1, cubes: data.cubes, gone: {} }));
+    adopt(merge(snapshot(), { v: 1, cubes: data.cubes, gone: {} })); fixState();
     changed(); $("#sync-dlg").close(); render();
-    toast("Restored " + Object.keys(data.cubes).length + " cube(s) from the backup.");
+    toast("Restored " + Object.keys(data.cubes).length + " cubes and lists from the backup.");
   } catch (err) { toast("That file is not a Longbox backup."); }
 });
 $("#paste-form").addEventListener("submit", e => {
   e.preventDefault();
-  const cubeId = S.tab, board = $("#paste-board").value, patch = {}, missing = []; let already = 0;
+  const lists = S.tab === "lists", cubeId = lists ? S.list : S.tab, board = lists ? "m" : $("#paste-board").value, patch = {}, missing = []; let already = 0;
   for (let line of $("#paste-text").value.split("\n")) {
     line = line.replace(/#.*/, "").trim().replace(/^\d+x?\s+/i, ""); if (!line) continue;
     const m = line.match(/^(.*?)\s*[\[(]([A-Za-z0-9]+)[\])]\s*$/), name = fold(m ? m[1] : line), code = m ? m[2].toUpperCase() : "";
@@ -782,12 +852,13 @@ $("#paste-form").addEventListener("submit", e => {
     if (!hit) missing.push(line); else if (member(cubeId, hit.id) === board) already++; else patch[hit.id] = board;
   }
   const n = Object.keys(patch).length;
-  if (n) { write(cubeId, { cards: patch }); S.board = board; render(); }
+  if (n) { write(cubeId, { cards: patch }); if (!lists) S.board = board; render(); }
   $("#paste-note").textContent = `Added ${n}.` + (already ? ` ${already} already there.` : "") + (missing.length ? ` Not in the pool (${missing.length}):\n` + missing.join("\n") : "");
   if (n && !missing.length) $("#paste-text").value = "";
 });
 async function copyList() {
-  const names = cubeIds(S.tab, S.board).map(id => BYID.get(id)).filter(Boolean).sort(sorters.color).map(c => c.name).join("\n");
+  const lists = S.tab === "lists";
+  const names = cubeIds(lists ? S.list : S.tab, lists ? "m" : S.board).map(id => BYID.get(id)).filter(Boolean).sort(sorters.color).map(c => c.name).join("\n");
   try { await navigator.clipboard.writeText(names); toast("Copied " + (names ? names.split("\n").length : 0) + " card names."); }
   catch (e) { $("#copy-text").value = names; $("#copy-dlg").showModal(); $("#copy-text").select(); }
 }
@@ -805,9 +876,12 @@ document.addEventListener("click", e => {
   if (d.set) { S[d.set] = d.val; prefs(true); renderList(); return; }
   switch (d.act) {
     case "new-cube": openCubeDialog(""); break;
+    case "new-list": openCubeDialog("", "list"); break;
     case "edit-cube": openCubeDialog(S.tab); break;
-    case "add-from-pool": S.target = S.tab; S.tab = "pool"; prefs(true); render(); $("#q").focus(); break;
-    case "paste": $("#paste-title").textContent = "Add a list to " + (cubes.get(S.tab)?.name || "this cube"); $("#paste-board").value = S.board; $("#paste-dlg").showModal(); break;
+    case "edit-list": openCubeDialog(S.list); break;
+    case "add-from-pool": S.target = activeCube(); if (S.from === S.target) S.from = ""; S.tab = "pool"; prefs(true); render(); $("#q").focus(); break;
+    case "paste": $("#paste-title").textContent = (S.tab === "lists" ? "Add cards to " : "Add a list to ") + (cubes.get(activeCube())?.name || "this cube");
+      $("#paste-board-row").hidden = S.tab === "lists"; $("#paste-board").value = S.board; $("#paste-dlg").showModal(); break;
     case "copy": copyList(); break;
     case "more": renderGrid.add(); break;
     case "flip": face = face ? 0 : 1; renderDetail(); break;
@@ -817,7 +891,9 @@ document.addEventListener("click", e => {
 $("#help-btn").addEventListener("click", () => $("#help-dlg").showModal());
 document.addEventListener("change", e => {
   const t = e.target;
+  if (t.id === "list-add") { if (t.value) { write(t.value, { cards: { [t.dataset.id]: "m" } }); afterMembership(); } return; }
   if (t.id === "sort-sel") S.sort = t.value; else if (t.id === "set-sel") S.set = t.value;
+  else if (t.id === "from-sel") S.from = t.value; else if (t.id === "list-sel") S.list = t.value;
   else if (t.id === "target-sel") S.target = t.value; else if (t.id === "hide-in") S.hideIn = t.checked; else return;
   prefs(true); renderList();
 });
@@ -853,7 +929,7 @@ $("#scroll").addEventListener("scroll", hidePeek, { passive: true });
 document.addEventListener("mousedown", hidePeek);
 let qTimer;
 $("#q").addEventListener("input", e => {
-  S.q[S.tab === "pool" ? "pool" : "cube"] = e.target.value;
+  S.q[qKey()] = e.target.value;
   clearTimeout(qTimer); qTimer = setTimeout(renderList, 120);
 });
 $("#list").addEventListener("mouseover", e => {
@@ -870,11 +946,12 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
     if (!VIEW.length) return;
     const i = VIEW.indexOf(S.sel), j = i < 0 ? 0 : Math.max(0, Math.min(VIEW.length - 1, i + (e.key === "ArrowRight" ? 1 : -1)));
-    if (j >= shown && renderGrid.add && !(S.tab !== "pool" && S.view === "cols")) renderGrid.add();
+    if (j >= shown && renderGrid.add && !colsView()) renderGrid.add();
     e.preventDefault(); pick(VIEW[j], true); return;
   }
   const k = e.key.toLowerCase(), cube = activeCube();
   if (!S.sel || !cube || !"myx".includes(k) || k.length !== 1) return;
+  if (k === "y" && isList(cube)) return;                // a list has no maybe board
   const i = VIEW.indexOf(S.sel), next = VIEW[i + 1] || VIEW[i - 1] || "";
   const leaves = S.tab !== "pool" || S.hideIn;          // the card will drop out of the list being shown
   if (k === "x") { if (member(cube, S.sel)) { write(cube, { cards: { [S.sel]: "" } }); } else return; }
