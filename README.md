@@ -15,6 +15,8 @@ Site: https://alexdodgerz.github.io/longbox/
   (the same fine-grained token everywhere: longbox repository only, Contents read and write). After that, changes save
   by themselves and changes from other browsers are picked up whenever the tab is looked at. A browser with no token
   keeps its changes to itself.
+  The file is `{v, cubes: {<id>: {name, target, created, updated, cards: {<cardId>: "m" | "y" | ""}}}, gone: {<id>: time}}`
+  (main, maybe, removed). The newer copy of a cube or list wins when two browsers disagree.
 - **Card ids** are `<source>_<SET>_<name-slug>`, e.g. `rev_VST_abandoned-astrolabe`. Never change them: cube lists point at them.
 
 ## Lists
