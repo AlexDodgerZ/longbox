@@ -985,8 +985,10 @@
    "name": "Mid tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997703,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798485326045,
+   "cards": {
+    "magictheegg_FAE_raucous-eruption": "m"
+   }
   },
   "lmy6rdqw62qxak": {
    "name": "Mid tier green 1-3 sorceries",
