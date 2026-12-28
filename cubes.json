@@ -1696,7 +1696,7 @@
    "name": "Mid tier UR cards",
    "target": 360,
    "created": 1798430997762,
-   "updated": 1798489897449,
+   "updated": 1798489909116,
    "cards": {
     "alexdodgerz_ADC_mystic-navigator": "m",
     "magictheegg_AGH_whiplash-sorcerer": "m",
@@ -1707,7 +1707,8 @@
     "magictheegg_BLD_moon-presence": "m",
     "magictheegg_BLD_winter-lantern": "m",
     "magictheegg_FAE_temporal-tonic": "m",
-    "magictheegg_GSC_thereal-elemental": "m"
+    "magictheegg_GSC_thereal-elemental": "m",
+    "magictheegg_GSC_cirno-sly-arcanist": "m"
    }
   },
   "lmy6rdqw64d5w4": {
