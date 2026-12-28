@@ -607,8 +607,10 @@
    "name": "Top tier red 4+ instants",
    "target": 360,
    "created": 1798430997673,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481044472,
+   "cards": {
+    "magictheegg_AOD_scorch-torch": "m"
+   }
   },
   "lmy6rdqw61wibn": {
    "name": "Top tier green 1-3 instants",
