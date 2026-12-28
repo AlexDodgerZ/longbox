@@ -29,6 +29,8 @@ target size: a card is in or out.
   and the M, Y and X keys act on. Narrow to a list, add to a cube.
 - The card panel shows which lists hold a card and adds it to others. `list:"name"`, `list:any` and `list:none`
   search by list; `in:` looks at cubes only.
+- Wherever a list is chosen (Show, Adding to, the Lists tab, the card panel), the picker has a search box. Every word
+  typed must appear in the name, in any order.
 - Lists are saved with the cubes in `cubes.json`. A list's id starts with `l`, a cube's with `c`.
 
 ## On a phone
