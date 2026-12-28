@@ -586,8 +586,10 @@
    "name": "Top tier blue 4+ instants",
    "target": 360,
    "created": 1798430997669,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481598126,
+   "cards": {
+    "magictheegg_BLD_fleeting-contact": "m"
+   }
   },
   "lmy6rdqw61s059": {
    "name": "Top tier black 1-3 instants",
