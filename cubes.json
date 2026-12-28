@@ -497,9 +497,10 @@
    "name": "Mid tier green 1-drops",
    "target": 360,
    "created": 1798430997660,
-   "updated": 1798476556976,
+   "updated": 1798481101820,
    "cards": {
-    "magictheegg_AEX_rime-leopard": "m"
+    "magictheegg_AEX_rime-leopard": "m",
+    "magictheegg_AOD_slithering-shredder": "m"
    }
   },
   "lmy6rdqw61jkvq": {
