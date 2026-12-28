@@ -451,10 +451,11 @@
    "name": "Mid tier red 2-drops",
    "target": 360,
    "created": 1798430997655,
-   "updated": 1798476540238,
+   "updated": 1798481003255,
    "cards": {
     "magictheegg_AGH_expert-gemworker": "m",
-    "magictheegg_AEX_floe-prowler": "m"
+    "magictheegg_AEX_floe-prowler": "m",
+    "magictheegg_AOD_temple-desecrator": "m"
    }
   },
   "lmy6rdqw61ewn1": {
