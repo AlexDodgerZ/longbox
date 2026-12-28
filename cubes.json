@@ -1891,7 +1891,7 @@
    "name": "Mid tier dual lands",
    "target": 360,
    "created": 1798430997796,
-   "updated": 1798485823400,
+   "updated": 1798485828530,
    "cards": {
     "magictheegg_AEX_chilling-constellation": "m",
     "magictheegg_AEX_glacial-wonder": "m",
@@ -1905,7 +1905,8 @@
     "magictheegg_AEX_unshaken-oak": "m",
     "magictheegg_FAE_blooming-orchard": "m",
     "magictheegg_FAE_burning-bridges": "m",
-    "magictheegg_FAE_hall-of-the-feast": "m"
+    "magictheegg_FAE_hall-of-the-feast": "m",
+    "magictheegg_FAE_wetland-ruins": "m"
    }
   },
   "lmy6rdqw65bp4m": {
