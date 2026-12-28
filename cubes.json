@@ -936,7 +936,7 @@
    "name": "Mid tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997700,
-   "updated": 1798484865929,
+   "updated": 1798484983314,
    "cards": {
     "alexdodgerz_ADC_black-storm-mandate": "m",
     "alexdodgerz_ADC_voldoras-collapse": "m",
@@ -944,7 +944,8 @@
     "magictheegg_AEX_purge-the-heretics": "m",
     "magictheegg_AOD_fear-of-the-dark": "m",
     "magictheegg_FAE_debilitating-serum": "m",
-    "magictheegg_FAE_boiling-tar": "m"
+    "magictheegg_FAE_boiling-tar": "m",
+    "magictheegg_FAE_knocking-nightmares": "m"
    }
   },
   "lmy6rdqw62nfap": {
