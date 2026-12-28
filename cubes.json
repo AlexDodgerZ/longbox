@@ -459,7 +459,7 @@
    "name": "Mid tier black 2-drops",
    "target": 360,
    "created": 1798430997649,
-   "updated": 1798489545562,
+   "updated": 1798489553157,
    "cards": {
     "alexdodgerz_ADC_glowtorch-rebel": "m",
     "magictheegg_AGH_patchwork-of-extremities": "m",
@@ -469,7 +469,8 @@
     "magictheegg_FAE_shadow-alchemist": "m",
     "magictheegg_FAU_covert-cutthroat": "m",
     "magictheegg_FAU_tameless-fiend-deft-ruffian": "m",
-    "magictheegg_GSC_festerleech": "m"
+    "magictheegg_GSC_festerleech": "m",
+    "magictheegg_GSC_grisly-misanthrope": "m"
    }
   },
   "lmy6rdqw618p5u": {
