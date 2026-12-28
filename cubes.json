@@ -1204,9 +1204,10 @@
    "name": "Top tier green 1-3 enchantments",
    "target": 360,
    "created": 1798430997734,
-   "updated": 1798432797440,
+   "updated": 1798482132496,
    "cards": {
-    "alexdodgerz_ADC_cosmic-majesty": "m"
+    "alexdodgerz_ADC_cosmic-majesty": "m",
+    "magictheegg_BLD_great-rebirth": "m"
    }
   },
   "lmy6rdqw63li6e": {
