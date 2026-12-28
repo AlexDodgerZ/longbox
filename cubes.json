@@ -1285,12 +1285,13 @@
    "name": "Mid tier white 1-3 enchantments",
    "target": 360,
    "created": 1798430997736,
-   "updated": 1798481311368,
+   "updated": 1798487607791,
    "cards": {
     "alexdodgerz_ADC_chasing-the-horizon": "m",
     "alexdodgerz_ADC_settling-down": "m",
     "magictheegg_AEX_get-carried-away": "m",
-    "magictheegg_BLD_altar-of-the-eclipse": "m"
+    "magictheegg_BLD_altar-of-the-eclipse": "m",
+    "magictheegg_FAU_fae-vitality": "m"
    }
   },
   "lmy6rdqw63n54o": {
