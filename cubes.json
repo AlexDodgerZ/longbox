@@ -545,11 +545,12 @@
    "name": "Mid tier green 1-drops",
    "target": 360,
    "created": 1798430997660,
-   "updated": 1798482097226,
+   "updated": 1798485386033,
    "cards": {
     "magictheegg_AEX_rime-leopard": "m",
     "magictheegg_AOD_slithering-shredder": "",
-    "magictheegg_BLD_yharnam-huntsman": "m"
+    "magictheegg_BLD_yharnam-huntsman": "m",
+    "magictheegg_FAE_fungahydra": "m"
    }
   },
   "lmy6rdqw61jkvq": {
