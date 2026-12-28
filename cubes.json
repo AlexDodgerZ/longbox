@@ -1036,7 +1036,7 @@
    "name": "Mid tier red 1-3 sorceries",
    "target": 360,
    "created": 1798430997702,
-   "updated": 1798485143369,
+   "updated": 1798489114872,
    "cards": {
     "alexdodgerz_ADC_fast-travel": "m",
     "alexdodgerz_ADC_hot-air": "m",
@@ -1044,7 +1044,8 @@
     "magictheegg_AOD_fear-the-fire": "m",
     "magictheegg_AOD_honor-the-lost": "m",
     "magictheegg_FAE_random-accusation": "m",
-    "magictheegg_FAE_last-hurrah": "m"
+    "magictheegg_FAE_last-hurrah": "m",
+    "magictheegg_GSC_brutal-blow": ""
    }
   },
   "lmy6rdqw62p8zo": {
