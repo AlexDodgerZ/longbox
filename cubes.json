@@ -1587,7 +1587,7 @@
    "name": "Top tier RW cards",
    "target": 360,
    "created": 1798430997754,
-   "updated": 1798488638716,
+   "updated": 1798489945480,
    "cards": {
     "magictheegg_AGH_helmsguard-warcaller": "m",
     "magictheegg_AGH_bamdo-the-professional": "m",
@@ -1595,7 +1595,8 @@
     "magictheegg_BLD_valtr-master-of-the-league": "m",
     "magictheegg_BLD_lady-maria": "m",
     "magictheegg_BLD_martyr-logarius": "m",
-    "magictheegg_FAU_fervid-curator-brilliant-conqueror": "m"
+    "magictheegg_FAU_fervid-curator-brilliant-conqueror": "m",
+    "magictheegg_GSC_hallowed-lieutenant": "m"
    }
   },
   "lmy6rdqw6451nk": {
