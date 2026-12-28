@@ -1393,9 +1393,10 @@
    "name": "Top tier BR cards",
    "target": 360,
    "created": 1798430997748,
-   "updated": 1798476746907,
+   "updated": 1798485673650,
    "cards": {
-    "magictheegg_AEX_sigrid-lady-ablaze": "m"
+    "magictheegg_AEX_sigrid-lady-ablaze": "m",
+    "magictheegg_FAE_gibliver-ruffians": "m"
    }
   },
   "lmy6rdqw63zrk1": {
