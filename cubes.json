@@ -570,12 +570,13 @@
    "name": "Mid tier red 4-drops",
    "target": 360,
    "created": 1798430997657,
-   "updated": 1798489720628,
+   "updated": 1798489728571,
    "cards": {
     "magictheegg_AEX_djinnis-of-mans-trials": "m",
     "magictheegg_BLD_hunter-of-despair": "m",
     "magictheegg_FAU_seething-snapjaw": "m",
-    "magictheegg_GSC_hadra-the-last-dragon": "m"
+    "magictheegg_GSC_hadra-the-last-dragon": "m",
+    "magictheegg_GSC_slaughterous-swine": "m"
    }
   },
   "lmy6rdqw61g8nu": {
