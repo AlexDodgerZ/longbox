@@ -265,8 +265,10 @@
    "name": "Top tier green 5-drops",
    "target": 360,
    "created": 1798430997634,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798482226592,
+   "cards": {
+    "magictheegg_BLD_nightmare-apostle": "m"
+   }
   },
   "lmy6rdqw60tmjo": {
    "name": "Top tier green 6+-drops",
