@@ -21,6 +21,8 @@ Site: https://alexdodgerz.github.io/longbox/
 A list is a short stack of cards pulled from the pool, such as "top-tier white one-drops". Lists have no boards or
 target size: a card is in or out.
 
+- **New lists in bulk** (Lists tab) makes many at once: one name per line, and curly brackets make every combination,
+  so `{Top,Mid,Low} tier {white,blue,black,red,green} {1,2,3}-drops` makes 45 lists.
 - Make one with **+ New list**. Made from the Pool tab, it becomes what the pool adds to, so a search can be filed
   straight into it. The **Lists** tab shows one list at a time.
 - On the Pool tab, **Show** narrows the pool to one list and **Adding to** picks the cube (or list) that Main, Maybe

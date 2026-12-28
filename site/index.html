@@ -174,6 +174,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     </div>
     <div class="actions">
       <button class="btn danger" type="button" id="cube-delete" hidden>Delete cube</button>
+      <button class="btn" type="button" id="cube-bulk" hidden>Several at once</button>
       <span style="flex:1"></span>
       <button class="btn" type="button" data-close>Cancel</button>
       <button class="btn primary" type="submit" id="cube-save">Create cube</button>
@@ -184,6 +185,16 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
   <h2 id="del-title">Delete this cube?</h2>
   <p id="del-text"></p>
   <div class="actions"><button class="btn" type="button" data-close>Keep it</button><button class="btn danger" type="button" id="del-yes">Delete cube</button></div>
+</dialog>
+<dialog id="bulk-dlg">
+  <form id="bulk-form">
+    <h2>New lists in bulk</h2>
+    <label for="bulk-text">List names, one per line</label>
+    <textarea id="bulk-text" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Removal&#10;Mana fixing&#10;{Top,Mid,Low} tier {white,blue,black,red,green} {1,2,3}-drops"></textarea>
+    <p class="note">Curly brackets make a list for every combination: <code>{Top,Low} tier {white,blue}</code> makes four lists.</p>
+    <p class="note" id="bulk-note" role="status"></p>
+    <div class="actions"><button class="btn" type="button" data-close>Close</button><button class="btn primary" type="submit" id="bulk-save">Create lists</button></div>
+  </form>
 </dialog>
 <dialog id="paste-dlg">
   <form id="paste-form">
@@ -718,7 +729,8 @@ function renderBar(count) {
         h("button", { class: "btn", data: { act: "edit-list" } }, "Rename or delete"));
     }
     const fresh = h("button", { class: "btn" + (list ? "" : " primary"), data: { act: "new-list" } }, "New list");
-    bar.append(list ? fresh : keep(fresh), clear);
+    const bulk = h("button", { class: "btn", data: { act: "bulk-lists" } }, "New lists in bulk");
+    bar.append(list ? fresh : keep(fresh), list ? bulk : keep(bulk), clear);
     return;
   }
   const cube = cubes.get(S.tab); if (!cube) return;
@@ -908,6 +920,7 @@ function openCubeDialog(id, kind) {          // one dialog makes and renames bot
   $("#cube-name").value = cube ? cube.name : ""; $("#cube-size").value = cube && !editList ? cube.target : 360;
   $("#cube-name").placeholder = editList ? "Top-tier white one-drops" : "";
   $("#cube-size-row").hidden = editList;
+  $("#cube-bulk").hidden = !(editList && !cube);
   $("#cube-delete").hidden = !cube; $("#cube-delete").textContent = editList ? "Delete list" : "Delete cube";
   $("#cube-dlg").showModal(); $("#cube-name").focus();
 }
@@ -978,6 +991,52 @@ $("#backup-load").addEventListener("change", async e => {
     toast("Restored " + Object.keys(data.cubes).length + " cubes and lists from the backup.");
   } catch (err) { toast("That file is not a Longbox backup."); }
 });
+/* Many lists at once: one name per line; {a,b} in a line makes one list for each choice, and several pairs make every combination. */
+function expandNames(text) {
+  const out = [];
+  for (const line of text.split("\n")) {
+    const src = line.trim(); if (!src) continue;
+    let parts = [""], last = 0, m; const re = /\{([^{}]*)\}/g;
+    while ((m = re.exec(src)) && parts.length <= 1000) {
+      const before = src.slice(last, m.index), choices = m[1].split(",").map(x => x.trim());
+      parts = parts.flatMap(p => choices.map(c => p + before + c));
+      last = re.lastIndex;
+    }
+    out.push(...parts.map(p => (p + src.slice(last)).replace(/\s+/g, " ").trim().slice(0, 60)).filter(Boolean));
+  }
+  return out;
+}
+const BULK_MAX = 300;
+function bulkPlan() {          // the names that would be made, and how many were dropped as repeats
+  const have = new Set(sortedLists().map(l => l.name.toLowerCase())), names = [];
+  let dup = 0;
+  for (const n of expandNames($("#bulk-text").value)) { if (have.has(n.toLowerCase())) dup++; else { have.add(n.toLowerCase()); names.push(n); } }
+  return { names, dup };
+}
+function bulkNote() {
+  const { names, dup } = bulkPlan(), over = names.length > BULK_MAX;
+  $("#bulk-save").disabled = !names.length || over;
+  $("#bulk-save").textContent = names.length && !over ? `Create ${names.length} list${names.length === 1 ? "" : "s"}` : "Create lists";
+  $("#bulk-note").textContent = (over ? `That makes ${names.length} lists. The most in one go is ${BULK_MAX}.`
+    : names.length ? "Makes: " + names.slice(0, 6).join(", ") + (names.length > 6 ? `, and ${names.length - 6} more.` : ".") : "")
+    + (dup ? `${names.length ? "\n" : ""}${dup} skipped: a list with that name exists already, or the name is repeated.` : "");
+}
+function openBulk() { $("#bulk-text").value = ""; bulkNote(); $("#bulk-dlg").showModal(); $("#bulk-text").focus(); }
+$("#bulk-text").addEventListener("input", bulkNote);
+$("#cube-bulk").addEventListener("click", () => { $("#cube-dlg").close(); openBulk(); });
+$("#bulk-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const { names } = bulkPlan(); if (!names.length || names.length > BULK_MAX) return;
+  const now = Date.now(); let first = "";
+  names.forEach((name, i) => {
+    const id = "l" + now.toString(36) + i.toString(36).padStart(2, "0") + Math.random().toString(36).slice(2, 5);
+    cubes.set(id, { id, name, target: 360, created: now + i, updated: now, cards: {} }); first = first || id;
+  });
+  changed(); $("#bulk-dlg").close();
+  S.list = first; if (S.tab !== "pool") S.tab = "lists";
+  fixState(); prefs(true); render();
+  toast(`Created ${names.length} list${names.length === 1 ? "" : "s"}.`);
+});
 $("#paste-form").addEventListener("submit", e => {
   e.preventDefault();
   const lists = S.tab === "lists", cubeId = lists ? S.list : S.tab, board = lists ? "m" : $("#paste-board").value, patch = {}, missing = []; let already = 0;
@@ -1024,6 +1083,7 @@ document.addEventListener("click", e => {
   switch (d.act) {
     case "new-cube": openCubeDialog(""); break;
     case "new-list": openCubeDialog("", "list"); break;
+    case "bulk-lists": openBulk(); break;
     case "edit-cube": openCubeDialog(S.tab); break;
     case "edit-list": openCubeDialog(S.list); break;
     case "options": S.opts = !S.opts; renderBar(VIEW.length); break;
