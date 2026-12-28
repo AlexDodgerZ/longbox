@@ -494,9 +494,10 @@
    "name": "Mid tier red 4-drops",
    "target": 360,
    "created": 1798430997657,
-   "updated": 1798476471478,
+   "updated": 1798482036995,
    "cards": {
-    "magictheegg_AEX_djinnis-of-mans-trials": "m"
+    "magictheegg_AEX_djinnis-of-mans-trials": "m",
+    "magictheegg_BLD_hunter-of-despair": "m"
    }
   },
   "lmy6rdqw61g8nu": {
