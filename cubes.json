@@ -1864,12 +1864,13 @@
    "name": "Mid tier colorless lands",
    "target": 360,
    "created": 1798430997799,
-   "updated": 1798477052859,
+   "updated": 1798483389031,
    "cards": {
     "alexdodgerz_ADC_erupting-typhoon": "m",
     "alexdodgerz_ADC_murkspace-portal": "m",
     "alexdodgerz_ADC_sparsespace-observatory": "m",
-    "magictheegg_AEX_aldmore-academy": "m"
+    "magictheegg_AEX_aldmore-academy": "m",
+    "magictheegg_BLD_unseen-village": "m"
    }
   },
   "cmy530y02nq5v": {
