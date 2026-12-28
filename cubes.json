@@ -1384,12 +1384,12 @@
    "name": "Top tier UR cards",
    "target": 360,
    "created": 1798430997752,
-   "updated": 1798482811048,
+   "updated": 1798482819559,
    "cards": {
     "magictheegg_AGH_flashbot-steel-savior": "m",
     "magictheegg_AEX_giradrus-the-ashen-inferno": "m",
     "magictheegg_BLD_the-cosmos-of-course": "m",
-    "magictheegg_BLD_winter-lantern": "m"
+    "magictheegg_BLD_winter-lantern": ""
    }
   },
   "lmy6rdqw643ykb": {
@@ -1503,7 +1503,7 @@
    "name": "Mid tier UR cards",
    "target": 360,
    "created": 1798430997762,
-   "updated": 1798482598466,
+   "updated": 1798482819119,
    "cards": {
     "alexdodgerz_ADC_mystic-navigator": "m",
     "magictheegg_AGH_whiplash-sorcerer": "m",
@@ -1511,7 +1511,8 @@
     "magictheegg_AEX_boxue-in-search-of-a-friend": "m",
     "magictheegg_AOD_up-at-em": "m",
     "magictheegg_BLD_powder-keg-aficionado": "m",
-    "magictheegg_BLD_moon-presence": "m"
+    "magictheegg_BLD_moon-presence": "m",
+    "magictheegg_BLD_winter-lantern": "m"
    }
   },
   "lmy6rdqw64d5w4": {
