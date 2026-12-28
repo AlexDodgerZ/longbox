@@ -717,6 +717,8 @@ function nameRules(name) {
   }
   r.cols = [...cols].sort().join("");
   if (r.types.length) r.spell = false;          // "creature spells" means creatures
+  // "1-drops" means creatures, unless the name itself names another kind of card ("2-drop artifacts"). "1 mana" and "mv1" do not imply it.
+  if (!r.types.length && !r.noncreature && !r.spell && /(?:\d|\b(?:zero|one|two|three|four|five|six|seven|eight))\s*\+?\s*-?\s*drops?\b/.test(low)) r.types.push("creature");
   RULES.set(name, r); return r;
 }
 function fits(c, r) {          // how many things the name asks that the card meets; 0 when the name asks nothing or the card fails one
