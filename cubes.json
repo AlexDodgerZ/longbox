@@ -775,10 +775,11 @@
    "name": "Top tier white 1-3 sorceries",
    "target": 360,
    "created": 1798430997686,
-   "updated": 1798481420414,
+   "updated": 1798483658278,
    "cards": {
     "magictheegg_AGH_sacred-harmony": "m",
-    "magictheegg_BLD_the-hunt-begins-anew": "m"
+    "magictheegg_BLD_the-hunt-begins-anew": "m",
+    "magictheegg_FAE_lifeblood-salve": "m"
    }
   },
   "lmy6rdqw629av7": {
