@@ -50,7 +50,7 @@ button{cursor:pointer}
     <input id="q" type="search" placeholder="Search cards, e.g. t:creature c:r mv<=2 o:dash" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search cards">
     <button class="btn" id="help-btn" type="button" aria-label="Search syntax help">?</button>
   </div>
-  <div class="sync"><span id="sync" role="status"></span> <button class="btn" id="sync-btn" type="button" aria-label="Sync and backup"><i class="dot"></i><span class="long">Sync and backup</span><span class="short">Sync</span></button></div>
+  <div class="sync"><span id="sync" role="status"></span> <button class="btn" id="sync-btn" type="button" aria-label="Sync between browsers"><i class="dot"></i><span class="long">Sync</span><span class="short">Sync</span></button></div>
 </header>
 
 <style>
@@ -159,6 +159,11 @@ dialog .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;fl
 dialog a{color:var(--accent)}
 dialog table{border-collapse:collapse;width:100%;font-size:14px}
 dialog td{padding:3px 8px 3px 0;vertical-align:top}
+dialog .steps{margin:8px 0 4px;padding-left:22px;font-size:14px}
+dialog .steps li{margin-bottom:8px}
+dialog details.more{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
+dialog details.more summary{font-weight:600;cursor:pointer}
+#sync-state.bad{color:var(--warn);font-weight:600}
 dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
 .note{color:var(--muted);font-size:13px;margin:8px 0 0;white-space:pre-line}
 .toast{position:fixed;left:16px;bottom:16px;background:var(--ink);color:var(--panel);padding:8px 14px;border-radius:6px;z-index:20;max-width:min(520px,calc(100vw - 32px))}
@@ -243,25 +248,34 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
   <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
 </dialog>
 <dialog id="sync-dlg">
-  <h2>Sync and backup</h2>
-  <p id="sync-state"></p>
+  <h2>Sync between browsers</h2>
+  <p id="sync-state" role="status"></p>
   <p class="note" id="ddg-note" hidden>In DuckDuckGo, the Fire Button erases the lists and token kept in this browser unless this site is fireproofed (browser menu, Fireproof This Site). Lists already saved to GitHub come back once the token is entered again.</p>
   <form id="token-form">
-    <label for="gh-token">GitHub token for this browser</label>
+    <div id="token-steps">
+      <p class="note">Cubes and lists are saved in the longbox repository on GitHub, so every browser shows the same ones. GitHub accepts changes only from a browser that holds your token, so each browser needs it once.</p>
+      <ol class="steps">
+        <li><a href="https://github.com/settings/personal-access-tokens/new?name=Longbox+sync&amp;description=Lets+the+Longbox+site+save+cubes+and+lists+to+the+longbox+repository&amp;expires_in=none&amp;contents=write" target="_blank" rel="noopener">Create the token on GitHub</a>. The link fills in the form except for one choice: under <b>Repository access</b>, pick <b>Only select repositories</b> and choose <b>longbox</b>. Press <b>Generate token</b> and copy it.</li>
+        <li>Paste it below and save. Keep a copy in your password manager: the same token works in every browser, and it does not expire.</li>
+      </ol>
+    </div>
+    <label for="gh-token" id="gh-token-label">GitHub token</label>
     <input id="gh-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
-    <p class="note">Make a fine-grained token at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens</a>: access to the longbox repository only, with Contents set to Read and write. The token is kept in this browser and is sent only to GitHub. Without one, anyone opening this page sees your saved lists but their changes stay in their own browser.</p>
     <div class="actions">
-      <button class="btn danger" type="button" id="token-forget" hidden>Remove token from this browser</button>
+      <button class="btn danger" type="button" id="token-forget" hidden>Disconnect this browser</button>
       <span style="flex:1"></span>
-      <button class="btn primary" type="submit">Save token</button>
+      <button class="btn primary" type="submit" id="token-save">Connect this browser</button>
     </div>
   </form>
-  <h2 style="margin-top:18px">Backup</h2>
-  <div class="actions" style="justify-content:flex-start;margin-top:8px">
-    <button class="btn" type="button" id="backup-save">Download a backup</button>
-    <label class="btn" for="backup-load" style="margin:0">Restore from a backup</label>
-    <input id="backup-load" type="file" accept="application/json,.json" hidden>
-  </div>
+  <details class="more">
+    <summary>Backup file</summary>
+    <p class="note">A copy of every cube and list as one file, for safekeeping. Sync does not need it.</p>
+    <div class="actions" style="justify-content:flex-start;margin-top:8px">
+      <button class="btn" type="button" id="backup-save">Download a backup</button>
+      <label class="btn" for="backup-load" style="margin:0">Restore from a backup</label>
+      <input id="backup-load" type="file" accept="application/json,.json" hidden>
+    </div>
+  </details>
   <div class="actions"><button class="btn" type="button" data-close>Close</button></div>
 </dialog>
 <style>
@@ -598,7 +612,7 @@ const same = (a, b) => JSON.stringify(merge(a, {})) === JSON.stringify(merge(b, 
 function saveLocal() { try { localStorage.setItem(KEY.lists, JSON.stringify({ data: snapshot(), dirty })); } catch (e) { syncError = "This browser would not save the lists. Download a backup before closing the page."; } }
 function setSync() {
   const el = $("#sync");
-  const text = syncError || (!token ? "Lists are saved in this browser only" : pushing || dirty ? "Saving to GitHub…" : "Lists saved to GitHub");
+  const text = syncError || (!token ? "Not syncing: changes stay in this browser" : pushing || dirty ? "Saving to GitHub…" : "Synced with GitHub");
   el.className = syncError ? "bad" : ""; el.textContent = text;
   $("#sync-btn").dataset.state = syncError ? "error" : !token ? "local" : pushing || dirty ? "saving" : "saved";
 }
@@ -647,7 +661,8 @@ async function push(retried) {
     remoteSha = (await r.json()).content.sha; syncError = "";
     if (rev === mine) { dirty = false; saveLocal(); }
   } catch (e) {
-    syncError = e.status === 401 || e.status === 403 ? "GitHub refused the token. Open Sync and backup to replace it. Lists are safe in this browser."
+    lastStatus = e.status || 0;
+    syncError = e.status === 401 || e.status === 403 ? "GitHub refused the token. Open Sync to replace it. Lists are safe in this browser."
       : e.status === 404 ? "GitHub could not find the lists branch. Lists are safe in this browser."
       : "Could not reach GitHub. Lists are safe in this browser and will be sent on the next change.";
   } finally {
@@ -655,7 +670,7 @@ async function push(retried) {
     if (dirty && rev !== mine && !syncError) { clearTimeout(pushTimer); pushTimer = setTimeout(push, 2500); }
   }
 }
-async function connect() {
+async function connect(check) {          // check: prove the token can write by saving once, even if nothing changed
   let local = null;
   try { local = JSON.parse(localStorage.getItem(KEY.lists) || "null"); } catch (e) { /* start empty */ }
   if (local && local.data) { adopt(local.data); dirty = !!local.dirty; }
@@ -669,10 +684,32 @@ async function connect() {
       dirty = !same(both, theirs); saveLocal();
     } else if (cubes.size || graves.size) dirty = true;
     syncError = "";
-  } catch (e) { if (token) syncError = "Could not reach GitHub. Showing the lists saved in this browser."; }
+  } catch (e) { if (token) syncError = "Could not reach GitHub. Showing the lists saved in this browser."; lastStatus = e.status || 0; }
   setSync();
+  if (check && token && !syncError) { dirty = true; rev++; }
+  if (dirty && token) await push();
+}
+/* Another browser may have changed the cubes and lists. Fetch them again whenever this tab is looked at, so every browser stays the same. */
+let lastPull = Date.now(), refreshing = false, lastStatus = 0;
+async function refresh() {
+  if (pushing || refreshing || document.hidden || Date.now() - lastPull < (token ? 20000 : 120000)) return;          // without a token GitHub allows far fewer requests
+  if (dirty) { if (token) push(); return; }          // unsent changes: sending them folds in whatever GitHub has
+  refreshing = true; lastPull = Date.now();
+  try {
+    const theirs = await pull();
+    if (theirs && !dirty) {
+      const mine = snapshot(), both = merge(mine, theirs);
+      if (!same(both, mine)) { adopt(both); fixState(); saveLocal(); render(); }
+      if (!same(both, theirs)) { dirty = true; rev++; saveLocal(); }
+    }
+    if (token) syncError = "";
+  } catch (e) { /* offline or busy: the next look tries again */ }
+  refreshing = false; setSync();
   if (dirty && token) push();
 }
+document.addEventListener("visibilitychange", refresh);
+window.addEventListener("focus", refresh);
+window.addEventListener("online", refresh);
 window.addEventListener("beforeunload", e => { if (token && (dirty || pushing)) { clearTimeout(pushTimer); push(); e.preventDefault(); } });
 
 /* ---------- rendering ---------- */
@@ -1068,20 +1105,35 @@ $("#del-yes").addEventListener("click", () => {
 });
 
 /* ---------- sync and backup ---------- */
+function syncDialog(msg, bad) {          // the dialog as it stands for this browser, with an optional message in place of the usual line
+  $("#sync-state").textContent = msg || (token ? "This browser is connected. Changes save to GitHub by themselves, and changes made in another browser show up when you come back to this tab."
+    : "This browser is not connected. Cubes and lists made here stay here until it is.");
+  $("#sync-state").className = bad ? "bad" : "";
+  $("#token-steps").hidden = !!token; $("#token-forget").hidden = !token;
+  $("#gh-token-label").textContent = token ? "Replace the token" : "GitHub token";
+  $("#token-save").textContent = token ? "Replace token" : "Connect this browser"; $("#token-save").disabled = false;
+}
 $("#sync-btn").addEventListener("click", () => {
-  $("#gh-token").value = "";
-  $("#sync-state").textContent = token ? "This browser has a token and sends every change to GitHub." : "No token in this browser yet. Lists stay here until you add one.";
-  $("#token-forget").hidden = !token;
+  $("#gh-token").value = ""; syncDialog();
   $("#ddg-note").hidden = !(/DuckDuckGo/i.test(navigator.userAgent) || "duckduckgo" in navigator);
   $("#sync-dlg").showModal();
 });
-$("#token-form").addEventListener("submit", e => {
+$("#token-form").addEventListener("submit", async e => {
   e.preventDefault();
   const t = $("#gh-token").value.trim(); if (!t) return;
-  token = t; syncError = "";
+  const before = token;
+  token = t; syncError = ""; lastStatus = 0;
+  $("#token-save").disabled = true; $("#sync-state").className = ""; $("#sync-state").textContent = "Checking the token with GitHub…";
+  await connect(true);          // pulls what GitHub has, folds in this browser's lists, and saves once to prove the token can write
+  if (syncError && [401, 403, 404].includes(lastStatus)) {          // GitHub turned the token down: do not keep it
+    token = before; syncError = ""; setSync();
+    syncDialog(lastStatus === 401 ? "GitHub did not recognise that token. Copy it again from GitHub and paste the whole thing."
+      : "GitHub would not let that token save to the longbox repository. When creating it, Repository access must include longbox and Contents must be Read and write.", true);
+    return;
+  }
   try { localStorage.setItem(KEY.token, t); } catch (err) { /* kept for this visit only */ }
-  $("#gh-token").value = ""; $("#sync-dlg").close();
-  connect();
+  $("#gh-token").value = "";
+  syncDialog(syncError ? "Token saved, but GitHub could not be reached just now. It will sync when the connection is back." : "Connected. This browser now saves to GitHub and picks up changes made in your other browsers.", !!syncError);
 });
 $("#token-forget").addEventListener("click", () => {
   token = ""; syncError = "";

@@ -10,10 +10,11 @@ Site: https://alexdodgerz.github.io/longbox/
 - **Pictures are not stored here.** Each set in `site/data/sets.json` has a `base` URL, normally the format's own public
   repo pinned to the commit that was imported; a card records its picture's file name. A set from a source with no
   public image host can keep its pictures in `site/img/<source>/<SET>/` and use that folder as its `base`.
-- **Cube lists** are saved in the browser. With a GitHub token entered under "Sync and backup" they are also committed to
-  `cubes.json` on the `lists` branch, which carries them between devices and lets them be edited from the repo.
-  The file is `{v, cubes: {<id>: {name, target, created, updated, cards: {<cardId>: "m" | "y" | ""}}}, gone: {<id>: time}}`
-  (main, maybe, removed). The newer copy of a cube wins when two devices disagree.
+- **Cubes and lists** are saved in `cubes.json` on the `lists` branch, so every browser shows the same ones. A browser
+  can read them freely but GitHub accepts changes only with a token, so each browser is connected once under **Sync**
+  (the same fine-grained token everywhere: longbox repository only, Contents read and write). After that, changes save
+  by themselves and changes from other browsers are picked up whenever the tab is looked at. A browser with no token
+  keeps its changes to itself.
 - **Card ids** are `<source>_<SET>_<name-slug>`, e.g. `rev_VST_abandoned-astrolabe`. Never change them: cube lists point at them.
 
 ## Lists
