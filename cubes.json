@@ -286,11 +286,12 @@
    "name": "Mid tier white 2-drops",
    "target": 360,
    "created": 1798430997637,
-   "updated": 1798474739571,
+   "updated": 1798479859787,
    "cards": {
     "alexdodgerz_ADC_lofty-eyed-youth": "m",
     "magictheegg_AEX_angora-paladin": "m",
-    "magictheegg_AEX_armistice-enforcer": "m"
+    "magictheegg_AEX_armistice-enforcer": "m",
+    "magictheegg_AOD_skirmish-medic": "m"
    }
   },
   "lmy6rdqw60w92i": {
