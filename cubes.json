@@ -436,11 +436,12 @@
    "name": "Mid tier black 3-drops",
    "target": 360,
    "created": 1798430997650,
-   "updated": 1798481754801,
+   "updated": 1798484947200,
    "cards": {
     "alexdodgerz_ADC_practiced-extortionist": "m",
     "magictheegg_AGH_ghessian-ossiomancer": "m",
-    "magictheegg_BLD_black-church-hunter": ""
+    "magictheegg_BLD_black-church-hunter": "",
+    "magictheegg_FAE_blighted-charlatan": "m"
    }
   },
   "lmy6rdqw619i12": {
