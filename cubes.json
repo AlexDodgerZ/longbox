@@ -1396,14 +1396,15 @@
    "name": "Top tier BG cards",
    "target": 360,
    "created": 1798430997753,
-   "updated": 1798482830500,
+   "updated": 1798483044581,
    "cards": {
     "alexdodgerz_ADC_natural-disaster": "m",
     "magictheegg_AGH_arboreal-contortion": "m",
     "magictheegg_AEX_lady-ilyrana-jhalach": "m",
     "magictheegg_AEX_pustulous-domino": "m",
     "magictheegg_AOD_crave-save": "m",
-    "magictheegg_BLD_graveguard-dores": "m"
+    "magictheegg_BLD_graveguard-dores": "m",
+    "magictheegg_BLD_the-one-reborn": "m"
    }
   },
   "lmy6rdqw644kg4": {
@@ -1520,7 +1521,7 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798483032199,
+   "updated": 1798483044203,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
@@ -1528,19 +1529,20 @@
     "magictheegg_AGH_servants-of-dydren": "m",
     "magictheegg_AGH_root-of-all-evil": "m",
     "magictheegg_AEX_nightshade-assailant": "m",
-    "magictheegg_BLD_the-one-reborn": "m"
+    "magictheegg_BLD_the-one-reborn": ""
    }
   },
   "lmy6rdqw64enw8": {
    "name": "Mid tier RW cards",
    "target": 360,
    "created": 1798430997764,
-   "updated": 1798481227319,
+   "updated": 1798483042301,
    "cards": {
     "alexdodgerz_ADC_archons-thunder": "m",
     "magictheegg_AEX_alcazar-duelist": "m",
     "magictheegg_AEX_hong-mao-the-peoples-hero": "m",
-    "magictheegg_AOD_dreamer-of-sol": "m"
+    "magictheegg_AOD_dreamer-of-sol": "m",
+    "magictheegg_BLD_yamamura-the-wanderer": "m"
    }
   },
   "lmy6rdqw64f1o0": {
