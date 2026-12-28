@@ -320,8 +320,10 @@
    "name": "Mid tier white 5-drops",
    "target": 360,
    "created": 1798430997640,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481466680,
+   "cards": {
+    "magictheegg_BLD_annalise-vileblood-queen": "m"
+   }
   },
   "lmy6rdqw60z7vq": {
    "name": "Mid tier white 6+-drops",
