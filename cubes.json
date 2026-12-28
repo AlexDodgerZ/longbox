@@ -270,13 +270,14 @@
    "name": "Mid tier white 1-drops",
    "target": 360,
    "created": 1798430997636,
-   "updated": 1798481340946,
+   "updated": 1798481354301,
    "cards": {
     "alexdodgerz_ADC_resistance-fundraisers": "m",
     "alexdodgerz_ADC_voldoran-valiant": "m",
     "magictheegg_AEX_onoran-field-marshal-mischief-making": "m",
     "magictheegg_BLD_blood-healer-iosefka": "m",
-    "magictheegg_BLD_gehrmans-apprentice": "m"
+    "magictheegg_BLD_gehrmans-apprentice": "m",
+    "magictheegg_BLD_wandering-nightmare": "m"
    }
   },
   "lmy6rdqw60v7rd": {
