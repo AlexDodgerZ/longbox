@@ -128,8 +128,10 @@
    "name": "Top tier black 2-drops",
    "target": 360,
    "created": 1798430997619,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798484932477,
+   "cards": {
+    "magictheegg_FAE_secondhand-shopkeep": "m"
+   }
   },
   "lmy6rdqw60ef4o": {
    "name": "Top tier black 3-drops",
