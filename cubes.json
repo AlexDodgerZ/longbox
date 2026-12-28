@@ -620,9 +620,10 @@
    "name": "Top tier white 1-3 instants",
    "target": 360,
    "created": 1798430997666,
-   "updated": 1798481326022,
+   "updated": 1798487681815,
    "cards": {
-    "magictheegg_BLD_art-of-quickening": "m"
+    "magictheegg_BLD_art-of-quickening": "m",
+    "magictheegg_FAU_call-of-simplicity": "m"
    }
   },
   "lmy6rdqw61p7ej": {
