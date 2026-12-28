@@ -352,9 +352,10 @@
    "name": "Mid tier white 5-drops",
    "target": 360,
    "created": 1798430997640,
-   "updated": 1798481466680,
+   "updated": 1798487743200,
    "cards": {
-    "magictheegg_BLD_annalise-vileblood-queen": "m"
+    "magictheegg_BLD_annalise-vileblood-queen": "m",
+    "magictheegg_FAU_fae-court-councilor-conclave-conscription": "m"
    }
   },
   "lmy6rdqw60z7vq": {
