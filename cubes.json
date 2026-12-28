@@ -694,8 +694,10 @@
    "name": "Mid tier black 1-3 instants",
    "target": 360,
    "created": 1798430997680,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481733840,
+   "cards": {
+    "magictheegg_BLD_alfreds-undertaking": "m"
+   }
   },
   "lmy6rdqw623ccm": {
    "name": "Mid tier black 4+ instants",
