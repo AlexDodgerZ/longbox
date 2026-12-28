@@ -581,8 +581,10 @@
    "name": "Mid tier green 6+-drops",
    "target": 360,
    "created": 1798430997665,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798482348659,
+   "cards": {
+    "magictheegg_BLD_giant-fishman": "m"
+   }
   },
   "lmy6rdqw61oe9w": {
    "name": "Top tier white 1-3 instants",
