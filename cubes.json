@@ -702,13 +702,14 @@
    "name": "Mid tier blue 1-3 instants",
    "target": 360,
    "created": 1798430997678,
-   "updated": 1798484448221,
+   "updated": 1798484548935,
    "cards": {
     "alexdodgerz_ADC_counteract": "m",
     "alexdodgerz_ADC_into-thin-air": "m",
     "magictheegg_AEX_align-the-waystones": "m",
     "magictheegg_BLD_silencing-blank": "m",
-    "magictheegg_FAE_splintering-squall": ""
+    "magictheegg_FAE_splintering-squall": "",
+    "magictheegg_FAE_stumble-upon": "m"
    }
   },
   "lmy6rdqw621zhk": {
