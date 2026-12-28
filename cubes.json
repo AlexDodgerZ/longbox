@@ -812,12 +812,13 @@
    "name": "Top tier red 1-3 sorceries",
    "target": 360,
    "created": 1798430997692,
-   "updated": 1798476449813,
+   "updated": 1798481869208,
    "cards": {
     "alexdodgerz_ADC_ruminate": "m",
     "alexdodgerz_ADC_solar-bolt": "m",
     "alexdodgerz_ADC_luxury-shipment": "m",
-    "magictheegg_AEX_superconduct": "m"
+    "magictheegg_AEX_superconduct": "m",
+    "magictheegg_BLD_the-ladys-flames": "m"
    }
   },
   "lmy6rdqw62fd58": {
