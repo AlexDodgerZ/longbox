@@ -164,8 +164,10 @@
    "name": "Top tier black 6+-drops",
    "target": 360,
    "created": 1798430997623,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481846154,
+   "cards": {
+    "magictheegg_BLD_ludwig-the-accursed-ludwig-the-holy-blade": "m"
+   }
   },
   "lmy6rdqw60i0gu": {
    "name": "Top tier red 1-drops",
