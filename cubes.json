@@ -15,11 +15,11 @@
    "name": "Top tier white 2-drops",
    "target": 360,
    "created": 1798430997607,
-   "updated": 1798487593828,
+   "updated": 1798487613697,
    "cards": {
     "alexdodgerz_ADC_wardwing-sentry": "m",
     "magictheegg_FAE_spiritweaver-mystic": "m",
-    "magictheegg_FAU_conclave-healer": "m"
+    "magictheegg_FAU_conclave-healer": ""
    }
   },
   "lmy6rdqw6023ij": {
@@ -312,7 +312,7 @@
    "name": "Mid tier white 2-drops",
    "target": 360,
    "created": 1798430997637,
-   "updated": 1798487572758,
+   "updated": 1798487613216,
    "cards": {
     "alexdodgerz_ADC_lofty-eyed-youth": "m",
     "magictheegg_AEX_angora-paladin": "m",
@@ -320,7 +320,8 @@
     "magictheegg_AOD_skirmish-medic": "m",
     "magictheegg_FAE_pup-of-the-pasture": "m",
     "magictheegg_FAE_silent-sergeant": "m",
-    "magictheegg_FAU_affable-hound-loyal-pack": "m"
+    "magictheegg_FAU_affable-hound-loyal-pack": "m",
+    "magictheegg_FAU_conclave-healer": "m"
    }
   },
   "lmy6rdqw60w92i": {
