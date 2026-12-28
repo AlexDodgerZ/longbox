@@ -1699,7 +1699,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798483227498,
+   "updated": 1798488643626,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -1709,7 +1709,8 @@
     "magictheegg_AOD_power-over-tower-over": "m",
     "magictheegg_BLD_witch-of-hemwick": "m",
     "magictheegg_BLD_byrgenwerth-savant": "m",
-    "magictheegg_BLD_rom-the-vacuous-spider": "m"
+    "magictheegg_BLD_rom-the-vacuous-spider": "m",
+    "magictheegg_FAU_wildwing-fae": "m"
    }
   },
   "lmy6rdqw64ghs7": {
