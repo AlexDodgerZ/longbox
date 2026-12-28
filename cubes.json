@@ -1624,13 +1624,14 @@
    "name": "Mid tier UB cards",
    "target": 360,
    "created": 1798430997757,
-   "updated": 1798489838995,
+   "updated": 1798489845312,
    "cards": {
     "magictheegg_AEX_runepearl-diver": "m",
     "magictheegg_AEX_arli-vile-manipulator": "m",
     "magictheegg_AEX_robin-psychotherapist": "m",
     "magictheegg_FAU_waspback-bandit": "m",
-    "magictheegg_GSC_murk-maiden": "m"
+    "magictheegg_GSC_murk-maiden": "m",
+    "magictheegg_GSC_soulstirrer-hag": "m"
    }
   },
   "lmy6rdqw648a37": {
