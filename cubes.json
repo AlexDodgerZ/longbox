@@ -1465,13 +1465,14 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798476968671,
+   "updated": 1798481130828,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
     "magictheegg_AGH_yrisa-wood-whisperer": "m",
     "magictheegg_AEX_suarim-keeper-of-the-realm": "m",
-    "magictheegg_AEX_helene-seeking-silence": "m"
+    "magictheegg_AEX_helene-seeking-silence": "m",
+    "magictheegg_AOD_power-over-tower-over": "m"
    }
   },
   "lmy6rdqw64ghs7": {
