@@ -1303,9 +1303,10 @@
    "name": "Mid tier green 4+ enchantments",
    "target": 360,
    "created": 1798430997745,
-   "updated": 1798476646766,
+   "updated": 1798482196956,
    "cards": {
-    "magictheegg_AEX_large-as-life": "m"
+    "magictheegg_AEX_large-as-life": "m",
+    "magictheegg_BLD_the-discovery-of-vermin": "m"
    }
   },
   "lmy6rdqw63ws8d": {
