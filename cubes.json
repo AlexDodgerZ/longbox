@@ -1,5 +1,1748 @@
 {
  "v": 1,
- "cubes": {},
- "gone": {}
+ "cubes": {
+  "lmy6rdqw600gvw": {
+   "name": "Top tier white 1-drops",
+   "target": 360,
+   "created": 1798430997606,
+   "updated": 1798474712729,
+   "cards": {
+    "magictheegg_AEX_blade-savant": "m"
+   }
+  },
+  "lmy6rdqw601i1x": {
+   "name": "Top tier white 2-drops",
+   "target": 360,
+   "created": 1798430997607,
+   "updated": 1798431789042,
+   "cards": {
+    "alexdodgerz_ADC_wardwing-sentry": "m"
+   }
+  },
+  "lmy6rdqw6023ij": {
+   "name": "Top tier white 3-drops",
+   "target": 360,
+   "created": 1798430997608,
+   "updated": 1798474821008,
+   "cards": {
+    "alexdodgerz_ADC_ernest-forever-loyal": "m",
+    "alexdodgerz_ADC_mincent-fierce-loyalist-mincent-white-cloud-pinnacle": "m",
+    "magictheegg_AEX_stalwart-stoat": "m"
+   }
+  },
+  "lmy6rdqw603t3g": {
+   "name": "Top tier white 4-drops",
+   "target": 360,
+   "created": 1798430997609,
+   "updated": 1798431985493,
+   "cards": {
+    "alexdodgerz_ADC_soras-lieutenant": "m"
+   }
+  },
+  "lmy6rdqw60454v": {
+   "name": "Top tier white 5-drops",
+   "target": 360,
+   "created": 1798430997610,
+   "updated": 1798475809976,
+   "cards": {
+    "magictheegg_AEX_archangel-of-balance-divine-compromise": "m"
+   }
+  },
+  "lmy6rdqw60539r": {
+   "name": "Top tier white 6+-drops",
+   "target": 360,
+   "created": 1798430997611,
+   "updated": 1798432055994,
+   "cards": {
+    "alexdodgerz_ADC_kinflock-eagle": "m"
+   }
+  },
+  "lmy6rdqw6065k5": {
+   "name": "Top tier blue 1-drops",
+   "target": 360,
+   "created": 1798430997612,
+   "updated": 1798432092569,
+   "cards": {
+    "alexdodgerz_ADC_ornith-highwayman": "m"
+   }
+  },
+  "lmy6rdqw607t6e": {
+   "name": "Top tier blue 2-drops",
+   "target": 360,
+   "created": 1798430997613,
+   "updated": 1798476005027,
+   "cards": {
+    "alexdodgerz_ADC_typhoon-crow": "m",
+    "alexdodgerz_ADC_zuma-unruly-disciple-zuma-blue-sky-pinnacle": "m",
+    "magictheegg_AEX_graduate-student-dissertation": "m"
+   }
+  },
+  "lmy6rdqw6088v1": {
+   "name": "Top tier blue 3-drops",
+   "target": 360,
+   "created": 1798430997614,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw609gzl": {
+   "name": "Top tier blue 4-drops",
+   "target": 360,
+   "created": 1798430997615,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60alqy": {
+   "name": "Top tier blue 5-drops",
+   "target": 360,
+   "created": 1798430997616,
+   "updated": 1798432301141,
+   "cards": {
+    "alexdodgerz_ADC_skywhale-cloudsplitter": "m"
+   }
+  },
+  "lmy6rdqw60bn78": {
+   "name": "Top tier blue 6+-drops",
+   "target": 360,
+   "created": 1798430997617,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60c2ms": {
+   "name": "Top tier black 1-drops",
+   "target": 360,
+   "created": 1798430997618,
+   "updated": 1798432333079,
+   "cards": {
+    "alexdodgerz_ADC_stormkin-vindicator": "m"
+   }
+  },
+  "lmy6rdqw60dnad": {
+   "name": "Top tier black 2-drops",
+   "target": 360,
+   "created": 1798430997619,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60ef4o": {
+   "name": "Top tier black 3-drops",
+   "target": 360,
+   "created": 1798430997620,
+   "updated": 1798476291584,
+   "cards": {
+    "alexdodgerz_ADC_black-hole-shade": "m",
+    "alexdodgerz_ADC_dmina-of-the-danger": "m",
+    "magictheegg_AEX_grave-harmonist": "m",
+    "magictheegg_AEX_portent-of-blight": "m"
+   }
+  },
+  "lmy6rdqw60fsmg": {
+   "name": "Top tier black 4-drops",
+   "target": 360,
+   "created": 1798430997621,
+   "updated": 1798432521773,
+   "cards": {
+    "alexdodgerz_ADC_jaka-the-notorious-jaka-black-storm-pinnacle": "m",
+    "alexdodgerz_ADC_opportunistic-watcher": "m"
+   }
+  },
+  "lmy6rdqw60gv4r": {
+   "name": "Top tier black 5-drops",
+   "target": 360,
+   "created": 1798430997622,
+   "updated": 1798476366412,
+   "cards": {
+    "magictheegg_AEX_freyhild-warlord": "m"
+   }
+  },
+  "lmy6rdqw60h3lt": {
+   "name": "Top tier black 6+-drops",
+   "target": 360,
+   "created": 1798430997623,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60i0gu": {
+   "name": "Top tier red 1-drops",
+   "target": 360,
+   "created": 1798430997624,
+   "updated": 1798432586129,
+   "cards": {
+    "alexdodgerz_ADC_nip-dastardly-crook-nip-red-sun-pinnacle": "m"
+   }
+  },
+  "lmy6rdqw60jz0h": {
+   "name": "Top tier red 2-drops",
+   "target": 360,
+   "created": 1798430997625,
+   "updated": 1798476540689,
+   "cards": {
+    "alexdodgerz_ADC_ragavan-acting-captain": "m",
+    "magictheegg_AEX_floe-prowler": ""
+   }
+  },
+  "lmy6rdqw60k4z2": {
+   "name": "Top tier red 3-drops",
+   "target": 360,
+   "created": 1798430997626,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60llsn": {
+   "name": "Top tier red 4-drops",
+   "target": 360,
+   "created": 1798430997627,
+   "updated": 1798476462856,
+   "cards": {
+    "magictheegg_AEX_burning-hart-forest-fire": "m"
+   }
+  },
+  "lmy6rdqw60mnnk": {
+   "name": "Top tier red 5-drops",
+   "target": 360,
+   "created": 1798430997628,
+   "updated": 1798474329123,
+   "cards": {
+    "magictheegg_AGH_razorback-trenchrunner": "m"
+   }
+  },
+  "lmy6rdqw60nfqg": {
+   "name": "Top tier red 6+-drops",
+   "target": 360,
+   "created": 1798430997629,
+   "updated": 1798476502624,
+   "cards": {
+    "magictheegg_AEX_summit-crusher": "m"
+   }
+  },
+  "lmy6rdqw60ondy": {
+   "name": "Top tier green 1-drops",
+   "target": 360,
+   "created": 1798430997630,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60pl6i": {
+   "name": "Top tier green 2-drops",
+   "target": 360,
+   "created": 1798430997631,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60qt5t": {
+   "name": "Top tier green 3-drops",
+   "target": 360,
+   "created": 1798430997632,
+   "updated": 1798476623683,
+   "cards": {
+    "alexdodgerz_ADC_daerlys-sparse-channeler-daerlys-green-air-pinnacle": "m",
+    "alexdodgerz_ADC_rumbrawler": "m",
+    "magictheegg_AEX_tranquil-vanguard-out-of-the-woods": "m"
+   }
+  },
+  "lmy6rdqw60rbu5": {
+   "name": "Top tier green 4-drops",
+   "target": 360,
+   "created": 1798430997633,
+   "updated": 1798474365051,
+   "cards": {
+    "magictheegg_AGH_territorial-cragwyrm": "m"
+   }
+  },
+  "lmy6rdqw60svdy": {
+   "name": "Top tier green 5-drops",
+   "target": 360,
+   "created": 1798430997634,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60tmjo": {
+   "name": "Top tier green 6+-drops",
+   "target": 360,
+   "created": 1798430997635,
+   "updated": 1798476688786,
+   "cards": {
+    "magictheegg_AEX_training-hydra-personal-growth": "m"
+   }
+  },
+  "lmy6rdqw60uhi2": {
+   "name": "Mid tier white 1-drops",
+   "target": 360,
+   "created": 1798430997636,
+   "updated": 1798474729239,
+   "cards": {
+    "alexdodgerz_ADC_resistance-fundraisers": "m",
+    "alexdodgerz_ADC_voldoran-valiant": "m",
+    "magictheegg_AEX_onoran-field-marshal-mischief-making": "m"
+   }
+  },
+  "lmy6rdqw60v7rd": {
+   "name": "Mid tier white 2-drops",
+   "target": 360,
+   "created": 1798430997637,
+   "updated": 1798474739571,
+   "cards": {
+    "alexdodgerz_ADC_lofty-eyed-youth": "m",
+    "magictheegg_AEX_angora-paladin": "m",
+    "magictheegg_AEX_armistice-enforcer": "m"
+   }
+  },
+  "lmy6rdqw60w92i": {
+   "name": "Mid tier white 3-drops",
+   "target": 360,
+   "created": 1798430997638,
+   "updated": 1798474770115,
+   "cards": {
+    "alexdodgerz_ADC_ornith-hermit": "m",
+    "magictheegg_AGH_sootfoot-expedition-leader": "m",
+    "magictheegg_AEX_bringer-of-a-new-peace": "m"
+   }
+  },
+  "lmy6rdqw60x493": {
+   "name": "Mid tier white 4-drops",
+   "target": 360,
+   "created": 1798430997639,
+   "updated": 1798431994782,
+   "cards": {
+    "alexdodgerz_ADC_voldoran-royal-guard": "m"
+   }
+  },
+  "lmy6rdqw60y0c4": {
+   "name": "Mid tier white 5-drops",
+   "target": 360,
+   "created": 1798430997640,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw60z7vq": {
+   "name": "Mid tier white 6+-drops",
+   "target": 360,
+   "created": 1798430997641,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw610ah2": {
+   "name": "Mid tier blue 1-drops",
+   "target": 360,
+   "created": 1798430997642,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw611kql": {
+   "name": "Mid tier blue 2-drops",
+   "target": 360,
+   "created": 1798430997643,
+   "updated": 1798476072516,
+   "cards": {
+    "magictheegg_AEX_skyskipper": "m"
+   }
+  },
+  "lmy6rdqw612gxc": {
+   "name": "Mid tier blue 3-drops",
+   "target": 360,
+   "created": 1798430997644,
+   "updated": 1798476109588,
+   "cards": {
+    "alexdodgerz_ADC_scrollfetch-raven": "m",
+    "magictheegg_AEX_horizon-diplomat-stage-a-coo": "m"
+   }
+  },
+  "lmy6rdqw613od2": {
+   "name": "Mid tier blue 4-drops",
+   "target": 360,
+   "created": 1798430997645,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw614aba": {
+   "name": "Mid tier blue 5-drops",
+   "target": 360,
+   "created": 1798430997646,
+   "updated": 1798476199618,
+   "cards": {
+    "magictheegg_AEX_thunder-raptor": "m"
+   }
+  },
+  "lmy6rdqw615vvj": {
+   "name": "Mid tier blue 6+-drops",
+   "target": 360,
+   "created": 1798430997647,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw616yfv": {
+   "name": "Mid tier black 1-drops",
+   "target": 360,
+   "created": 1798430997648,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw617cca": {
+   "name": "Mid tier black 2-drops",
+   "target": 360,
+   "created": 1798430997649,
+   "updated": 1798476215109,
+   "cards": {
+    "alexdodgerz_ADC_glowtorch-rebel": "m",
+    "magictheegg_AGH_patchwork-of-extremities": "m",
+    "magictheegg_AEX_cuxuri-moray": "m"
+   }
+  },
+  "lmy6rdqw618p5u": {
+   "name": "Mid tier black 3-drops",
+   "target": 360,
+   "created": 1798430997650,
+   "updated": 1798474249861,
+   "cards": {
+    "alexdodgerz_ADC_practiced-extortionist": "m",
+    "magictheegg_AGH_ghessian-ossiomancer": "m"
+   }
+  },
+  "lmy6rdqw619i12": {
+   "name": "Mid tier black 4-drops",
+   "target": 360,
+   "created": 1798430997651,
+   "updated": 1798476314788,
+   "cards": {
+    "alexdodgerz_ADC_fowl-magician": "m",
+    "magictheegg_AEX_cankerbough-ritualist": "m"
+   }
+  },
+  "lmy6rdqw61arhb": {
+   "name": "Mid tier black 5-drops",
+   "target": 360,
+   "created": 1798430997652,
+   "updated": 1798432527642,
+   "cards": {
+    "alexdodgerz_ADC_air-cover-commando": "m"
+   }
+  },
+  "lmy6rdqw61b79a": {
+   "name": "Mid tier black 6+-drops",
+   "target": 360,
+   "created": 1798430997653,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61cfy9": {
+   "name": "Mid tier red 1-drops",
+   "target": 360,
+   "created": 1798430997654,
+   "updated": 1798476385731,
+   "cards": {
+    "alexdodgerz_ADC_stormkin-medium": "m",
+    "magictheegg_AEX_herald-of-the-onslaught": "m"
+   }
+  },
+  "lmy6rdqw61dwrr": {
+   "name": "Mid tier red 2-drops",
+   "target": 360,
+   "created": 1798430997655,
+   "updated": 1798476540238,
+   "cards": {
+    "magictheegg_AGH_expert-gemworker": "m",
+    "magictheegg_AEX_floe-prowler": "m"
+   }
+  },
+  "lmy6rdqw61ewn1": {
+   "name": "Mid tier red 3-drops",
+   "target": 360,
+   "created": 1798430997656,
+   "updated": 1798476440419,
+   "cards": {
+    "alexdodgerz_ADC_scrapper-drake": "m",
+    "magictheegg_AEX_cocksure-swindler-bottom-dealing": "m"
+   }
+  },
+  "lmy6rdqw61frdu": {
+   "name": "Mid tier red 4-drops",
+   "target": 360,
+   "created": 1798430997657,
+   "updated": 1798476471478,
+   "cards": {
+    "magictheegg_AEX_djinnis-of-mans-trials": "m"
+   }
+  },
+  "lmy6rdqw61g8nu": {
+   "name": "Mid tier red 5-drops",
+   "target": 360,
+   "created": 1798430997658,
+   "updated": 1798432726462,
+   "cards": {
+    "alexdodgerz_ADC_freewheeler-dragon": "m"
+   }
+  },
+  "lmy6rdqw61h1o6": {
+   "name": "Mid tier red 6+-drops",
+   "target": 360,
+   "created": 1798430997659,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61ii2x": {
+   "name": "Mid tier green 1-drops",
+   "target": 360,
+   "created": 1798430997660,
+   "updated": 1798476556976,
+   "cards": {
+    "magictheegg_AEX_rime-leopard": "m"
+   }
+  },
+  "lmy6rdqw61jkvq": {
+   "name": "Mid tier green 2-drops",
+   "target": 360,
+   "created": 1798430997661,
+   "updated": 1798476580820,
+   "cards": {
+    "alexdodgerz_ADC_eastperch-poacher": "m",
+    "alexdodgerz_ADC_ozone-bruiser": "m",
+    "magictheegg_AEX_glade-piper": "m",
+    "magictheegg_AEX_prismpelt-oracle": "m"
+   }
+  },
+  "lmy6rdqw61k3k9": {
+   "name": "Mid tier green 3-drops",
+   "target": 360,
+   "created": 1798430997662,
+   "updated": 1798476597905,
+   "cards": {
+    "magictheegg_AGH_seer-of-a-blue-future": "m",
+    "magictheegg_AEX_attuned-archdruid": "m"
+   }
+  },
+  "lmy6rdqw61lrlr": {
+   "name": "Mid tier green 4-drops",
+   "target": 360,
+   "created": 1798430997663,
+   "updated": 1798474355251,
+   "cards": {
+    "alexdodgerz_ADC_patient-grakthid": "m",
+    "magictheegg_AGH_mimic-of-the-python": "m"
+   }
+  },
+  "lmy6rdqw61mq3v": {
+   "name": "Mid tier green 5-drops",
+   "target": 360,
+   "created": 1798430997664,
+   "updated": 1798432857825,
+   "cards": {
+    "alexdodgerz_ADC_gengrin-the-stormtouched": "m"
+   }
+  },
+  "lmy6rdqw61n7oy": {
+   "name": "Mid tier green 6+-drops",
+   "target": 360,
+   "created": 1798430997665,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61oe9w": {
+   "name": "Top tier white 1-3 instants",
+   "target": 360,
+   "created": 1798430997666,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61p7ej": {
+   "name": "Top tier white 4+ instants",
+   "target": 360,
+   "created": 1798430997667,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61q1uz": {
+   "name": "Top tier blue 1-3 instants",
+   "target": 360,
+   "created": 1798430997668,
+   "updated": 1798476011503,
+   "cards": {
+    "magictheegg_AEX_maritime-order": "m"
+   }
+  },
+  "lmy6rdqw61r4tu": {
+   "name": "Top tier blue 4+ instants",
+   "target": 360,
+   "created": 1798430997669,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61s059": {
+   "name": "Top tier black 1-3 instants",
+   "target": 360,
+   "created": 1798430997670,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61t92r": {
+   "name": "Top tier black 4+ instants",
+   "target": 360,
+   "created": 1798430997671,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61un04": {
+   "name": "Top tier red 1-3 instants",
+   "target": 360,
+   "created": 1798430997672,
+   "updated": 1798474295383,
+   "cards": {
+    "magictheegg_AGH_tracing-flames": "m"
+   }
+  },
+  "lmy6rdqw61vbxk": {
+   "name": "Top tier red 4+ instants",
+   "target": 360,
+   "created": 1798430997673,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61wibn": {
+   "name": "Top tier green 1-3 instants",
+   "target": 360,
+   "created": 1798430997674,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61xo3o": {
+   "name": "Top tier green 4+ instants",
+   "target": 360,
+   "created": 1798430997675,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw61ybpz": {
+   "name": "Mid tier white 1-3 instants",
+   "target": 360,
+   "created": 1798430997676,
+   "updated": 1798474753965,
+   "cards": {
+    "alexdodgerz_ADC_total-outmaneuver": "m",
+    "alexdodgerz_ADC_arise-and-shine": "m",
+    "magictheegg_AGH_shredding-mist": "m",
+    "magictheegg_AEX_gallery-of-the-lost": "m"
+   }
+  },
+  "lmy6rdqw61zco5": {
+   "name": "Mid tier white 4+ instants",
+   "target": 360,
+   "created": 1798430997677,
+   "updated": 1798431946982,
+   "cards": {
+    "alexdodgerz_ADC_birds-of-a-feather": "m"
+   }
+  },
+  "lmy6rdqw620ztk": {
+   "name": "Mid tier blue 1-3 instants",
+   "target": 360,
+   "created": 1798430997678,
+   "updated": 1798475953073,
+   "cards": {
+    "alexdodgerz_ADC_counteract": "m",
+    "alexdodgerz_ADC_into-thin-air": "m",
+    "magictheegg_AEX_align-the-waystones": "m"
+   }
+  },
+  "lmy6rdqw621zhk": {
+   "name": "Mid tier blue 4+ instants",
+   "target": 360,
+   "created": 1798430997679,
+   "updated": 1798476164116,
+   "cards": {
+    "alexdodgerz_ADC_faloas-trickery": "m",
+    "magictheegg_AEX_tide-over": "m"
+   }
+  },
+  "lmy6rdqw622qxq": {
+   "name": "Mid tier black 1-3 instants",
+   "target": 360,
+   "created": 1798430997680,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw623ccm": {
+   "name": "Mid tier black 4+ instants",
+   "target": 360,
+   "created": 1798430997681,
+   "updated": 1798432549400,
+   "cards": {
+    "alexdodgerz_ADC_predators-instincts": "m"
+   }
+  },
+  "lmy6rdqw624unm": {
+   "name": "Mid tier red 1-3 instants",
+   "target": 360,
+   "created": 1798430997682,
+   "updated": 1798432669018,
+   "cards": {
+    "alexdodgerz_ADC_charged-strike": "m",
+    "alexdodgerz_ADC_profit-blitz": "m"
+   }
+  },
+  "lmy6rdqw625cdm": {
+   "name": "Mid tier red 4+ instants",
+   "target": 360,
+   "created": 1798430997683,
+   "updated": 1798432709109,
+   "cards": {
+    "alexdodgerz_ADC_sparsedawn": "m"
+   }
+  },
+  "lmy6rdqw6261et": {
+   "name": "Mid tier green 1-3 instants",
+   "target": 360,
+   "created": 1798430997684,
+   "updated": 1798476606856,
+   "cards": {
+    "magictheegg_AEX_riverbank-ambush": "m"
+   }
+  },
+  "lmy6rdqw62716m": {
+   "name": "Mid tier green 4+ instants",
+   "target": 360,
+   "created": 1798430997685,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw628onn": {
+   "name": "Top tier white 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997686,
+   "updated": 1798474079827,
+   "cards": {
+    "magictheegg_AGH_sacred-harmony": "m"
+   }
+  },
+  "lmy6rdqw629av7": {
+   "name": "Top tier white 4+ sorceries",
+   "target": 360,
+   "created": 1798430997687,
+   "updated": 1798432027552,
+   "cards": {
+    "alexdodgerz_ADC_white-cloud-mandate": "m"
+   }
+  },
+  "lmy6rdqw62a5wa": {
+   "name": "Top tier blue 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997688,
+   "updated": 1798432207839,
+   "cards": {
+    "alexdodgerz_ADC_circumnavigate": "m",
+    "alexdodgerz_ADC_fly-south": "m"
+   }
+  },
+  "lmy6rdqw62bh9r": {
+   "name": "Top tier blue 4+ sorceries",
+   "target": 360,
+   "created": 1798430997689,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62cwyb": {
+   "name": "Top tier black 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997690,
+   "updated": 1798432378700,
+   "cards": {
+    "alexdodgerz_ADC_certain-downfall": "m"
+   }
+  },
+  "lmy6rdqw62dd78": {
+   "name": "Top tier black 4+ sorceries",
+   "target": 360,
+   "created": 1798430997691,
+   "updated": 1798476335903,
+   "cards": {
+    "alexdodgerz_ADC_inevitable-return": "m",
+    "magictheegg_AEX_initiation-ritual": "m"
+   }
+  },
+  "lmy6rdqw62eoec": {
+   "name": "Top tier red 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997692,
+   "updated": 1798476449813,
+   "cards": {
+    "alexdodgerz_ADC_ruminate": "m",
+    "alexdodgerz_ADC_solar-bolt": "m",
+    "alexdodgerz_ADC_luxury-shipment": "m",
+    "magictheegg_AEX_superconduct": "m"
+   }
+  },
+  "lmy6rdqw62fd58": {
+   "name": "Top tier red 4+ sorceries",
+   "target": 360,
+   "created": 1798430997693,
+   "updated": 1798432704302,
+   "cards": {
+    "alexdodgerz_ADC_red-sun-mandate": "m"
+   }
+  },
+  "lmy6rdqw62gwma": {
+   "name": "Top tier green 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997694,
+   "updated": 1798476561055,
+   "cards": {
+    "alexdodgerz_ADC_defend-the-young": "m",
+    "magictheegg_AEX_small-world": "m"
+   }
+  },
+  "lmy6rdqw62hx09": {
+   "name": "Top tier green 4+ sorceries",
+   "target": 360,
+   "created": 1798430997695,
+   "updated": 1798432842462,
+   "cards": {
+    "alexdodgerz_ADC_green-air-mandate": "m"
+   }
+  },
+  "lmy6rdqw62i6p5": {
+   "name": "Mid tier white 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997696,
+   "updated": 1798474792513,
+   "cards": {
+    "magictheegg_AEX_communion-procession": "m"
+   }
+  },
+  "lmy6rdqw62jgfu": {
+   "name": "Mid tier white 4+ sorceries",
+   "target": 360,
+   "created": 1798430997697,
+   "updated": 1798475920858,
+   "cards": {
+    "alexdodgerz_ADC_sail-into-the-sun": "m",
+    "magictheegg_AEX_crimson-rapture": "m"
+   }
+  },
+  "lmy6rdqw62kgc7": {
+   "name": "Mid tier blue 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997698,
+   "updated": 1798476079255,
+   "cards": {
+    "alexdodgerz_ADC_blusterstorm": "m",
+    "alexdodgerz_ADC_flock-together": "m",
+    "alexdodgerz_ADC_glimpse-of-eternity": "m",
+    "magictheegg_AEX_deep-dive": "m",
+    "magictheegg_AEX_bring-to-the-surface": "m"
+   }
+  },
+  "lmy6rdqw62lj6y": {
+   "name": "Mid tier blue 4+ sorceries",
+   "target": 360,
+   "created": 1798430997699,
+   "updated": 1798432307781,
+   "cards": {
+    "alexdodgerz_ADC_blue-sky-mandate": "m",
+    "alexdodgerz_ADC_worldtwister": "m"
+   }
+  },
+  "lmy6rdqw62mke5": {
+   "name": "Mid tier black 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997700,
+   "updated": 1798476222694,
+   "cards": {
+    "alexdodgerz_ADC_black-storm-mandate": "m",
+    "alexdodgerz_ADC_voldoras-collapse": "m",
+    "magictheegg_AGH_strip-search": "m",
+    "magictheegg_AEX_purge-the-heretics": "m"
+   }
+  },
+  "lmy6rdqw62nfap": {
+   "name": "Mid tier black 4+ sorceries",
+   "target": 360,
+   "created": 1798430997701,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62o8hb": {
+   "name": "Mid tier red 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997702,
+   "updated": 1798474272738,
+   "cards": {
+    "alexdodgerz_ADC_fast-travel": "m",
+    "alexdodgerz_ADC_hot-air": "m",
+    "magictheegg_AGH_searing-breath": "m"
+   }
+  },
+  "lmy6rdqw62p8zo": {
+   "name": "Mid tier red 4+ sorceries",
+   "target": 360,
+   "created": 1798430997703,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62qxak": {
+   "name": "Mid tier green 1-3 sorceries",
+   "target": 360,
+   "created": 1798430997704,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62rs3r": {
+   "name": "Mid tier green 4+ sorceries",
+   "target": 360,
+   "created": 1798430997705,
+   "updated": 1798432864732,
+   "cards": {
+    "alexdodgerz_ADC_lifes-resurgence": "m"
+   }
+  },
+  "lmy6rdqw62s5c3": {
+   "name": "Top tier white planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997706,
+   "updated": 1798475876122,
+   "cards": {
+    "alexdodgerz_ADC_sora-ruler-on-high": "m",
+    "magictheegg_AEX_seto-san-glorious-general": "m",
+    "magictheegg_AEX_iapetus-aureate-lord": "m"
+   }
+  },
+  "lmy6rdqw62twu4": {
+   "name": "Top tier blue planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997707,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62uhqq": {
+   "name": "Top tier black planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997708,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw62vptq": {
+   "name": "Top tier red planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997709,
+   "updated": 1798476444746,
+   "cards": {
+    "magictheegg_AEX_menna-the-deserter": "m"
+   }
+  },
+  "lmy6rdqw62w222": {
+   "name": "Top tier green planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997710,
+   "updated": 1798476685909,
+   "cards": {
+    "magictheegg_AEX_beastmaster-myrmidon": "m"
+   }
+  },
+  "lmy6rdqw62x76a": {
+   "name": "Mid tier white planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997711,
+   "updated": 1798475792312,
+   "cards": {
+    "magictheegg_AEX_admiraltus-the-reverent-king": "m"
+   }
+  },
+  "lmy6rdqw62yfw3": {
+   "name": "Mid tier blue planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997712,
+   "updated": 1798476192180,
+   "cards": {
+    "magictheegg_AEX_froggle-myopic-prophet": "m",
+    "magictheegg_AEX_herrea-the-stars-muse": "m",
+    "magictheegg_AEX_volta-creation-conduit": "m",
+    "magictheegg_AEX_ingwei-aqueous-shaper": "m"
+   }
+  },
+  "lmy6rdqw62zxk6": {
+   "name": "Mid tier black planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997713,
+   "updated": 1798476348355,
+   "cards": {
+    "magictheegg_AEX_sora-shadow-sage": "m"
+   }
+  },
+  "lmy6rdqw630c9l": {
+   "name": "Mid tier red planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997714,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw631x3o": {
+   "name": "Mid tier green planeswalkers/battles",
+   "target": 360,
+   "created": 1798430997715,
+   "updated": 1798476639428,
+   "cards": {
+    "magictheegg_AEX_kati-planar-excursionist": "m"
+   }
+  },
+  "lmy6rdqw632mir": {
+   "name": "Top tier white artifacts",
+   "target": 360,
+   "created": 1798430997716,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw6331gf": {
+   "name": "Top tier blue artifacts",
+   "target": 360,
+   "created": 1798430997717,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw634ocl": {
+   "name": "Top tier black artifacts",
+   "target": 360,
+   "created": 1798430997718,
+   "updated": 1798432388300,
+   "cards": {
+    "alexdodgerz_ADC_dreadfleet-flagship": "m"
+   }
+  },
+  "lmy6rdqw6353dk": {
+   "name": "Top tier red artifacts",
+   "target": 360,
+   "created": 1798430997719,
+   "updated": 1798432688829,
+   "cards": {
+    "alexdodgerz_ADC_the-phoenix-seed": "m"
+   }
+  },
+  "lmy6rdqw6361du": {
+   "name": "Top tier green artifacts",
+   "target": 360,
+   "created": 1798430997720,
+   "updated": 1798432833974,
+   "cards": {
+    "alexdodgerz_ADC_grand-armada-flagship": "m"
+   }
+  },
+  "lmy6rdqw637j0q": {
+   "name": "Mid tier white artifacts",
+   "target": 360,
+   "created": 1798430997721,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw638keh": {
+   "name": "Mid tier blue artifacts",
+   "target": 360,
+   "created": 1798430997722,
+   "updated": 1798476123604,
+   "cards": {
+    "magictheegg_AEX_mystic-galleon": "m"
+   }
+  },
+  "lmy6rdqw6397o2": {
+   "name": "Mid tier black artifacts",
+   "target": 360,
+   "created": 1798430997723,
+   "updated": 1798432397372,
+   "cards": {
+    "alexdodgerz_ADC_dastardly-caravel": "m",
+    "alexdodgerz_ADC_ghastly-blimp": "m"
+   }
+  },
+  "lmy6rdqw63a1pj": {
+   "name": "Mid tier red artifacts",
+   "target": 360,
+   "created": 1798430997724,
+   "updated": 1798476398815,
+   "cards": {
+    "magictheegg_AEX_seas-spoils": "m"
+   }
+  },
+  "lmy6rdqw63b9ex": {
+   "name": "Mid tier green artifacts",
+   "target": 360,
+   "created": 1798430997725,
+   "updated": 1798432824414,
+   "cards": {
+    "alexdodgerz_ADC_colony-cruisers": "m"
+   }
+  },
+  "lmy6rdqw63c8cc": {
+   "name": "Top tier white 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997726,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63dkrm": {
+   "name": "Top tier white 4+ enchantments",
+   "target": 360,
+   "created": 1798430997727,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63eztn": {
+   "name": "Top tier blue 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997728,
+   "updated": 1798475984542,
+   "cards": {
+    "alexdodgerz_ADC_prevailing-winds": "m",
+    "magictheegg_AEX_between-wind-and-water": "m"
+   }
+  },
+  "lmy6rdqw63fl51": {
+   "name": "Top tier blue 4+ enchantments",
+   "target": 360,
+   "created": 1798430997729,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63gj6k": {
+   "name": "Top tier black 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997730,
+   "updated": 1798476306089,
+   "cards": {
+    "magictheegg_AEX_tentaclysm": "m"
+   }
+  },
+  "lmy6rdqw63h9ce": {
+   "name": "Top tier black 4+ enchantments",
+   "target": 360,
+   "created": 1798430997731,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63i992": {
+   "name": "Top tier red 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997732,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63j435": {
+   "name": "Top tier red 4+ enchantments",
+   "target": 360,
+   "created": 1798430997733,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63kix3": {
+   "name": "Top tier green 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997734,
+   "updated": 1798432797440,
+   "cards": {
+    "alexdodgerz_ADC_cosmic-majesty": "m"
+   }
+  },
+  "lmy6rdqw63li6e": {
+   "name": "Top tier green 4+ enchantments",
+   "target": 360,
+   "created": 1798430997735,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63mofo": {
+   "name": "Mid tier white 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997736,
+   "updated": 1798474761160,
+   "cards": {
+    "alexdodgerz_ADC_chasing-the-horizon": "m",
+    "alexdodgerz_ADC_settling-down": "m",
+    "magictheegg_AEX_get-carried-away": "m"
+   }
+  },
+  "lmy6rdqw63n54o": {
+   "name": "Mid tier white 4+ enchantments",
+   "target": 360,
+   "created": 1798430997737,
+   "updated": 1798431954262,
+   "cards": {
+    "alexdodgerz_ADC_block-out-the-sun": "m"
+   }
+  },
+  "lmy6rdqw63oxke": {
+   "name": "Mid tier blue 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997738,
+   "updated": 1798476127061,
+   "cards": {
+    "magictheegg_AEX_otter-out-of-water": "m"
+   }
+  },
+  "lmy6rdqw63p5wo": {
+   "name": "Mid tier blue 4+ enchantments",
+   "target": 360,
+   "created": 1798430997739,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63q4b9": {
+   "name": "Mid tier black 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997740,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63riwe": {
+   "name": "Mid tier black 4+ enchantments",
+   "target": 360,
+   "created": 1798430997741,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63s7xq": {
+   "name": "Mid tier red 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997742,
+   "updated": 1798476406686,
+   "cards": {
+    "magictheegg_AEX_captains-chart": "m"
+   }
+  },
+  "lmy6rdqw63t9a5": {
+   "name": "Mid tier red 4+ enchantments",
+   "target": 360,
+   "created": 1798430997743,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63u4v9": {
+   "name": "Mid tier green 1-3 enchantments",
+   "target": 360,
+   "created": 1798430997744,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw63v3s5": {
+   "name": "Mid tier green 4+ enchantments",
+   "target": 360,
+   "created": 1798430997745,
+   "updated": 1798476646766,
+   "cards": {
+    "magictheegg_AEX_large-as-life": "m"
+   }
+  },
+  "lmy6rdqw63ws8d": {
+   "name": "Top tier WU cards",
+   "target": 360,
+   "created": 1798430997746,
+   "updated": 1798476724209,
+   "cards": {
+    "alexdodgerz_ADC_kinsten-varya-paragon": "m",
+    "magictheegg_AEX_aku-blue-sky-magnate": "m"
+   }
+  },
+  "lmy6rdqw63xz4r": {
+   "name": "Top tier UB cards",
+   "target": 360,
+   "created": 1798430997747,
+   "updated": 1798476742412,
+   "cards": {
+    "alexdodgerz_ADC_baleful-propheseer": "m",
+    "magictheegg_AEX_abyxya-danithra-baroness": "m"
+   }
+  },
+  "lmy6rdqw63y203": {
+   "name": "Top tier BR cards",
+   "target": 360,
+   "created": 1798430997748,
+   "updated": 1798476746907,
+   "cards": {
+    "magictheegg_AEX_sigrid-lady-ablaze": "m"
+   }
+  },
+  "lmy6rdqw63zrk1": {
+   "name": "Top tier RG cards",
+   "target": 360,
+   "created": 1798430997749,
+   "updated": 1798476790085,
+   "cards": {
+    "alexdodgerz_ADC_ornith-stampede": "m",
+    "magictheegg_AEX_jiu-mao-academy-elder": "m"
+   }
+  },
+  "lmy6rdqw640dd5": {
+   "name": "Top tier GW cards",
+   "target": 360,
+   "created": 1798430997750,
+   "updated": 1798476792497,
+   "cards": {
+    "alexdodgerz_ADC_jany-rescue-falcon": "m",
+    "magictheegg_AEX_mikkino-destined-for-greatness": "m"
+   }
+  },
+  "lmy6rdqw641z3u": {
+   "name": "Top tier WB cards",
+   "target": 360,
+   "created": 1798430997751,
+   "updated": 1798476828221,
+   "cards": {
+    "alexdodgerz_ADC_vacuum-breach": "m",
+    "magictheegg_AGH_crafter-of-bloodvials": "m",
+    "magictheegg_AGH_draining-chant": "",
+    "magictheegg_AEX_rivha-his-impure-liege": "m"
+   }
+  },
+  "lmy6rdqw642kqi": {
+   "name": "Top tier UR cards",
+   "target": 360,
+   "created": 1798430997752,
+   "updated": 1798476883392,
+   "cards": {
+    "magictheegg_AGH_flashbot-steel-savior": "m",
+    "magictheegg_AEX_giradrus-the-ashen-inferno": "m"
+   }
+  },
+  "lmy6rdqw643ykb": {
+   "name": "Top tier BG cards",
+   "target": 360,
+   "created": 1798430997753,
+   "updated": 1798476912042,
+   "cards": {
+    "alexdodgerz_ADC_natural-disaster": "m",
+    "magictheegg_AGH_arboreal-contortion": "m",
+    "magictheegg_AEX_lady-ilyrana-jhalach": "m",
+    "magictheegg_AEX_pustulous-domino": "m"
+   }
+  },
+  "lmy6rdqw644kg4": {
+   "name": "Top tier RW cards",
+   "target": 360,
+   "created": 1798430997754,
+   "updated": 1798476938039,
+   "cards": {
+    "magictheegg_AGH_helmsguard-warcaller": "m",
+    "magictheegg_AGH_bamdo-the-professional": "m",
+    "magictheegg_AEX_qayim-god-of-valor": "m"
+   }
+  },
+  "lmy6rdqw6451nk": {
+   "name": "Top tier GU cards",
+   "target": 360,
+   "created": 1798430997755,
+   "updated": 1798476955371,
+   "cards": {
+    "magictheegg_AEX_amatambi-silken-poet": "m"
+   }
+  },
+  "lmy6rdqw646k7w": {
+   "name": "Mid tier WU cards",
+   "target": 360,
+   "created": 1798430997756,
+   "updated": 1798476717209,
+   "cards": {
+    "alexdodgerz_ADC_aerial-artistry": "m",
+    "magictheegg_AEX_nox-academy-strix": "m",
+    "magictheegg_AEX_trundling-egil": "m"
+   }
+  },
+  "lmy6rdqw647vay": {
+   "name": "Mid tier UB cards",
+   "target": 360,
+   "created": 1798430997757,
+   "updated": 1798476740468,
+   "cards": {
+    "magictheegg_AEX_runepearl-diver": "m",
+    "magictheegg_AEX_arli-vile-manipulator": "m",
+    "magictheegg_AEX_robin-psychotherapist": "m"
+   }
+  },
+  "lmy6rdqw648a37": {
+   "name": "Mid tier BR cards",
+   "target": 360,
+   "created": 1798430997758,
+   "updated": 1798476765549,
+   "cards": {
+    "alexdodgerz_ADC_nest-crow": "m",
+    "alexdodgerz_ADC_steamgear-colony": "m",
+    "magictheegg_AEX_saffrisa-callous-empress": "m"
+   }
+  },
+  "lmy6rdqw6496l5": {
+   "name": "Mid tier RG cards",
+   "target": 360,
+   "created": 1798430997759,
+   "updated": 1798476769996,
+   "cards": {
+    "magictheegg_AEX_dante-ruler-of-wintertide": "m"
+   }
+  },
+  "lmy6rdqw64aard": {
+   "name": "Mid tier GW cards",
+   "target": 360,
+   "created": 1798430997760,
+   "updated": 1798476804765,
+   "cards": {
+    "alexdodgerz_ADC_eagle-eyed-platoon": "m",
+    "alexdodgerz_ADC_eagle-empires": "m",
+    "magictheegg_AEX_kimar-beacon-of-hope": "m",
+    "magictheegg_AEX_fleet-admiral-otto": "m"
+   }
+  },
+  "lmy6rdqw64b6rk": {
+   "name": "Mid tier WB cards",
+   "target": 360,
+   "created": 1798430997761,
+   "updated": 1798476854702,
+   "cards": {
+    "alexdodgerz_ADC_high-marshal-of-zephys": "m",
+    "magictheegg_AGH_draining-chant": "m",
+    "magictheegg_AGH_her-majestys-neophyte": "m",
+    "magictheegg_AGH_steeledge-of-the-elders": "m",
+    "magictheegg_AEX_jorah-the-great-profaner": "m"
+   }
+  },
+  "lmy6rdqw64cln8": {
+   "name": "Mid tier UR cards",
+   "target": 360,
+   "created": 1798430997762,
+   "updated": 1798476867602,
+   "cards": {
+    "alexdodgerz_ADC_mystic-navigator": "m",
+    "magictheegg_AGH_whiplash-sorcerer": "m",
+    "magictheegg_AGH_catlin-the-treasurer": "m",
+    "magictheegg_AEX_boxue-in-search-of-a-friend": "m"
+   }
+  },
+  "lmy6rdqw64d5w4": {
+   "name": "Mid tier BG cards",
+   "target": 360,
+   "created": 1798430997763,
+   "updated": 1798476901921,
+   "cards": {
+    "alexdodgerz_ADC_murkspace-shade": "m",
+    "magictheegg_AGH_corpse-dredger": "m",
+    "magictheegg_AGH_infested-chainmail": "m",
+    "magictheegg_AGH_servants-of-dydren": "m",
+    "magictheegg_AGH_root-of-all-evil": "m",
+    "magictheegg_AEX_nightshade-assailant": "m"
+   }
+  },
+  "lmy6rdqw64enw8": {
+   "name": "Mid tier RW cards",
+   "target": 360,
+   "created": 1798430997764,
+   "updated": 1798476949346,
+   "cards": {
+    "alexdodgerz_ADC_archons-thunder": "m",
+    "magictheegg_AEX_alcazar-duelist": "m",
+    "magictheegg_AEX_hong-mao-the-peoples-hero": "m"
+   }
+  },
+  "lmy6rdqw64f1o0": {
+   "name": "Mid tier GU cards",
+   "target": 360,
+   "created": 1798430997765,
+   "updated": 1798476968671,
+   "cards": {
+    "magictheegg_AGH_vallen-drakespeaker": "m",
+    "magictheegg_AGH_wardens-staff": "m",
+    "magictheegg_AGH_yrisa-wood-whisperer": "m",
+    "magictheegg_AEX_suarim-keeper-of-the-realm": "m",
+    "magictheegg_AEX_helene-seeking-silence": "m"
+   }
+  },
+  "lmy6rdqw64ghs7": {
+   "name": "Top tier Bant cards",
+   "target": 360,
+   "created": 1798430997766,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64hxxq": {
+   "name": "Top tier Esper cards",
+   "target": 360,
+   "created": 1798430997767,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64i8cw": {
+   "name": "Top tier Grixis cards",
+   "target": 360,
+   "created": 1798430997768,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64j3i5": {
+   "name": "Top tier Jund cards",
+   "target": 360,
+   "created": 1798430997769,
+   "updated": 1798476992501,
+   "cards": {
+    "magictheegg_AEX_xiong-mao-pathfinder": "m"
+   }
+  },
+  "lmy6rdqw64kydj": {
+   "name": "Top tier Naya cards",
+   "target": 360,
+   "created": 1798430997770,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64lxdv": {
+   "name": "Top tier Mardu cards",
+   "target": 360,
+   "created": 1798430997771,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64myd6": {
+   "name": "Top tier Temur cards",
+   "target": 360,
+   "created": 1798430997772,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64n541": {
+   "name": "Top tier Abzan cards",
+   "target": 360,
+   "created": 1798430997773,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64ows8": {
+   "name": "Top tier Jeskai cards",
+   "target": 360,
+   "created": 1798430997774,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64p5kh": {
+   "name": "Top tier Sultai cards",
+   "target": 360,
+   "created": 1798430997775,
+   "updated": 1798477021404,
+   "cards": {
+    "magictheegg_AEX_turi-the-unfathomable": "m"
+   }
+  },
+  "lmy6rdqw64qved": {
+   "name": "Mid tier Bant cards",
+   "target": 360,
+   "created": 1798430997776,
+   "updated": 1798476978148,
+   "cards": {
+    "magictheegg_AEX_sprightly-young-ruchi": "m"
+   }
+  },
+  "lmy6rdqw64rdwd": {
+   "name": "Mid tier Esper cards",
+   "target": 360,
+   "created": 1798430997777,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64sjod": {
+   "name": "Mid tier Grixis cards",
+   "target": 360,
+   "created": 1798430997778,
+   "updated": 1798476990263,
+   "cards": {
+    "magictheegg_AEX_crain-black-blooded": "m"
+   }
+  },
+  "lmy6rdqw64t2l3": {
+   "name": "Mid tier Jund cards",
+   "target": 360,
+   "created": 1798430997779,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64u4nz": {
+   "name": "Mid tier Naya cards",
+   "target": 360,
+   "created": 1798430997780,
+   "updated": 1798476995236,
+   "cards": {
+    "magictheegg_AEX_jomec-thuruk": "m"
+   }
+  },
+  "lmy6rdqw64v0lg": {
+   "name": "Mid tier Mardu cards",
+   "target": 360,
+   "created": 1798430997781,
+   "updated": 1798477001262,
+   "cards": {
+    "magictheegg_AEX_dawson-black-hearted": "m"
+   }
+  },
+  "lmy6rdqw64wiy8": {
+   "name": "Mid tier Temur cards",
+   "target": 360,
+   "created": 1798430997782,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64xm7r": {
+   "name": "Mid tier Abzan cards",
+   "target": 360,
+   "created": 1798430997783,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw64yype": {
+   "name": "Mid tier Jeskai cards",
+   "target": 360,
+   "created": 1798430997784,
+   "updated": 1798432978948,
+   "cards": {
+    "alexdodgerz_ADC_the-flegdligriff": "m"
+   }
+  },
+  "lmy6rdqw64zswe": {
+   "name": "Mid tier Sultai cards",
+   "target": 360,
+   "created": 1798430997785,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw650rfv": {
+   "name": "Top tier colorless creature cards",
+   "target": 360,
+   "created": 1798430997786,
+   "updated": 1798433051144,
+   "cards": {
+    "alexdodgerz_ADC_voldoran-remodeler": "m"
+   }
+  },
+  "lmy6rdqw651vjf": {
+   "name": "Top tier colorless noncreature cards",
+   "target": 360,
+   "created": 1798430997787,
+   "updated": 1798477034742,
+   "cards": {
+    "alexdodgerz_ADC_brass-observatory": "m",
+    "alexdodgerz_ADC_danger": "m",
+    "magictheegg_AEX_sword-of-heart-and-soul": "m"
+   }
+  },
+  "lmy6rdqw65204n": {
+   "name": "Mid tier colorless creature cards",
+   "target": 360,
+   "created": 1798430997788,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw653bcs": {
+   "name": "Mid tier colorless noncreature cards",
+   "target": 360,
+   "created": 1798430997789,
+   "updated": 1798477045733,
+   "cards": {
+    "alexdodgerz_ADC_stormfront-beacon": "m",
+    "alexdodgerz_ADC_airstriders": "m",
+    "alexdodgerz_ADC_shiny-stash": "m",
+    "alexdodgerz_ADC_virimiya-the-crown-jewel": "m",
+    "alexdodgerz_ADC_goliath": "m",
+    "magictheegg_AGH_overseers-emissary": "m",
+    "magictheegg_AEX_valorant": "m",
+    "magictheegg_AEX_spectral-cuirass": "m"
+   }
+  },
+  "lmy6rdqw654tti": {
+   "name": "Top tier single lands",
+   "target": 360,
+   "created": 1798430997790,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw6559tp": {
+   "name": "Top tier dual lands",
+   "target": 360,
+   "created": 1798430997791,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw656fs0": {
+   "name": "Top tier tri lands",
+   "target": 360,
+   "created": 1798430997792,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw657pu4": {
+   "name": "Top tier gold lands",
+   "target": 360,
+   "created": 1798430997793,
+   "updated": 1798433099982,
+   "cards": {
+    "alexdodgerz_ADC_barcero-port": "m",
+    "alexdodgerz_ADC_eye-of-the-world": "m"
+   }
+  },
+  "lmy6rdqw658kyv": {
+   "name": "Top tier colorless lands",
+   "target": 360,
+   "created": 1798430997794,
+   "updated": 1798433087319,
+   "cards": {
+    "alexdodgerz_ADC_cloudskate-wave": "m"
+   }
+  },
+  "lmy6rdqw659mv2": {
+   "name": "Mid tier single lands",
+   "target": 360,
+   "created": 1798430997795,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw65adye": {
+   "name": "Mid tier dual lands",
+   "target": 360,
+   "created": 1798430997796,
+   "updated": 1798477093972,
+   "cards": {
+    "magictheegg_AEX_chilling-constellation": "m",
+    "magictheegg_AEX_glacial-wonder": "m",
+    "magictheegg_AEX_lumbering-vale": "m",
+    "magictheegg_AEX_muckroot-falls": "m",
+    "magictheegg_AEX_ravaging-runes": "m",
+    "magictheegg_AEX_roaming-remains": "m",
+    "magictheegg_AEX_sleeping-cairn": "m",
+    "magictheegg_AEX_spirit-valley": "m",
+    "magictheegg_AEX_sundering-terrain": "m",
+    "magictheegg_AEX_unshaken-oak": "m"
+   }
+  },
+  "lmy6rdqw65bp4m": {
+   "name": "Mid tier tri lands",
+   "target": 360,
+   "created": 1798430997797,
+   "updated": 1798430997606,
+   "cards": {}
+  },
+  "lmy6rdqw65cemm": {
+   "name": "Mid tier gold lands",
+   "target": 360,
+   "created": 1798430997798,
+   "updated": 1798433077077,
+   "cards": {
+    "alexdodgerz_ADC_barcero-port": ""
+   }
+  },
+  "lmy6rdqw65dmkp": {
+   "name": "Mid tier colorless lands",
+   "target": 360,
+   "created": 1798430997799,
+   "updated": 1798477052859,
+   "cards": {
+    "alexdodgerz_ADC_erupting-typhoon": "m",
+    "alexdodgerz_ADC_murkspace-portal": "m",
+    "alexdodgerz_ADC_sparsespace-observatory": "m",
+    "magictheegg_AEX_aldmore-academy": "m"
+   }
+  }
+ },
+ "gone": {
+  "lmy6qu4b5936b": 1798430518556,
+  "lmy6qor2e71y3": 1798430522370,
+  "lmy6qt6c49s2u": 1798430568389,
+  "lmy6qtgsfl7zm": 1798430570865,
+  "lmy6qof2qqx2f": 1798430572837,
+  "lmy6qt0bmasfi": 1798430574919,
+  "lmy6qtb6yo3mf": 1798430577321,
+  "lmy6qtv9479nu": 1798430579470
+ }
 }
