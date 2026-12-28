@@ -1484,7 +1484,7 @@
    "name": "Mid tier WB cards",
    "target": 360,
    "created": 1798430997761,
-   "updated": 1798482421888,
+   "updated": 1798482548005,
    "cards": {
     "alexdodgerz_ADC_high-marshal-of-zephys": "m",
     "magictheegg_AGH_draining-chant": "m",
@@ -1493,7 +1493,8 @@
     "magictheegg_AEX_jorah-the-great-profaner": "m",
     "magictheegg_BLD_the-ladys-bidding": "m",
     "magictheegg_BLD_brador-church-assassin": "m",
-    "magictheegg_BLD_eileen-the-crow": "m"
+    "magictheegg_BLD_eileen-the-crow": "m",
+    "magictheegg_BLD_yharnam-pthumerian-queen": "m"
    }
   },
   "lmy6rdqw64cln8": {
