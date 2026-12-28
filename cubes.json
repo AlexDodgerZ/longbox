@@ -1201,10 +1201,11 @@
    "name": "Mid tier black artifacts",
    "target": 360,
    "created": 1798430997723,
-   "updated": 1798432397372,
+   "updated": 1798488073966,
    "cards": {
     "alexdodgerz_ADC_dastardly-caravel": "m",
-    "alexdodgerz_ADC_ghastly-blimp": "m"
+    "alexdodgerz_ADC_ghastly-blimp": "m",
+    "magictheegg_FAU_dragon-talons": "m"
    }
   },
   "lmy6rdqw63a1pj": {
