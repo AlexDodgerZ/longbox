@@ -718,8 +718,10 @@
    "name": "Top tier black 4+ instants",
    "target": 360,
    "created": 1798430997671,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798489595516,
+   "cards": {
+    "magictheegg_GSC_bite-the-dust": "m"
+   }
   },
   "lmy6rdqw61un04": {
    "name": "Top tier red 1-3 instants",
