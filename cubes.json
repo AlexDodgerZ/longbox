@@ -90,8 +90,10 @@
    "name": "Top tier blue 3-drops",
    "target": 360,
    "created": 1798430997614,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798487849446,
+   "cards": {
+    "magictheegg_FAU_powder-scatterer": "m"
+   }
   },
   "lmy6rdqw609gzl": {
    "name": "Top tier blue 4-drops",
