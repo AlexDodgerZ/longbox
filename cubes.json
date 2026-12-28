@@ -561,10 +561,11 @@
    "name": "Mid tier red 5-drops",
    "target": 360,
    "created": 1798430997658,
-   "updated": 1798485299856,
+   "updated": 1798488365443,
    "cards": {
     "alexdodgerz_ADC_freewheeler-dragon": "m",
-    "magictheegg_FAE_cauther-hellkite": "m"
+    "magictheegg_FAE_cauther-hellkite": "m",
+    "magictheegg_FAU_mirrorscale-dragon": "m"
    }
   },
   "lmy6rdqw61h1o6": {
