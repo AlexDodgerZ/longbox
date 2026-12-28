@@ -1248,10 +1248,11 @@
    "name": "Mid tier white 4+ enchantments",
    "target": 360,
    "created": 1798430997737,
-   "updated": 1798481478653,
+   "updated": 1798483806396,
    "cards": {
     "alexdodgerz_ADC_block-out-the-sun": "m",
-    "magictheegg_BLD_ascension-of-the-martyr": "m"
+    "magictheegg_BLD_ascension-of-the-martyr": "m",
+    "magictheegg_FAE_rite-of-purity": "m"
    }
   },
   "lmy6rdqw63oxke": {
