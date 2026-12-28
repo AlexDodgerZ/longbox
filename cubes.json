@@ -1277,8 +1277,10 @@
    "name": "Mid tier red 4+ enchantments",
    "target": 360,
    "created": 1798430997743,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798482014230,
+   "cards": {
+    "magictheegg_BLD_a-hunter-must-hunt": "m"
+   }
   },
   "lmy6rdqw63u4v9": {
    "name": "Mid tier green 1-3 enchantments",
