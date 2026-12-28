@@ -1781,9 +1781,10 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798483314084,
+   "updated": 1798483321878,
    "cards": {
-    "magictheegg_BLD_astral-clocktower": "m"
+    "magictheegg_BLD_astral-clocktower": "m",
+    "magictheegg_BLD_cainhurst-throne-room": "m"
    }
   },
   "lmy6rdqw656fs0": {
