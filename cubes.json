@@ -1425,9 +1425,10 @@
    "name": "Top tier GU cards",
    "target": 360,
    "created": 1798430997755,
-   "updated": 1798476955371,
+   "updated": 1798483160146,
    "cards": {
-    "magictheegg_AEX_amatambi-silken-poet": "m"
+    "magictheegg_AEX_amatambi-silken-poet": "m",
+    "magictheegg_BLD_orphan-of-kos": "m"
    }
   },
   "lmy6rdqw646k7w": {
