@@ -1163,8 +1163,10 @@
    "name": "Top tier black 4+ enchantments",
    "target": 360,
    "created": 1798430997731,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481794192,
+   "cards": {
+    "magictheegg_BLD_the-hunters-lament": "m"
+   }
   },
   "lmy6rdqw63i992": {
    "name": "Top tier red 1-3 enchantments",
