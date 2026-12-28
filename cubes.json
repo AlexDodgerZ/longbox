@@ -613,12 +613,13 @@
    "name": "Mid tier green 3-drops",
    "target": 360,
    "created": 1798430997662,
-   "updated": 1798485477793,
+   "updated": 1798488433534,
    "cards": {
     "magictheegg_AGH_seer-of-a-blue-future": "m",
     "magictheegg_AEX_attuned-archdruid": "m",
     "magictheegg_FAE_canopy-ambusher": "m",
-    "magictheegg_FAE_dazzling-dreamspinner": "m"
+    "magictheegg_FAE_dazzling-dreamspinner": "m",
+    "magictheegg_FAU_fairglade-maiden-glades-embrace": "m"
    }
   },
   "lmy6rdqw61lrlr": {
