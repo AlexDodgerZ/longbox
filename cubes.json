@@ -1774,8 +1774,10 @@
    "name": "Top tier Esper cards",
    "target": 360,
    "created": 1798430997767,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798489973114,
+   "cards": {
+    "magictheegg_GSC_vera-the-corrupted": "m"
+   }
   },
   "lmy6rdqw64i8cw": {
    "name": "Top tier Grixis cards",
