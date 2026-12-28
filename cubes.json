@@ -1781,11 +1781,13 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798483330643,
+   "updated": 1798483334816,
    "cards": {
     "magictheegg_BLD_astral-clocktower": "m",
     "magictheegg_BLD_cainhurst-throne-room": "m",
-    "magictheegg_BLD_cathedral-ward": "m"
+    "magictheegg_BLD_cathedral-ward": "m",
+    "magictheegg_BLD_fishing-hamlet": "m",
+    "magictheegg_BLD_forbidden-woods": "m"
    }
   },
   "lmy6rdqw656fs0": {
