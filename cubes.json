@@ -367,8 +367,10 @@
    "name": "Mid tier blue 4-drops",
    "target": 360,
    "created": 1798430997645,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481615290,
+   "cards": {
+    "magictheegg_BLD_provost-willem": "m"
+   }
   },
   "lmy6rdqw614aba": {
    "name": "Mid tier blue 5-drops",
