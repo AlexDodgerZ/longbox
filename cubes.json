@@ -1658,8 +1658,10 @@
    "name": "Mid tier colorless creature cards",
    "target": 360,
    "created": 1798430997788,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481240451,
+   "cards": {
+    "magictheegg_AOD_breath-of-the-bewitched": "m"
+   }
   },
   "lmy6rdqw653bcs": {
    "name": "Mid tier colorless noncreature cards",
