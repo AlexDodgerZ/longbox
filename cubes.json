@@ -848,8 +848,10 @@
    "name": "Mid tier green 4+ instants",
    "target": 360,
    "created": 1798430997685,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798488530520,
+   "cards": {
+    "magictheegg_FAU_epic-triumph": "m"
+   }
   },
   "lmy6rdqw628onn": {
    "name": "Top tier white 1-3 sorceries",
