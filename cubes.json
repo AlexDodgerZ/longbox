@@ -450,9 +450,10 @@
    "name": "Mid tier black 6+-drops",
    "target": 360,
    "created": 1798430997653,
-   "updated": 1798480988988,
+   "updated": 1798481858855,
    "cards": {
-    "magictheegg_AOD_karn-god-of-impurity": "m"
+    "magictheegg_AOD_karn-god-of-impurity": "m",
+    "magictheegg_BLD_merciless-trio": "m"
    }
   },
   "lmy6rdqw61cfy9": {
