@@ -996,8 +996,10 @@
    "name": "Top tier blue planeswalkers/battles",
    "target": 360,
    "created": 1798430997707,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798484467219,
+   "cards": {
+    "magictheegg_FAE_herrea-of-the-night-stars": "m"
+   }
   },
   "lmy6rdqw62uhqq": {
    "name": "Top tier black planeswalkers/battles",
