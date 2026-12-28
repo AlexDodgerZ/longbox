@@ -1183,9 +1183,10 @@
    "name": "Mid tier blue artifacts",
    "target": 360,
    "created": 1798430997722,
-   "updated": 1798476123604,
+   "updated": 1798487864078,
    "cards": {
-    "magictheegg_AEX_mystic-galleon": "m"
+    "magictheegg_AEX_mystic-galleon": "m",
+    "magictheegg_FAU_twice-seeing-crown": "m"
    }
   },
   "lmy6rdqw6397o2": {
