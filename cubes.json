@@ -295,7 +295,7 @@
    "name": "Mid tier white 1-drops",
    "target": 360,
    "created": 1798430997636,
-   "updated": 1798483598765,
+   "updated": 1798487527641,
    "cards": {
     "alexdodgerz_ADC_resistance-fundraisers": "m",
     "alexdodgerz_ADC_voldoran-valiant": "m",
@@ -303,7 +303,8 @@
     "magictheegg_BLD_blood-healer-iosefka": "m",
     "magictheegg_BLD_gehrmans-apprentice": "m",
     "magictheegg_BLD_wandering-nightmare": "m",
-    "magictheegg_FAE_marshal-for-hire": "m"
+    "magictheegg_FAE_marshal-for-hire": "m",
+    "magictheegg_FAU_cloistered-keep-pledge-of-loyalty": "m"
    }
   },
   "lmy6rdqw60v7rd": {
