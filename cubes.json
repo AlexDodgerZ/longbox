@@ -1371,12 +1371,13 @@
    "name": "Top tier WB cards",
    "target": 360,
    "created": 1798430997751,
-   "updated": 1798476828221,
+   "updated": 1798482361159,
    "cards": {
     "alexdodgerz_ADC_vacuum-breach": "m",
     "magictheegg_AGH_crafter-of-bloodvials": "m",
     "magictheegg_AGH_draining-chant": "",
-    "magictheegg_AEX_rivha-his-impure-liege": "m"
+    "magictheegg_AEX_rivha-his-impure-liege": "m",
+    "magictheegg_BLD_the-ladys-bidding": ""
    }
   },
   "lmy6rdqw642kqi": {
@@ -1483,13 +1484,14 @@
    "name": "Mid tier WB cards",
    "target": 360,
    "created": 1798430997761,
-   "updated": 1798476854702,
+   "updated": 1798482362660,
    "cards": {
     "alexdodgerz_ADC_high-marshal-of-zephys": "m",
     "magictheegg_AGH_draining-chant": "m",
     "magictheegg_AGH_her-majestys-neophyte": "m",
     "magictheegg_AGH_steeledge-of-the-elders": "m",
-    "magictheegg_AEX_jorah-the-great-profaner": "m"
+    "magictheegg_AEX_jorah-the-great-profaner": "m",
+    "magictheegg_BLD_the-ladys-bidding": "m"
    }
   },
   "lmy6rdqw64cln8": {
