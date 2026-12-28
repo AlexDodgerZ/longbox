@@ -1881,13 +1881,14 @@
    "name": "Top tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997787,
-   "updated": 1798485761676,
+   "updated": 1798488685086,
    "cards": {
     "alexdodgerz_ADC_brass-observatory": "m",
     "alexdodgerz_ADC_danger": "m",
     "magictheegg_AEX_sword-of-heart-and-soul": "m",
     "magictheegg_BLD_master-willems-thesis": "m",
-    "magictheegg_FAE_sanctum-compass": "m"
+    "magictheegg_FAE_sanctum-compass": "m",
+    "magictheegg_FAU_warding-simulacrum": "m"
    }
   },
   "lmy6rdqw65204n": {
