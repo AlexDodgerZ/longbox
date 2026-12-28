@@ -1122,8 +1122,10 @@
    "name": "Top tier white artifacts",
    "target": 360,
    "created": 1798430997716,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798487696965,
+   "cards": {
+    "magictheegg_FAU_honorbound": "m"
+   }
   },
   "lmy6rdqw6331gf": {
    "name": "Top tier blue artifacts",
