@@ -1518,12 +1518,13 @@
    "name": "Top tier UR cards",
    "target": 360,
    "created": 1798430997752,
-   "updated": 1798482819559,
+   "updated": 1798488620425,
    "cards": {
     "magictheegg_AGH_flashbot-steel-savior": "m",
     "magictheegg_AEX_giradrus-the-ashen-inferno": "m",
     "magictheegg_BLD_the-cosmos-of-course": "m",
-    "magictheegg_BLD_winter-lantern": ""
+    "magictheegg_BLD_winter-lantern": "",
+    "magictheegg_FAU_delia-the-fanatic": "m"
    }
   },
   "lmy6rdqw643ykb": {
