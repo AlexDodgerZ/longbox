@@ -130,12 +130,14 @@
    "name": "Top tier black 3-drops",
    "target": 360,
    "created": 1798430997620,
-   "updated": 1798476291584,
+   "updated": 1798481755148,
    "cards": {
     "alexdodgerz_ADC_black-hole-shade": "m",
     "alexdodgerz_ADC_dmina-of-the-danger": "m",
     "magictheegg_AEX_grave-harmonist": "m",
-    "magictheegg_AEX_portent-of-blight": "m"
+    "magictheegg_AEX_portent-of-blight": "m",
+    "magictheegg_BLD_cainhurst-templar": "m",
+    "magictheegg_BLD_black-church-hunter": "m"
    }
   },
   "lmy6rdqw60fsmg": {
@@ -414,11 +416,11 @@
    "name": "Mid tier black 3-drops",
    "target": 360,
    "created": 1798430997650,
-   "updated": 1798481739863,
+   "updated": 1798481754801,
    "cards": {
     "alexdodgerz_ADC_practiced-extortionist": "m",
     "magictheegg_AGH_ghessian-ossiomancer": "m",
-    "magictheegg_BLD_black-church-hunter": "m"
+    "magictheegg_BLD_black-church-hunter": ""
    }
   },
   "lmy6rdqw619i12": {
