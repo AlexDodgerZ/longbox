@@ -434,8 +434,10 @@
    "name": "Mid tier black 1-drops",
    "target": 360,
    "created": 1798430997648,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798488029313,
+   "cards": {
+    "magictheegg_FAU_rafter-dastard": "m"
+   }
   },
   "lmy6rdqw617cca": {
    "name": "Mid tier black 2-drops",
