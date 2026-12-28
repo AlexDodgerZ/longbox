@@ -1799,8 +1799,10 @@
    "name": "Top tier Naya cards",
    "target": 360,
    "created": 1798430997770,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798489979834,
+   "cards": {
+    "magictheegg_GSC_jin-the-fabled-child": "m"
+   }
   },
   "lmy6rdqw64lxdv": {
    "name": "Top tier Mardu cards",
