@@ -1481,13 +1481,13 @@
    "name": "Top tier RG cards",
    "target": 360,
    "created": 1798430997749,
-   "updated": 1798488594972,
+   "updated": 1798488598120,
    "cards": {
     "alexdodgerz_ADC_ornith-stampede": "m",
     "magictheegg_AEX_jiu-mao-academy-elder": "m",
     "magictheegg_AOD_sarkhan-god-of-cataclysm": "m",
     "magictheegg_BLD_father-gascoigne-blood-drunk-gascoigne": "m",
-    "magictheegg_FAU_thorned-basilisk-fanged-butcher": "m"
+    "magictheegg_FAU_thorned-basilisk-fanged-butcher": ""
    }
   },
   "lmy6rdqw640dd5": {
@@ -1605,11 +1605,12 @@
    "name": "Mid tier RG cards",
    "target": 360,
    "created": 1798430997759,
-   "updated": 1798481210602,
+   "updated": 1798488598557,
    "cards": {
     "magictheegg_AEX_dante-ruler-of-wintertide": "m",
     "magictheegg_AOD_cuitla-chieftain": "m",
-    "magictheegg_AOD_sarkhan-god-of-cataclysm": ""
+    "magictheegg_AOD_sarkhan-god-of-cataclysm": "",
+    "magictheegg_FAU_thorned-basilisk-fanged-butcher": "m"
    }
   },
   "lmy6rdqw64aard": {
