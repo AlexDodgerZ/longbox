@@ -1554,7 +1554,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798483167232,
+   "updated": 1798483181480,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -1562,7 +1562,8 @@
     "magictheegg_AEX_suarim-keeper-of-the-realm": "m",
     "magictheegg_AEX_helene-seeking-silence": "m",
     "magictheegg_AOD_power-over-tower-over": "m",
-    "magictheegg_BLD_witch-of-hemwick": "m"
+    "magictheegg_BLD_witch-of-hemwick": "m",
+    "magictheegg_BLD_byrgenwerth-savant": "m"
    }
   },
   "lmy6rdqw64ghs7": {
