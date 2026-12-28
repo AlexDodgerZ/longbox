@@ -1458,11 +1458,12 @@
    "name": "Mid tier RW cards",
    "target": 360,
    "created": 1798430997764,
-   "updated": 1798476949346,
+   "updated": 1798481227319,
    "cards": {
     "alexdodgerz_ADC_archons-thunder": "m",
     "magictheegg_AEX_alcazar-duelist": "m",
-    "magictheegg_AEX_hong-mao-the-peoples-hero": "m"
+    "magictheegg_AEX_hong-mao-the-peoples-hero": "m",
+    "magictheegg_AOD_dreamer-of-sol": "m"
    }
   },
   "lmy6rdqw64f1o0": {
