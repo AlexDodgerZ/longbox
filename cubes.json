@@ -1,6 +1,20 @@
 {
  "v": 1,
  "cubes": {
+  "cmy530y02nq5v": {
+   "name": "The Mini Longbox",
+   "target": 360,
+   "created": 1798329623330,
+   "updated": 1798329623330,
+   "cards": {}
+  },
+  "lmy53e9s2jm6e": {
+   "name": "Top-tier white one-drops",
+   "target": 360,
+   "created": 1798330245122,
+   "updated": 1798330245122,
+   "cards": {}
+  },
   "lmy6rdqw600gvw": {
    "name": "Top tier white 1-drops",
    "target": 360,
