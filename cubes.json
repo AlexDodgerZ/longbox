@@ -965,13 +965,14 @@
    "name": "Mid tier white 1-3 sorceries",
    "target": 360,
    "created": 1798430997696,
-   "updated": 1798487582509,
+   "updated": 1798489296611,
    "cards": {
     "magictheegg_AEX_communion-procession": "m",
     "magictheegg_BLD_executioners-verdict": "m",
     "magictheegg_FAE_grannys-reinforcements": "m",
     "magictheegg_FAE_lifeblood-salve": "m",
-    "magictheegg_FAU_collective-fate": ""
+    "magictheegg_FAU_collective-fate": "",
+    "magictheegg_GSC_last-bastion": "m"
    }
   },
   "lmy6rdqw62jgfu": {
