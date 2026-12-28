@@ -1033,9 +1033,10 @@
    "name": "Mid tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997703,
-   "updated": 1798485326045,
+   "updated": 1798488353469,
    "cards": {
-    "magictheegg_FAE_raucous-eruption": "m"
+    "magictheegg_FAE_raucous-eruption": "m",
+    "magictheegg_FAU_burning-at-castle-jhalach": "m"
    }
   },
   "lmy6rdqw62qxak": {
