@@ -1082,8 +1082,10 @@
    "name": "Mid tier red planeswalkers/battles",
    "target": 360,
    "created": 1798430997714,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798485221258,
+   "cards": {
+    "magictheegg_FAE_daretti-the-iron-fist": "m"
+   }
   },
   "lmy6rdqw631x3o": {
    "name": "Mid tier green planeswalkers/battles",
