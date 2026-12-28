@@ -670,10 +670,11 @@
    "name": "Mid tier green 6+-drops",
    "target": 360,
    "created": 1798430997665,
-   "updated": 1798488543242,
+   "updated": 1798489821874,
    "cards": {
     "magictheegg_BLD_giant-fishman": "m",
-    "magictheegg_FAU_wriwth-oaken-elder": "m"
+    "magictheegg_FAU_wriwth-oaken-elder": "m",
+    "magictheegg_GSC_lumbering-ancient": "m"
    }
   },
   "lmy6rdqw61oe9w": {
