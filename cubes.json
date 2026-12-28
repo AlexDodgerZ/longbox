@@ -1934,7 +1934,7 @@
    "name": "Top tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997787,
-   "updated": 1798488692336,
+   "updated": 1798489991236,
    "cards": {
     "alexdodgerz_ADC_brass-observatory": "m",
     "alexdodgerz_ADC_danger": "m",
@@ -1942,7 +1942,8 @@
     "magictheegg_BLD_master-willems-thesis": "m",
     "magictheegg_FAE_sanctum-compass": "m",
     "magictheegg_FAU_warding-simulacrum": "m",
-    "magictheegg_FAU_sword-of-fools-destiny": "m"
+    "magictheegg_FAU_sword-of-fools-destiny": "m",
+    "magictheegg_GSC_crematory-wagon": ""
    }
   },
   "lmy6rdqw65204n": {
@@ -1959,7 +1960,7 @@
    "name": "Mid tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997789,
-   "updated": 1798489249701,
+   "updated": 1798489991643,
    "cards": {
     "alexdodgerz_ADC_stormfront-beacon": "m",
     "alexdodgerz_ADC_airstriders": "m",
@@ -1973,7 +1974,8 @@
     "magictheegg_BLD_rakuyo": "m",
     "magictheegg_FAU_wayfarers-chart": "m",
     "magictheegg_FAU_treasure-cache": "m",
-    "magictheegg_GSC_initiates-loadout": "m"
+    "magictheegg_GSC_initiates-loadout": "m",
+    "magictheegg_GSC_crematory-wagon": "m"
    }
   },
   "lmy6rdqw654tti": {
