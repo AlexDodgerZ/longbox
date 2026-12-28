@@ -345,9 +345,10 @@
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798476072516,
+   "updated": 1798481526724,
    "cards": {
-    "magictheegg_AEX_skyskipper": "m"
+    "magictheegg_AEX_skyskipper": "m",
+    "magictheegg_BLD_choir-minister": "m"
    }
   },
   "lmy6rdqw612gxc": {
