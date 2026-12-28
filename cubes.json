@@ -1662,12 +1662,14 @@
    "name": "Mid tier GW cards",
    "target": 360,
    "created": 1798430997760,
-   "updated": 1798476804765,
+   "updated": 1798489872023,
    "cards": {
     "alexdodgerz_ADC_eagle-eyed-platoon": "m",
     "alexdodgerz_ADC_eagle-empires": "m",
     "magictheegg_AEX_kimar-beacon-of-hope": "m",
-    "magictheegg_AEX_fleet-admiral-otto": "m"
+    "magictheegg_AEX_fleet-admiral-otto": "m",
+    "magictheegg_GSC_greenglade-chevalier": "m",
+    "magictheegg_GSC_warband-lieutenant": "m"
    }
   },
   "lmy6rdqw64b6rk": {
