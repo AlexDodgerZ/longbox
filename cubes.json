@@ -1833,8 +1833,10 @@
    "name": "Top tier single lands",
    "target": 360,
    "created": 1798430997790,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798485860437,
+   "cards": {
+    "magictheegg_FAE_desolate-mire": "m"
+   }
   },
   "lmy6rdqw6559tp": {
    "name": "Top tier dual lands",
