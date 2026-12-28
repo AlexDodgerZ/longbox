@@ -1745,9 +1745,10 @@
    "name": "Mid tier colorless creature cards",
    "target": 360,
    "created": 1798430997788,
-   "updated": 1798481240451,
+   "updated": 1798483263935,
    "cards": {
-    "magictheegg_AOD_breath-of-the-bewitched": "m"
+    "magictheegg_AOD_breath-of-the-bewitched": "m",
+    "magictheegg_BLD_isz-gargoyle": "m"
    }
   },
   "lmy6rdqw653bcs": {
