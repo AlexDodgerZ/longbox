@@ -1411,11 +1411,12 @@
    "name": "Top tier RW cards",
    "target": 360,
    "created": 1798430997754,
-   "updated": 1798476938039,
+   "updated": 1798483069100,
    "cards": {
     "magictheegg_AGH_helmsguard-warcaller": "m",
     "magictheegg_AGH_bamdo-the-professional": "m",
-    "magictheegg_AEX_qayim-god-of-valor": "m"
+    "magictheegg_AEX_qayim-god-of-valor": "m",
+    "magictheegg_BLD_valtr-master-of-the-league": "m"
    }
   },
   "lmy6rdqw6451nk": {
