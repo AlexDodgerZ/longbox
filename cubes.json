@@ -1756,7 +1756,7 @@
    "name": "Mid tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997789,
-   "updated": 1798483246011,
+   "updated": 1798483279254,
    "cards": {
     "alexdodgerz_ADC_stormfront-beacon": "m",
     "alexdodgerz_ADC_airstriders": "m",
@@ -1766,7 +1766,8 @@
     "magictheegg_AGH_overseers-emissary": "m",
     "magictheegg_AEX_valorant": "m",
     "magictheegg_AEX_spectral-cuirass": "m",
-    "magictheegg_BLD_beckoning-bell": "m"
+    "magictheegg_BLD_beckoning-bell": "m",
+    "magictheegg_BLD_rakuyo": "m"
    }
   },
   "lmy6rdqw654tti": {
