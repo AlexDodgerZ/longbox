@@ -1939,7 +1939,7 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798483399103,
+   "updated": 1798488765824,
    "cards": {
     "magictheegg_BLD_astral-clocktower": "m",
     "magictheegg_BLD_cainhurst-throne-room": "m",
@@ -1949,7 +1949,8 @@
     "magictheegg_BLD_grand-cathedral": "m",
     "magictheegg_BLD_lumenflower-gardens": "m",
     "magictheegg_BLD_streets-of-old-yharnam": "m",
-    "magictheegg_BLD_nightmare-frontier": "m"
+    "magictheegg_BLD_nightmare-frontier": "m",
+    "magictheegg_BLD_byrgenwerth-lunarium": "m"
    }
   },
   "lmy6rdqw656fs0": {
