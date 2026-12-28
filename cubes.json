@@ -1217,8 +1217,10 @@
    "name": "Mid tier blue 4+ enchantments",
    "target": 360,
    "created": 1798430997739,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798481577421,
+   "cards": {
+    "magictheegg_BLD_brain-of-mensis": "m"
+   }
   },
   "lmy6rdqw63q4b9": {
    "name": "Mid tier black 1-3 enchantments",
