@@ -1833,11 +1833,13 @@
    "name": "Top tier single lands",
    "target": 360,
    "created": 1798430997790,
-   "updated": 1798485867146,
+   "updated": 1798485872584,
    "cards": {
     "magictheegg_FAE_desolate-mire": "m",
     "magictheegg_FAE_simmering-lava-pit": "m",
-    "magictheegg_FAE_spectral-arbor": "m"
+    "magictheegg_FAE_spectral-arbor": "m",
+    "magictheegg_FAE_toadstool-kingdom": "m",
+    "magictheegg_FAE_wondrous-falls": "m"
    }
   },
   "lmy6rdqw6559tp": {
