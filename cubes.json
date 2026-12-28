@@ -325,8 +325,10 @@
    "name": "Mid tier white 6+-drops",
    "target": 360,
    "created": 1798430997641,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798480076500,
+   "cards": {
+    "magictheegg_AOD_khinia-shepherd-of-sands": "m"
+   }
   },
   "lmy6rdqw610ah2": {
    "name": "Mid tier blue 1-drops",
