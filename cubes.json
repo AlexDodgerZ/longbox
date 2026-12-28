@@ -868,8 +868,10 @@
    "name": "Mid tier black 4+ sorceries",
    "target": 360,
    "created": 1798430997701,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798480958822,
+   "cards": {
+    "magictheegg_AOD_agony-rapture": "m"
+   }
   },
   "lmy6rdqw62o8hb": {
    "name": "Mid tier red 1-3 sorceries",
