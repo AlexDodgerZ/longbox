@@ -1520,14 +1520,15 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798476901921,
+   "updated": 1798483032199,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
     "magictheegg_AGH_infested-chainmail": "m",
     "magictheegg_AGH_servants-of-dydren": "m",
     "magictheegg_AGH_root-of-all-evil": "m",
-    "magictheegg_AEX_nightshade-assailant": "m"
+    "magictheegg_AEX_nightshade-assailant": "m",
+    "magictheegg_BLD_the-one-reborn": "m"
    }
   },
   "lmy6rdqw64enw8": {
