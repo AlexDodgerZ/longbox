@@ -691,10 +691,11 @@
    "name": "Top tier red 1-3 instants",
    "target": 360,
    "created": 1798430997672,
-   "updated": 1798485123146,
+   "updated": 1798488226422,
    "cards": {
     "magictheegg_AGH_tracing-flames": "m",
-    "magictheegg_FAE_fire-up-shot": "m"
+    "magictheegg_FAE_fire-up-shot": "m",
+    "magictheegg_FAU_madcap-shot": "m"
    }
   },
   "lmy6rdqw61vbxk": {
