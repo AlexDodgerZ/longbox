@@ -238,7 +238,7 @@ dialog code{font:600 13px ui-monospace,Menlo,monospace;white-space:nowrap}
     <tr><td><code>is:dfc</code> <code>is:land</code> <code>is:permanent</code></td><td>Also <code>spell</code>, <code>split</code>, <code>promo</code></td></tr>
     <tr><td><code>-t:land</code></td><td>A minus sign excludes</td></tr>
   </table>
-  <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main (or add, when adding to a list), <kbd>Y</kbd> maybe, <kbd>X</kbd> remove.</p>
+  <p class="note">Keys: <kbd>/</kbd> search, <kbd>←</kbd> <kbd>→</kbd> previous and next card, <kbd>M</kbd> main (or add, when adding to a list), <kbd>Y</kbd> maybe, <kbd>X</kbd> remove. <kbd>1</kbd> to <kbd>9</kbd> file the card into a suggested list.</p>
   <p class="note">Card data and pictures come from the public repositories of the Revolution and MSEM formats, <a href="https://github.com/cajunwritescode/Revolution" target="_blank" rel="noopener">cajunwritescode/Revolution</a> and <a href="https://github.com/cajunwritescode/MSEM" target="_blank" rel="noopener">cajunwritescode/MSEM</a>, and from designers' own set hubs. Cards belong to their designers and artists, who are named on each card here. This is a personal, non-commercial tool and is not affiliated with Wizards of the Coast.</p>
   <div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>
 </dialog>
@@ -288,6 +288,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulati
 .pick-opt:hover,.pick-opt.at{background:color-mix(in srgb,var(--accent) 13%,transparent)}
 .pick-opt[aria-selected="true"]{font-weight:700}
 .pick-opt[aria-selected="true"] span:first-child::before{content:"\2713\00a0";color:var(--accent)}
+/* Suggested lists: one-tap buttons for the lists whose names fit the card */
+.sugs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.sugs>small{color:var(--muted);font-size:12px;flex-basis:100%}
+.sug{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;text-align:left;cursor:pointer}
+.sug:hover{border-color:var(--accent)}
+.sug[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.sug kbd{font:600 11px ui-monospace,Menlo,monospace;border:0;padding:0;background:transparent;opacity:.6}
+@media (hover:none){.sug kbd{display:none}}
 .toast button{margin-left:12px;border:0;background:transparent;color:inherit;font-weight:700;text-decoration:underline;padding:4px 0}
 @media (hover:none){
   .tile-acts{position:static;opacity:1;margin-top:5px}
@@ -343,14 +351,19 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulati
   .col{overflow:visible}
   .col>h3{position:sticky;top:-10px;z-index:1;padding:8px 10px;border-radius:5px 5px 0 0}
   .row{padding:10px;font-size:15px}
-  .detail{position:fixed;inset:0;z-index:5;background:var(--panel);border:0;display:none;padding:0 14px 96px;overscroll-behavior:contain}
+  .detail{position:fixed;inset:0;z-index:5;background:var(--panel);border:0;display:none;padding:0 14px 150px;overscroll-behavior:contain}
   body.detail-open .detail{display:block}
   .dnav{display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:2;background:var(--panel);margin:0 -14px 12px;padding:8px 10px;border-bottom:1px solid var(--line)}
   .dnav .pos{flex:1;text-align:center;color:var(--muted);font-size:13px}
   .dnav .btn{min-width:46px;min-height:40px}
   .dnav .btn:disabled{opacity:.4}
   .detail>img,.detail>.turned{max-width:min(100%,400px);margin:0 auto}
-  .dact{display:flex;align-items:center;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+  .detail>.sugs{display:none}          /* on a phone the suggestions ride in the bar pinned to the bottom instead */
+  .dact .sugs{flex:1 1 calc(100% + 24px);flex-wrap:nowrap;overflow-x:auto;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none}
+  .dact .sugs::-webkit-scrollbar{display:none}
+  .dact .sugs>small{display:none}
+  .dact .sug{flex:none;max-width:none;padding:9px 14px;font-size:14px;white-space:nowrap}
+  .dact{display:flex;flex-wrap:wrap;align-items:center;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
   .dact .name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
   .dact .btn{padding:11px 16px;min-width:84px}
   .dact .btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -669,6 +682,67 @@ function activeCube() { return S.tab === "pool" ? S.target : S.tab === "lists" ?
 const qKey = () => S.tab === "pool" ? "pool" : S.tab === "lists" ? "lists" : "cube";
 const colsView = () => S.tab !== "pool" && S.tab !== "lists" && S.view === "cols";
 const listPicks = () => sortedLists().map(l => ({ v: l.id, text: l.name, n: cubeIds(l.id, "m").length }));
+/* Suggested lists. A list's name is read for what it says about cards (colour, mana value, type, rarity); words it does not
+   know, such as "top tier", are ignored. A list is suggested for a card when everything its name says fits the card. */
+const COLOR_WORDS = { white: "W", blue: "U", black: "B", red: "R", green: "G" };
+const COLOR_NAMES = { azorius: "WU", dimir: "UB", rakdos: "BR", gruul: "RG", selesnya: "GW", orzhov: "WB", izzet: "UR", golgari: "BG", boros: "RW", simic: "GU",
+  bant: "GWU", esper: "WUB", grixis: "UBR", jund: "BRG", naya: "RGW", abzan: "WBG", jeskai: "URW", sultai: "BGU", mardu: "RWB", temur: "GUR" };
+const TYPE_WORDS = {};
+for (const t of ["creature", "instant", "sorcery", "artifact", "enchantment", "land", "planeswalker", "battle", "aura", "equipment", "vehicle", "saga", "legendary"]) TYPE_WORDS[t] = TYPE_WORDS[t + "s"] = t;
+Object.assign(TYPE_WORDS, { sorceries: "sorcery", walker: "planeswalker", walkers: "planeswalker", legend: "legendary", legends: "legendary" });
+const NUM_WORDS = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 };
+const RULES = new Map();          // list name -> what the name asks of a card
+function nameRules(name) {
+  let r = RULES.get(name); if (r) return r;
+  r = { cols: "", multi: false, colorless: false, mv: [], types: [], noncreature: false, spell: false, rar: [] };
+  const low = name.toLowerCase(), cols = new Set(), mv = (a, b) => { r.mv.push([+a, +b]); return " "; };
+  // mana value: "1-drops", "2 drops", "3 mana", "mv4", "cmc 5", "6+", "1-2 drops", "one-drops". A bare number ("tier 1") is not one.
+  low.replace(/(\d+)\s*(?:-|to)\s*(\d+)\s*-?\s*(?:drops?|mana|mv|cmc)\b/g, (_, a, b) => mv(a, b))
+    .replace(/(\d+)\s*\+(?:\s*-?\s*(?:drops?|mana|mv|cmc)\b)?/g, (_, a) => mv(a, 99))
+    .replace(/(\d+)\s*-?\s*(?:drops?|mana|mv|cmc|cost)\b/g, (_, a) => mv(a, a))
+    .replace(/\b(?:mv|cmc|mana value)\s*[:=]?\s*(\d+)/g, (_, a) => mv(a, a))
+    .replace(/\b(zero|one|two|three|four|five|six|seven|eight)\s*-?\s*drops?\b/g, (_, w) => mv(NUM_WORDS[w], NUM_WORDS[w]));
+  r.noncreature = /\bnon[- ]?creatures?\b/.test(low);
+  for (const w of name.split(/[^A-Za-z]+/).filter(Boolean)) {
+    const l = w.toLowerCase();
+    if (COLOR_WORDS[l]) cols.add(COLOR_WORDS[l]);
+    else if (COLOR_NAMES[l]) for (const x of COLOR_NAMES[l]) cols.add(x);
+    else if (/^[WUBRG]{2,5}$/.test(w)) for (const x of w) cols.add(x);          // "WU", "BRG", in capitals
+    else if (l === "colorless" || l === "colourless") r.colorless = true;
+    else if (/^(multicolou?r(ed)?|multi|gold)$/.test(l)) r.multi = true;
+    else if (/^(noncreatures?)$/.test(l)) r.noncreature = true;
+    else if (TYPE_WORDS[l]) { if (!(r.noncreature && TYPE_WORDS[l] === "creature")) r.types.push(TYPE_WORDS[l]); }
+    else if (l === "spell" || l === "spells") r.spell = true;
+    else if (/^(commons?|uncommons?|rares?|mythics?)$/.test(l)) r.rar.push(l.replace(/s$/, ""));
+  }
+  r.cols = [...cols].sort().join("");
+  if (r.types.length) r.spell = false;          // "creature spells" means creatures
+  RULES.set(name, r); return r;
+}
+function fits(c, r) {          // how many things the name asks that the card meets; 0 when the name asks nothing or the card fails one
+  let n = 0;
+  const land = c._cat === "L", has = t => c._t.includes(t);
+  if (r.colorless || r.cols || r.multi) {
+    const mine = [...c.colors].sort().join("");
+    if (r.colorless ? mine || (land && !r.types.includes("land")) : r.cols ? mine !== r.cols : mine.length < 2) return 0;
+    n++;
+  }
+  if (r.mv.length) { const v = Math.round(c.mv); if (land || !r.mv.some(([a, b]) => v >= a && v <= b)) return 0; n++; }
+  if (r.types.length) { if (!r.types.some(has)) return 0; n++; }
+  if (r.noncreature) { if (has("creature")) return 0; n++; }
+  if (r.spell) { if (has("creature") || land) return 0; n++; }
+  if (r.rar.length) { if (!r.rar.includes(c.rarity)) return 0; n++; }
+  return n;
+}
+function suggest(c, lists) {          // best fits first; ties in the order the lists were made, so Top comes before Mid if it was made first
+  return lists.map(l => [l, fits(c, nameRules(l.name))]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || a[0].created - b[0].created).slice(0, 8).map(x => x[0]);
+}
+function sugButtons(c, sug) {
+  return h("div", { class: "sugs", role: "group", "aria-label": "Suggested lists" }, h("small", { text: "Suggested from the list names" }),
+    sug.map((l, i) => { const m = member(l.id, c.id);
+      return h("button", { type: "button", class: "sug", "aria-pressed": String(!!m), title: m ? "In this list. Click to remove" : "Add to this list", data: { mem: l.id, val: m ? "" : "m", id: c.id } },
+        h("kbd", { text: i + 1 }), h("span", { text: l.name })); }));
+}
 const PICKS = {};          // what each searchable picker offers, by the id of its button
 // options: [{v, text, n?, group?}]. title heads the dialog. prompt is shown on the button when nothing is chosen. cardId: the card a choice applies to.
 function picker(id, value, options, title, prompt, cardId) {
@@ -864,7 +938,8 @@ function renderList() {
   if (colsView()) renderCols(cards); else renderGrid(cards);
 }
 function renderDetail() {
-  const el = $("#detail"); el.replaceChildren();
+  const el = $("#detail"), strip = el.querySelector(".dact .sugs"), stripX = strip && el.dataset.card === (hover || S.sel) ? strip.scrollLeft : 0;
+  el.dataset.card = hover || S.sel; el.replaceChildren();
   const at = VIEW.indexOf(S.sel);          // phones: this panel is the whole screen, so it carries its own way back and on
   el.append(h("div", { class: "dnav" },
     h("button", { class: "btn", type: "button", data: { act: "close-detail" } }, "‹ Cards"),
@@ -893,12 +968,16 @@ function renderDetail() {
     h("p", { class: "meta", text: [c.designer && "Designed by " + c.designer, c.artist && "Art by " + c.artist].filter(Boolean).join(" · ") }));
   const lists = sortedLists();
   if (lists.length) {          // there may be dozens: show the ones holding this card, and a picker for the rest
-    const holds = lists.filter(l => member(l.id, c.id)), rest = lists.filter(l => !member(l.id, c.id));
+    const sug = suggest(c, lists), fit = new Set(sug.map(l => l.id));
+    const holds = lists.filter(l => member(l.id, c.id) && !fit.has(l.id)), rest = lists.filter(l => !member(l.id, c.id));
+    const rank = l => { const i = sug.indexOf(l); return i < 0 ? sug.length : i; };
+    rest.sort((a, b) => rank(a) - rank(b));          // in the picker, the lists that fit the card come first, best fit on top
     el.append(h("h3", { text: "In your lists" }));
+    if (sug.length) el.append(sugButtons(c, sug));
     if (holds.length) el.append(h("div", { class: "pills" }, holds.map(l => h("span", { class: "pill" }, h("span", { text: l.name }),
       h("button", { type: "button", "aria-label": "Remove from " + l.name, title: "Remove from this list", data: { mem: l.id, val: "", id: c.id } }, "\u00d7")))));
-    if (rest.length) el.append(picker("list-add", "", rest.map(l => ({ v: l.id, text: l.name, n: cubeIds(l.id, "m").length })),
-      "Add this card to a list", holds.length ? "Add to another list…" : "Add to a list…", c.id));
+    if (rest.length) el.append(picker("list-add", "", rest.map(l => ({ v: l.id, text: l.name, n: cubeIds(l.id, "m").length, group: !sug.length ? "" : fit.has(l.id) ? "Suggested for this card" : "Other lists" })),
+      "Add this card to a list", holds.length || sug.some(l => member(l.id, c.id)) ? "Add to another list…" : "Add to a list…", c.id));
   }
   if (sortedCubes().length) {
     el.append(h("h3", { text: "In your cubes" }));
@@ -908,12 +987,13 @@ function renderDetail() {
         h("span", { class: "seg", role: "group", "aria-label": cube.name },
           [["", "Out"], ["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { type: "button", "aria-pressed": String(m === v), data: { mem: cube.id, val: v, id: c.id } }, text)))));
     }
-  }  const tgt = cubes.get(activeCube());
-  if (tgt) {          // phones: the add buttons for the cube or list in use, pinned to the bottom of the screen
-    const m = member(tgt.id, c.id);
-    el.append(h("div", { class: "dact" }, h("span", { class: "name", text: tgt.name }), isList(tgt.id)
+  }  const tgt = cubes.get(activeCube()), sug = suggest(c, sortedLists());
+  if (tgt || sug.length) {          // phones: pinned to the bottom of the screen, the suggested lists and the add buttons for the cube or list in use
+    const m = tgt ? member(tgt.id, c.id) : "";
+    el.append(h("div", { class: "dact" }, sug.length ? sugButtons(c, sug) : "", !tgt ? [] : [h("span", { class: "name", text: tgt.name }), isList(tgt.id)
       ? h("button", { class: "btn", type: "button", "aria-pressed": String(!!m), data: { put: "m", id: c.id } }, m ? "In list" : "Add to list")
-      : [["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { class: "btn", type: "button", "aria-pressed": String(m === v), data: { put: v, id: c.id } }, m === v ? "In " + text.toLowerCase() : text))));
+      : [["m", "Main"], ["y", "Maybe"]].map(([v, text]) => h("button", { class: "btn", type: "button", "aria-pressed": String(m === v), data: { put: v, id: c.id } }, m === v ? "In " + text.toLowerCase() : text))].flat()));
+    if (stripX) el.querySelector(".dact .sugs").scrollLeft = stripX;          // same card redrawn after a tap: keep the strip where the thumb left it
   }
 }
 function render() { renderTabs(); renderList(); renderDetail(); $("#q").value = S.q[qKey()]; }
@@ -1229,6 +1309,11 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
     if (!VIEW.length) return;
     e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); return;
+  }
+  if (/^[1-9]$/.test(e.key) && BYID.has(S.sel)) {          // 1 to 9: put the selected card in, or take it out of, that suggested list
+    const l = suggest(BYID.get(S.sel), sortedLists())[+e.key - 1];
+    if (l) { write(l.id, { cards: { [S.sel]: member(l.id, S.sel) ? "" : "m" } }); afterMembership(); }
+    return;
   }
   const k = e.key.toLowerCase(), cube = activeCube();
   if (!S.sel || !cube || !"myx".includes(k) || k.length !== 1) return;

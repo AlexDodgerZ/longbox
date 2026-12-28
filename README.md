@@ -31,6 +31,11 @@ target size: a card is in or out.
   search by list; `in:` looks at cubes only.
 - Wherever a list is chosen (Show, Adding to, the Lists tab, the card panel), the picker has a search box. Every word
   typed must appear in the name, in any order.
+- **Suggested lists.** With a card selected, the lists whose names fit it show as one-click buttons (keys 1 to 9 on a
+  keyboard; a strip above the add buttons on a phone) and come first in the picker. A name is read for colour
+  (`white`, `Azorius`, `WU`, `colorless`, `multicolor`), mana value (`1-drops`, `2 mana`, `mv3`, `1-2 drops`, `6+`),
+  type (`creatures`, `instants`, `noncreature`, `spells`, ...) and rarity. Other words, such as `top tier`, are
+  ignored; a list is suggested only when everything its name says fits the card.
 - Lists are saved with the cubes in `cubes.json`. A list's id starts with `l`, a cube's with `c`.
 
 ## On a phone
