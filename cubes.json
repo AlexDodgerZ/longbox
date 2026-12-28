@@ -1781,8 +1781,10 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798483314084,
+   "cards": {
+    "magictheegg_BLD_astral-clocktower": "m"
+   }
   },
   "lmy6rdqw656fs0": {
    "name": "Top tier tri lands",
