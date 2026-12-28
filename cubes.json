@@ -1341,10 +1341,11 @@
    "name": "Mid tier blue 4+ enchantments",
    "target": 360,
    "created": 1798430997739,
-   "updated": 1798481665849,
+   "updated": 1798487941157,
    "cards": {
     "magictheegg_BLD_brain-of-mensis": "m",
-    "magictheegg_BLD_parting-of-the-great-veil": "m"
+    "magictheegg_BLD_parting-of-the-great-veil": "m",
+    "magictheegg_FAU_lynani-the-mystic-veil": "m"
    }
   },
   "lmy6rdqw63q4b9": {
