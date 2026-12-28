@@ -23,13 +23,13 @@
    "name": "Top tier white 3-drops",
    "target": 360,
    "created": 1798430997608,
-   "updated": 1798481445700,
+   "updated": 1798481453350,
    "cards": {
     "alexdodgerz_ADC_ernest-forever-loyal": "m",
     "alexdodgerz_ADC_mincent-fierce-loyalist-mincent-white-cloud-pinnacle": "m",
     "magictheegg_AEX_stalwart-stoat": "m",
     "magictheegg_BLD_vicar-amelia": "m",
-    "magictheegg_BLD_white-church-hunter": "m"
+    "magictheegg_BLD_white-church-hunter": ""
    }
   },
   "lmy6rdqw603t3g": {
@@ -298,11 +298,12 @@
    "name": "Mid tier white 3-drops",
    "target": 360,
    "created": 1798430997638,
-   "updated": 1798474770115,
+   "updated": 1798481453688,
    "cards": {
     "alexdodgerz_ADC_ornith-hermit": "m",
     "magictheegg_AGH_sootfoot-expedition-leader": "m",
-    "magictheegg_AEX_bringer-of-a-new-peace": "m"
+    "magictheegg_AEX_bringer-of-a-new-peace": "m",
+    "magictheegg_BLD_white-church-hunter": "m"
    }
   },
   "lmy6rdqw60x493": {
