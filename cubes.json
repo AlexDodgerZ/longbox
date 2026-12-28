@@ -707,9 +707,9 @@
    "name": "Top tier black 1-3 instants",
    "target": 360,
    "created": 1798430997670,
-   "updated": 1798489531590,
+   "updated": 1798489534613,
    "cards": {
-    "magictheegg_GSC_canker-purge": "m"
+    "magictheegg_GSC_canker-purge": ""
    }
   },
   "lmy6rdqw61t92r": {
@@ -813,10 +813,11 @@
    "name": "Mid tier black 1-3 instants",
    "target": 360,
    "created": 1798430997680,
-   "updated": 1798489079654,
+   "updated": 1798489535015,
    "cards": {
     "magictheegg_BLD_alfreds-undertaking": "m",
-    "magictheegg_GSC_incapacitate": "m"
+    "magictheegg_GSC_incapacitate": "m",
+    "magictheegg_GSC_canker-purge": "m"
    }
   },
   "lmy6rdqw623ccm": {
