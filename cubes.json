@@ -2447,7 +2447,7 @@
    "name": "Mid tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997789,
-   "updated": 1798553761357,
+   "updated": 1798560893513,
    "cards": {
     "alexdodgerz_ADC_stormfront-beacon": "m",
     "alexdodgerz_ADC_airstriders": "m",
@@ -2472,7 +2472,8 @@
     "magictheegg_GSM_bygone-mariner": "m",
     "magictheegg_GSM_the-great-maw": "m",
     "magictheegg_GSM_h-s-s-dreadnought": "m",
-    "magictheegg_GSM_relentless-destroyer": "m"
+    "magictheegg_GSM_relentless-destroyer": "m",
+    "magictheegg_ICO_austere-quadralith": "m"
    }
   },
   "lmy6rdqw654tti": {
