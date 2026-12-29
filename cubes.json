@@ -2209,7 +2209,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798560880243,
+   "updated": 1798560887812,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -2229,7 +2229,8 @@
     "magictheegg_GSS_a-world-through-the-wake": "m",
     "magictheegg_GSS_battle-for-tempest-reach-eye-of-the-kraken": "m",
     "magictheegg_GSM_seaskipper": "m",
-    "magictheegg_ICO_multirus-symbiotic-sage": "m"
+    "magictheegg_ICO_multirus-symbiotic-sage": "m",
+    "magictheegg_ICO_breaching-bellsnout": "m"
    }
   },
   "lmy6rdqw64ghs7": {
