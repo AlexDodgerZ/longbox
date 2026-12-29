@@ -1652,9 +1652,10 @@
    "name": "Top tier red 4+ enchantments",
    "target": 360,
    "created": 1798430997733,
-   "updated": 1798552352120,
+   "updated": 1798560242216,
    "cards": {
-    "magictheegg_GSS_curse-of-the-firebrand": ""
+    "magictheegg_GSS_curse-of-the-firebrand": "",
+    "magictheegg_ICO_bloodfire-brand": ""
    }
   },
   "lmy6rdqw63kix3": {
@@ -1764,10 +1765,11 @@
    "name": "Mid tier red 4+ enchantments",
    "target": 360,
    "created": 1798430997743,
-   "updated": 1798552352619,
+   "updated": 1798560242580,
    "cards": {
     "magictheegg_BLD_a-hunter-must-hunt": "m",
-    "magictheegg_GSS_curse-of-the-firebrand": "m"
+    "magictheegg_GSS_curse-of-the-firebrand": "m",
+    "magictheegg_ICO_bloodfire-brand": "m"
    }
   },
   "lmy6rdqw63u4v9": {
