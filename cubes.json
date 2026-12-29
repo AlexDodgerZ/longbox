@@ -15,11 +15,12 @@
    "name": "Top tier white 2-drops",
    "target": 360,
    "created": 1798430997607,
-   "updated": 1798487613697,
+   "updated": 1798503614162,
    "cards": {
     "alexdodgerz_ADC_wardwing-sentry": "m",
     "magictheegg_FAE_spiritweaver-mystic": "m",
-    "magictheegg_FAU_conclave-healer": ""
+    "magictheegg_FAU_conclave-healer": "",
+    "magictheegg_GLC_tawny-scatterwing": "m"
    }
   },
   "lmy6rdqw6023ij": {
@@ -330,7 +331,7 @@
    "name": "Mid tier white 2-drops",
    "target": 360,
    "created": 1798430997637,
-   "updated": 1798503604226,
+   "updated": 1798503613551,
    "cards": {
     "alexdodgerz_ADC_lofty-eyed-youth": "m",
     "magictheegg_AEX_angora-paladin": "m",
@@ -343,7 +344,7 @@
     "magictheegg_FAU_fleeting-hummer-swiftwing-bridle": "m",
     "magictheegg_GSC_luminous-doves": "m",
     "magictheegg_GSC_high-priest-of-the-locus": "m",
-    "magictheegg_GLC_tawny-scatterwing": "m"
+    "magictheegg_GLC_tawny-scatterwing": ""
    }
   },
   "lmy6rdqw60w92i": {
