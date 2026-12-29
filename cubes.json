@@ -1831,7 +1831,7 @@
    "name": "Mid tier WU cards",
    "target": 360,
    "created": 1798430997756,
-   "updated": 1798522134754,
+   "updated": 1798552670003,
    "cards": {
     "alexdodgerz_ADC_aerial-artistry": "m",
     "magictheegg_AEX_nox-academy-strix": "m",
@@ -1839,7 +1839,8 @@
     "magictheegg_AOD_ethereal-displacement": "m",
     "magictheegg_FAE_lark-lithenfeld": "m",
     "magictheegg_FAU_wudloon-city-of-spores": "m",
-    "magictheegg_GOD_glorious-purpose": "m"
+    "magictheegg_GOD_glorious-purpose": "m",
+    "magictheegg_GSS_dwarven-gemsmith": "m"
    }
   },
   "lmy6rdqw647vay": {
