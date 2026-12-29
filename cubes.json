@@ -1233,12 +1233,13 @@
    "name": "Mid tier black 4+ sorceries",
    "target": 360,
    "created": 1798430997701,
-   "updated": 1798552181152,
+   "updated": 1798554891751,
    "cards": {
     "magictheegg_AOD_agony-rapture": "m",
     "magictheegg_GLC_hail-of-crows": "m",
     "magictheegg_GSS_a-soul-breaks-like-a-wave": "m",
-    "magictheegg_GSS_ascent-of-the-wakeborn": "m"
+    "magictheegg_GSS_ascent-of-the-wakeborn": "m",
+    "magictheegg_ICH_ixs-decree": "m"
    }
   },
   "lmy6rdqw62o8hb": {
