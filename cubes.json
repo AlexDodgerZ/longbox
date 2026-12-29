@@ -751,14 +751,15 @@
    "name": "Mid tier green 4-drops",
    "target": 360,
    "created": 1798430997663,
-   "updated": 1798522035424,
+   "updated": 1798552583739,
    "cards": {
     "alexdodgerz_ADC_patient-grakthid": "m",
     "magictheegg_AGH_mimic-of-the-python": "m",
     "magictheegg_GSC_grimwood-guardian": "m",
     "magictheegg_GLC_guardian-of-the-glacial-hunt": "m",
     "magictheegg_GLC_white-forest-tiger": "m",
-    "magictheegg_GOD_cerebral-invader": "m"
+    "magictheegg_GOD_cerebral-invader": "m",
+    "magictheegg_GSS_the-wakiwaki": "m"
    }
   },
   "lmy6rdqw61mq3v": {
