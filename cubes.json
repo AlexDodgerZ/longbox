@@ -1564,8 +1564,10 @@
    "name": "Top tier green 4+ enchantments",
    "target": 360,
    "created": 1798430997735,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798552592595,
+   "cards": {
+    "magictheegg_GSS_greensea-amity": "m"
+   }
   },
   "lmy6rdqw63mofo": {
    "name": "Mid tier white 1-3 enchantments",
