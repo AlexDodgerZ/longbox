@@ -1885,7 +1885,7 @@
    "name": "Mid tier UB cards",
    "target": 360,
    "created": 1798430997757,
-   "updated": 1798553742385,
+   "updated": 1798554728278,
    "cards": {
     "magictheegg_AEX_runepearl-diver": "m",
     "magictheegg_AEX_arli-vile-manipulator": "m",
@@ -1897,7 +1897,8 @@
     "magictheegg_GOD_keeper-of-the-mount": "m",
     "magictheegg_GSS_captain-darwin-smythe": "m",
     "magictheegg_GSS_last-voyage-of-the-selkie": "m",
-    "magictheegg_GSM_the-foul-omen": "m"
+    "magictheegg_GSM_the-foul-omen": "m",
+    "magictheegg_ICH_tears-fears": "m"
    }
   },
   "lmy6rdqw648a37": {
