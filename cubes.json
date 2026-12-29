@@ -678,12 +678,13 @@
    "name": "Mid tier green 4-drops",
    "target": 360,
    "created": 1798430997663,
-   "updated": 1798504769992,
+   "updated": 1798504774966,
    "cards": {
     "alexdodgerz_ADC_patient-grakthid": "m",
     "magictheegg_AGH_mimic-of-the-python": "m",
     "magictheegg_GSC_grimwood-guardian": "m",
-    "magictheegg_GLC_guardian-of-the-glacial-hunt": "m"
+    "magictheegg_GLC_guardian-of-the-glacial-hunt": "m",
+    "magictheegg_GLC_white-forest-tiger": "m"
    }
   },
   "lmy6rdqw61mq3v": {
