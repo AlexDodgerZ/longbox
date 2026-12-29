@@ -1041,8 +1041,10 @@
    "name": "Top tier blue 4+ sorceries",
    "target": 360,
    "created": 1798430997689,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798551992810,
+   "cards": {
+    "magictheegg_GSS_the-silversea-swirls": "m"
+   }
   },
   "lmy6rdqw62cwyb": {
    "name": "Top tier black 1-3 sorceries",
