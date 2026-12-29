@@ -1011,10 +1011,11 @@
    "name": "Top tier green 1-3 sorceries",
    "target": 360,
    "created": 1798430997694,
-   "updated": 1798476561055,
+   "updated": 1798504720747,
    "cards": {
     "alexdodgerz_ADC_defend-the-young": "m",
-    "magictheegg_AEX_small-world": "m"
+    "magictheegg_AEX_small-world": "m",
+    "magictheegg_GLC_clean-recovery": "m"
    }
   },
   "lmy6rdqw62hx09": {
