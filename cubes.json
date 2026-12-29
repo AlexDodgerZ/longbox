@@ -1906,7 +1906,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798489951456,
+   "updated": 1798522568566,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -1918,7 +1918,8 @@
     "magictheegg_BLD_byrgenwerth-savant": "m",
     "magictheegg_BLD_rom-the-vacuous-spider": "m",
     "magictheegg_FAU_wildwing-fae": "m",
-    "magictheegg_GSC_primal-amalgam": "m"
+    "magictheegg_GSC_primal-amalgam": "m",
+    "magictheegg_GOD_ivorik-the-avalanche": "m"
    }
   },
   "lmy6rdqw64ghs7": {
