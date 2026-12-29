@@ -448,11 +448,12 @@
    "name": "Mid tier blue 5-drops",
    "target": 360,
    "created": 1798430997646,
-   "updated": 1798481649131,
+   "updated": 1798504035279,
    "cards": {
     "magictheegg_AEX_thunder-raptor": "m",
     "magictheegg_BLD_ebrietas-of-the-cosmos": "m",
-    "magictheegg_BLD_nightmare-host-micolash": "m"
+    "magictheegg_BLD_nightmare-host-micolash": "m",
+    "magictheegg_GLC_elmlake-puppeteer": "m"
    }
   },
   "lmy6rdqw615vvj": {
