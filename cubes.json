@@ -123,8 +123,10 @@
    "name": "Top tier blue 6+-drops",
    "target": 360,
    "created": 1798430997617,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521110876,
+   "cards": {
+    "magictheegg_GOD_winterlight-cavalry": "m"
+   }
   },
   "lmy6rdqw60c2ms": {
    "name": "Top tier black 1-drops",
