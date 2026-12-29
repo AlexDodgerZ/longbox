@@ -1399,8 +1399,10 @@
    "name": "Top tier black planeswalkers/battles",
    "target": 360,
    "created": 1798430997708,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798559811639,
+   "cards": {
+    "magictheegg_ICO_liliana-apocryphal-heretic": "m"
+   }
   },
   "lmy6rdqw62vptq": {
    "name": "Top tier red planeswalkers/battles",
