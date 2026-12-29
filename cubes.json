@@ -190,11 +190,12 @@
    "name": "Top tier black 5-drops",
    "target": 360,
    "created": 1798430997622,
-   "updated": 1798521442387,
+   "updated": 1798553488075,
    "cards": {
     "magictheegg_AEX_freyhild-warlord": "m",
     "magictheegg_FAE_jhalach-scoundrel": "m",
-    "magictheegg_GOD_olug-last-of-the-old-guard": "m"
+    "magictheegg_GOD_olug-last-of-the-old-guard": "m",
+    "alexdodgerz_ADC_air-cover-commando": "m"
    }
   },
   "lmy6rdqw60h3lt": {
@@ -585,9 +586,9 @@
    "name": "Mid tier black 5-drops",
    "target": 360,
    "created": 1798430997652,
-   "updated": 1798552162666,
+   "updated": 1798553487708,
    "cards": {
-    "alexdodgerz_ADC_air-cover-commando": "m",
+    "alexdodgerz_ADC_air-cover-commando": "",
     "magictheegg_BLD_mergos-wet-nurse": "m",
     "magictheegg_FAU_blood-gold-guardian": "m",
     "magictheegg_GSS_mayit-the-forgotten-one": "m"
