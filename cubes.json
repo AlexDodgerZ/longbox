@@ -2401,11 +2401,12 @@
    "name": "Top tier colorless creature cards",
    "target": 360,
    "created": 1798430997786,
-   "updated": 1798560913342,
+   "updated": 1798560944021,
    "cards": {
     "alexdodgerz_ADC_voldoran-remodeler": "m",
     "magictheegg_GLC_whiptail-masticore": "",
-    "magictheegg_ICO_uplifting-thopter": "m"
+    "magictheegg_ICO_uplifting-thopter": "m",
+    "magictheegg_ICO_chitinous-escort": "m"
    }
   },
   "lmy6rdqw651vjf": {
