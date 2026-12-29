@@ -2553,8 +2553,12 @@
    "name": "Mid tier single lands",
    "target": 360,
    "created": 1798430997795,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798561023333,
+   "cards": {
+    "magictheegg_ICO_eclipsed-highland-majesty": "m",
+    "magictheegg_ICO_illustrious-falls-expertise": "m",
+    "magictheegg_ICO_liturgic-grotto-covenant": "m"
+   }
   },
   "lmy6rdqw65adye": {
    "name": "Mid tier dual lands",
