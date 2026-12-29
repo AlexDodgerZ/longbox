@@ -837,8 +837,10 @@
    "name": "Top tier green 1-3 instants",
    "target": 360,
    "created": 1798430997674,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521968273,
+   "cards": {
+    "magictheegg_GOD_outsize": "m"
+   }
   },
   "lmy6rdqw61xo3o": {
    "name": "Top tier green 4+ instants",
