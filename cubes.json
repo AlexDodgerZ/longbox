@@ -1061,9 +1061,10 @@
    "name": "Mid tier black 4+ sorceries",
    "target": 360,
    "created": 1798430997701,
-   "updated": 1798480958822,
+   "updated": 1798503462244,
    "cards": {
-    "magictheegg_AOD_agony-rapture": "m"
+    "magictheegg_AOD_agony-rapture": "m",
+    "magictheegg_GLC_hail-of-crows": "m"
    }
   },
   "lmy6rdqw62o8hb": {
