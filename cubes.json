@@ -1687,12 +1687,13 @@
    "name": "Top tier WU cards",
    "target": 360,
    "created": 1798430997746,
-   "updated": 1798522145329,
+   "updated": 1798552680287,
    "cards": {
     "alexdodgerz_ADC_kinsten-varya-paragon": "m",
     "magictheegg_AEX_aku-blue-sky-magnate": "m",
     "magictheegg_AOD_urza-god-of-eternities": "m",
-    "magictheegg_GOD_shepherd-of-the-rime": "m"
+    "magictheegg_GOD_shepherd-of-the-rime": "m",
+    "magictheegg_GSS_dwarven-gemsmith": "m"
    }
   },
   "lmy6rdqw63xz4r": {
@@ -1831,7 +1832,7 @@
    "name": "Mid tier WU cards",
    "target": 360,
    "created": 1798430997756,
-   "updated": 1798552670003,
+   "updated": 1798552679878,
    "cards": {
     "alexdodgerz_ADC_aerial-artistry": "m",
     "magictheegg_AEX_nox-academy-strix": "m",
@@ -1840,7 +1841,8 @@
     "magictheegg_FAE_lark-lithenfeld": "m",
     "magictheegg_FAU_wudloon-city-of-spores": "m",
     "magictheegg_GOD_glorious-purpose": "m",
-    "magictheegg_GSS_dwarven-gemsmith": "m"
+    "magictheegg_GSS_dwarven-gemsmith": "",
+    "magictheegg_GSS_runic-visionary": "m"
    }
   },
   "lmy6rdqw647vay": {
