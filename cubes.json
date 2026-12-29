@@ -862,11 +862,12 @@
    "name": "Top tier blue 4+ instants",
    "target": 360,
    "created": 1798430997669,
-   "updated": 1798551963923,
+   "updated": 1798559451519,
    "cards": {
     "magictheegg_BLD_fleeting-contact": "m",
     "magictheegg_FAU_breach-the-clouds": "m",
-    "magictheegg_GSS_waveshaping": "m"
+    "magictheegg_GSS_waveshaping": "m",
+    "magictheegg_ICO_veritanoss-command": "m"
    }
   },
   "lmy6rdqw61s059": {
