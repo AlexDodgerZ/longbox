@@ -1871,7 +1871,7 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798485725320,
+   "updated": 1798522501685,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
@@ -1880,7 +1880,8 @@
     "magictheegg_AGH_root-of-all-evil": "m",
     "magictheegg_AEX_nightshade-assailant": "m",
     "magictheegg_BLD_the-one-reborn": "",
-    "magictheegg_FAE_domino-toadstool-king": "m"
+    "magictheegg_FAE_domino-toadstool-king": "m",
+    "magictheegg_GOD_the-eyeless-screecher": "m"
    }
   },
   "lmy6rdqw64enw8": {
