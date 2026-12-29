@@ -617,7 +617,7 @@
    "name": "Mid tier red 2-drops",
    "target": 360,
    "created": 1798430997655,
-   "updated": 1798504502951,
+   "updated": 1798552260994,
    "cards": {
     "magictheegg_AGH_expert-gemworker": "m",
     "magictheegg_AEX_floe-prowler": "m",
@@ -630,7 +630,8 @@
     "magictheegg_FAU_wurtnook-valkyrie": "m",
     "magictheegg_GSC_cavern-monitor": "m",
     "magictheegg_GLC_goblin-messenger": "m",
-    "magictheegg_GLC_townrazer-viking": "m"
+    "magictheegg_GLC_townrazer-viking": "m",
+    "magictheegg_GSS_sabre-happy-swashbuckler": "m"
    }
   },
   "lmy6rdqw61ewn1": {
