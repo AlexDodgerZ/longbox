@@ -513,14 +513,15 @@
    "name": "Mid tier black 4-drops",
    "target": 360,
    "created": 1798430997651,
-   "updated": 1798504286922,
+   "updated": 1798504354909,
    "cards": {
     "alexdodgerz_ADC_fowl-magician": "m",
     "magictheegg_AEX_cankerbough-ritualist": "m",
     "magictheegg_BLD_mensis-kidnapper": "m",
     "magictheegg_FAU_shadow-harvester": "m",
     "magictheegg_GLC_coldblooded-aberration": "m",
-    "magictheegg_GLC_harbinger-of-darkness": "m"
+    "magictheegg_GLC_harbinger-of-darkness": "m",
+    "magictheegg_GLC_pestilent-shade": "m"
    }
   },
   "lmy6rdqw61arhb": {
