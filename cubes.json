@@ -988,12 +988,13 @@
    "name": "Mid tier blue 4+ instants",
    "target": 360,
    "created": 1798430997679,
-   "updated": 1798487881450,
+   "updated": 1798559412778,
    "cards": {
     "alexdodgerz_ADC_faloas-trickery": "m",
     "magictheegg_AEX_tide-over": "m",
     "magictheegg_AOD_rattle-the-bones": "m",
-    "magictheegg_FAU_erratic-analysis": "m"
+    "magictheegg_FAU_erratic-analysis": "m",
+    "magictheegg_ICO_turn-forward-time": "m"
    }
   },
   "lmy6rdqw622qxq": {
