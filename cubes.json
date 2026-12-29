@@ -2261,7 +2261,7 @@
    "name": "Mid tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997789,
-   "updated": 1798553565860,
+   "updated": 1798553571467,
    "cards": {
     "alexdodgerz_ADC_stormfront-beacon": "m",
     "alexdodgerz_ADC_airstriders": "m",
@@ -2281,7 +2281,7 @@
     "magictheegg_GOD_banner-of-the-fonti": "m",
     "magictheegg_GSS_deacon-bay-docks": "m",
     "magictheegg_GSM_agile-catamaran": "m",
-    "magictheegg_GSM_the-abyssal-pilgrim": "m",
+    "magictheegg_GSM_the-abyssal-pilgrim": "",
     "magictheegg_GSM_imperial-butterfly": "m"
    }
   },
