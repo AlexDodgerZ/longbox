@@ -1051,11 +1051,12 @@
    "name": "Top tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997690,
-   "updated": 1798521268648,
+   "updated": 1798552055719,
    "cards": {
     "alexdodgerz_ADC_certain-downfall": "m",
     "magictheegg_FAE_cauldron-of-sin": "m",
-    "magictheegg_GOD_seclude": ""
+    "magictheegg_GOD_seclude": "",
+    "magictheegg_GSS_abyssal-corruption": "m"
    }
   },
   "lmy6rdqw62dd78": {
