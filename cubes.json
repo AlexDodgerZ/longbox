@@ -1957,7 +1957,7 @@
    "name": "Mid tier GW cards",
    "target": 360,
    "created": 1798430997760,
-   "updated": 1798554465231,
+   "updated": 1798555106501,
    "cards": {
     "alexdodgerz_ADC_eagle-eyed-platoon": "m",
     "alexdodgerz_ADC_eagle-empires": "m",
@@ -1974,7 +1974,8 @@
     "magictheegg_GSS_coquille-the-rising-isle": "m",
     "magictheegg_GSS_battle-for-fort-alderosa-hacketts-keep": "m",
     "magictheegg_GSM_frere-et-soeur": "m",
-    "magictheegg_ICH_student-of-the-scale": "m"
+    "magictheegg_ICH_student-of-the-scale": "m",
+    "magictheegg_ICH_heart-soul": "m"
    }
   },
   "lmy6rdqw64b6rk": {
