@@ -1526,8 +1526,10 @@
    "name": "Mid tier black 4+ enchantments",
    "target": 360,
    "created": 1798430997741,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521364174,
+   "cards": {
+    "magictheegg_GOD_desperation": "m"
+   }
   },
   "lmy6rdqw63s7xq": {
    "name": "Mid tier red 1-3 enchantments",
