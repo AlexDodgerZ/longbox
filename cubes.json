@@ -161,12 +161,13 @@
    "name": "Top tier black 4-drops",
    "target": 360,
    "created": 1798430997621,
-   "updated": 1798488176561,
+   "updated": 1798504349322,
    "cards": {
     "alexdodgerz_ADC_jaka-the-notorious-jaka-black-storm-pinnacle": "m",
     "alexdodgerz_ADC_opportunistic-watcher": "m",
     "magictheegg_AOD_etzpali-tombspeaker": "m",
-    "magictheegg_FAU_pernicious-hunter": "m"
+    "magictheegg_FAU_pernicious-hunter": "m",
+    "magictheegg_GLC_nekraa-raiser-of-the-dead": "m"
    }
   },
   "lmy6rdqw60gv4r": {
