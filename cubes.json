@@ -1271,7 +1271,7 @@
    "name": "Mid tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997700,
-   "updated": 1798559566956,
+   "updated": 1798559630110,
    "cards": {
     "alexdodgerz_ADC_black-storm-mandate": "m",
     "alexdodgerz_ADC_voldoras-collapse": "m",
@@ -1287,7 +1287,8 @@
     "magictheegg_GOD_hypothermia": "m",
     "magictheegg_GSS_light-fades-to-despair": "m",
     "magictheegg_ICO_perilous-brainwork": "m",
-    "magictheegg_ICO_the-demons-covenant": "m"
+    "magictheegg_ICO_the-demons-covenant": "m",
+    "magictheegg_ICO_writhing-shadows": "m"
    }
   },
   "lmy6rdqw62nfap": {
