@@ -1795,7 +1795,7 @@
    "name": "Top tier BG cards",
    "target": 360,
    "created": 1798430997753,
-   "updated": 1798553092623,
+   "updated": 1798553100939,
    "cards": {
     "alexdodgerz_ADC_natural-disaster": "m",
     "magictheegg_AGH_arboreal-contortion": "m",
@@ -1809,7 +1809,8 @@
     "magictheegg_GSC_phylogelly": "m",
     "magictheegg_GSC_uru-grim-harvester": "m",
     "magictheegg_GSS_colossal-mossjaw": "m",
-    "magictheegg_GSS_battle-for-merida-keys-gnarled-roots-of-arbre-mere": "m"
+    "magictheegg_GSS_battle-for-merida-keys-gnarled-roots-of-arbre-mere": "m",
+    "magictheegg_GSS_groveheart-tender": "m"
    }
   },
   "lmy6rdqw644kg4": {
