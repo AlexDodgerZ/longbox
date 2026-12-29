@@ -1992,7 +1992,7 @@
    "name": "Top tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997787,
-   "updated": 1798489991236,
+   "updated": 1798505432686,
    "cards": {
     "alexdodgerz_ADC_brass-observatory": "m",
     "alexdodgerz_ADC_danger": "m",
@@ -2001,7 +2001,8 @@
     "magictheegg_FAE_sanctum-compass": "m",
     "magictheegg_FAU_warding-simulacrum": "m",
     "magictheegg_FAU_sword-of-fools-destiny": "m",
-    "magictheegg_GSC_crematory-wagon": ""
+    "magictheegg_GSC_crematory-wagon": "",
+    "magictheegg_GLC_blade-of-free-will": "m"
    }
   },
   "lmy6rdqw65204n": {
