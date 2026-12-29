@@ -2082,8 +2082,10 @@
    "name": "Mid tier Sultai cards",
    "target": 360,
    "created": 1798430997785,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798522617476,
+   "cards": {
+    "magictheegg_GOD_klurg-coil-of-issendrak": "m"
+   }
   },
   "lmy6rdqw650rfv": {
    "name": "Top tier colorless creature cards",
