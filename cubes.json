@@ -2022,7 +2022,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798522596148,
+   "updated": 1798553150144,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -2037,7 +2037,8 @@
     "magictheegg_GSC_primal-amalgam": "m",
     "magictheegg_GOD_ivorik-the-avalanche": "m",
     "magictheegg_GOD_shadow-of-the-coil": "m",
-    "magictheegg_GOD_lost-resources": "m"
+    "magictheegg_GOD_lost-resources": "m",
+    "magictheegg_GSS_lanne-of-the-greensea": "m"
    }
   },
   "lmy6rdqw64ghs7": {
