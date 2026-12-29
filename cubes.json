@@ -1826,7 +1826,7 @@
    "name": "Mid tier WB cards",
    "target": 360,
    "created": 1798430997761,
-   "updated": 1798522396391,
+   "updated": 1798522409243,
    "cards": {
     "alexdodgerz_ADC_high-marshal-of-zephys": "m",
     "magictheegg_AGH_draining-chant": "m",
@@ -1839,7 +1839,8 @@
     "magictheegg_BLD_yharnam-pthumerian-queen": "m",
     "magictheegg_FAE_reciprocal-torturer": "m",
     "magictheegg_FAU_lark-the-misanthrope": "m",
-    "magictheegg_GOD_glacial-emergence": "m"
+    "magictheegg_GOD_glacial-emergence": "m",
+    "magictheegg_GOD_volkyr-charm": "m"
    }
   },
   "lmy6rdqw64cln8": {
