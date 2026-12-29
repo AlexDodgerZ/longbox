@@ -51,9 +51,10 @@
    "name": "Top tier white 5-drops",
    "target": 360,
    "created": 1798430997610,
-   "updated": 1798475809976,
+   "updated": 1798520815237,
    "cards": {
-    "magictheegg_AEX_archangel-of-balance-divine-compromise": "m"
+    "magictheegg_AEX_archangel-of-balance-divine-compromise": "m",
+    "magictheegg_GOD_va-promise-of-solitude": "m"
    }
   },
   "lmy6rdqw60539r": {
@@ -390,12 +391,12 @@
    "name": "Mid tier white 5-drops",
    "target": 360,
    "created": 1798430997640,
-   "updated": 1798520776280,
+   "updated": 1798520814778,
    "cards": {
     "magictheegg_BLD_annalise-vileblood-queen": "m",
     "magictheegg_FAU_fae-court-councilor-conclave-conscription": "m",
     "magictheegg_GSC_jorah-the-high-and-holy": "m",
-    "magictheegg_GOD_va-promise-of-solitude": "m"
+    "magictheegg_GOD_va-promise-of-solitude": ""
    }
   },
   "lmy6rdqw60z7vq": {
