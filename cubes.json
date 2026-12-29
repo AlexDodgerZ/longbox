@@ -478,8 +478,10 @@
    "name": "Mid tier blue 6+-drops",
    "target": 360,
    "created": 1798430997647,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521088237,
+   "cards": {
+    "magictheegg_GOD_slumbering-terror": "m"
+   }
   },
   "lmy6rdqw616yfv": {
    "name": "Mid tier black 1-drops",
