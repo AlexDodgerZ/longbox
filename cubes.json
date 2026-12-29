@@ -904,10 +904,11 @@
    "name": "Mid tier green 1-3 instants",
    "target": 360,
    "created": 1798430997684,
-   "updated": 1798482123961,
+   "updated": 1798504699193,
    "cards": {
     "magictheegg_AEX_riverbank-ambush": "m",
-    "magictheegg_BLD_quicksilver-reflex": "m"
+    "magictheegg_BLD_quicksilver-reflex": "m",
+    "magictheegg_GLC_powerbloom": "m"
    }
   },
   "lmy6rdqw62716m": {
