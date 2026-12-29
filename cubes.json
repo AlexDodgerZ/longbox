@@ -881,12 +881,13 @@
    "name": "Top tier black 1-3 instants",
    "target": 360,
    "created": 1798430997670,
-   "updated": 1798559584734,
+   "updated": 1798559597375,
    "cards": {
     "magictheegg_GSC_canker-purge": "m",
     "magictheegg_GLC_resurrect": "m",
     "magictheegg_GOD_to-the-ones-below": "m",
-    "magictheegg_ICO_harvest-the-host": "m"
+    "magictheegg_ICO_harvest-the-host": "m",
+    "magictheegg_ICO_peace-at-last": "m"
    }
   },
   "lmy6rdqw61t92r": {
