@@ -451,11 +451,12 @@
    "name": "Mid tier white 6+-drops",
    "target": 360,
    "created": 1798430997641,
-   "updated": 1798489389144,
+   "updated": 1798559029243,
    "cards": {
     "magictheegg_AOD_khinia-shepherd-of-sands": "m",
     "magictheegg_FAU_tanpip-champion": "m",
-    "magictheegg_GSC_ladria-windwatcher": "m"
+    "magictheegg_GSC_ladria-windwatcher": "m",
+    "magictheegg_ICO_angel-of-guiding-light": "m"
    }
   },
   "lmy6rdqw610ah2": {
