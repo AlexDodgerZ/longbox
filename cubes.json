@@ -1117,7 +1117,7 @@
    "name": "Mid tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997700,
-   "updated": 1798521268971,
+   "updated": 1798521324865,
    "cards": {
     "alexdodgerz_ADC_black-storm-mandate": "m",
     "alexdodgerz_ADC_voldoras-collapse": "m",
@@ -1129,7 +1129,8 @@
     "magictheegg_FAE_knocking-nightmares": "m",
     "magictheegg_FAU_bleak-moon-rising": "m",
     "magictheegg_GOD_claimed-by-the-ice": "m",
-    "magictheegg_GOD_seclude": "m"
+    "magictheegg_GOD_seclude": "m",
+    "magictheegg_GOD_hypothermia": "m"
    }
   },
   "lmy6rdqw62nfap": {
