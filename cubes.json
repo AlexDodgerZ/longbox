@@ -86,13 +86,14 @@
    "name": "Top tier blue 2-drops",
    "target": 360,
    "created": 1798430997613,
-   "updated": 1798520922938,
+   "updated": 1798551770747,
    "cards": {
     "alexdodgerz_ADC_typhoon-crow": "m",
     "alexdodgerz_ADC_zuma-unruly-disciple-zuma-blue-sky-pinnacle": "m",
     "magictheegg_AEX_graduate-student-dissertation": "m",
     "magictheegg_FAE_moonlight-piper": "m",
-    "magictheegg_GOD_sleetcloak-strix": "m"
+    "magictheegg_GOD_sleetcloak-strix": "m",
+    "magictheegg_GSS_dreadlich-captain": "m"
    }
   },
   "lmy6rdqw6088v1": {
@@ -443,7 +444,7 @@
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798551734375,
+   "updated": 1798551770327,
    "cards": {
     "magictheegg_AEX_skyskipper": "m",
     "magictheegg_BLD_choir-minister": "m",
@@ -453,7 +454,7 @@
     "magictheegg_GOD_anatoli-nurad-pioneer": "m",
     "magictheegg_GOD_arctic-explorers": "m",
     "magictheegg_GSS_crains-creation": "m",
-    "magictheegg_GSS_dreadlich-captain": "m"
+    "magictheegg_GSS_dreadlich-captain": ""
    }
   },
   "lmy6rdqw612gxc": {
