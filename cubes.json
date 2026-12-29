@@ -1528,8 +1528,10 @@
    "name": "Top tier red 4+ enchantments",
    "target": 360,
    "created": 1798430997733,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798552352120,
+   "cards": {
+    "magictheegg_GSS_curse-of-the-firebrand": ""
+   }
   },
   "lmy6rdqw63kix3": {
    "name": "Top tier green 1-3 enchantments",
@@ -1633,9 +1635,10 @@
    "name": "Mid tier red 4+ enchantments",
    "target": 360,
    "created": 1798430997743,
-   "updated": 1798482014230,
+   "updated": 1798552352619,
    "cards": {
-    "magictheegg_BLD_a-hunter-must-hunt": "m"
+    "magictheegg_BLD_a-hunter-must-hunt": "m",
+    "magictheegg_GSS_curse-of-the-firebrand": "m"
    }
   },
   "lmy6rdqw63u4v9": {
