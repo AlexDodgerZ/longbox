@@ -1590,10 +1590,11 @@
    "name": "Mid tier black 1-3 enchantments",
    "target": 360,
    "created": 1798430997740,
-   "updated": 1798552093752,
+   "updated": 1798552102622,
    "cards": {
     "magictheegg_GSS_curse-of-the-blacksea": "m",
-    "magictheegg_GSS_curse-of-the-dusk-fleet": "m"
+    "magictheegg_GSS_curse-of-the-dusk-fleet": "m",
+    "magictheegg_GSS_curse-of-the-mother": "m"
    }
   },
   "lmy6rdqw63riwe": {
