@@ -1622,12 +1622,13 @@
    "name": "Top tier UB cards",
    "target": 360,
    "created": 1798430997747,
-   "updated": 1798505125911,
+   "updated": 1798522204096,
    "cards": {
     "alexdodgerz_ADC_baleful-propheseer": "m",
     "magictheegg_AEX_abyxya-danithra-baroness": "m",
     "magictheegg_FAE_potion-of-depletion": "m",
-    "magictheegg_GLC_ghol-necrolord-of-strahn": "m"
+    "magictheegg_GLC_ghol-necrolord-of-strahn": "m",
+    "magictheegg_GOD_abandoned-expedition": "m"
    }
   },
   "lmy6rdqw63y203": {
