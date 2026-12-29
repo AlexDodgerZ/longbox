@@ -1257,9 +1257,10 @@
    "name": "Mid tier green 1-3 sorceries",
    "target": 360,
    "created": 1798430997704,
-   "updated": 1798485348322,
+   "updated": 1798552435434,
    "cards": {
-    "magictheegg_FAE_aromatic-balm": "m"
+    "magictheegg_FAE_aromatic-balm": "m",
+    "magictheegg_GSS_the-mortal-plays-god": "m"
    }
   },
   "lmy6rdqw62rs3r": {
