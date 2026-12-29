@@ -1219,7 +1219,7 @@
    "name": "Mid tier blue 1-3 sorceries",
    "target": 360,
    "created": 1798430997698,
-   "updated": 1798551782233,
+   "updated": 1798559104899,
    "cards": {
     "alexdodgerz_ADC_blusterstorm": "m",
     "alexdodgerz_ADC_flock-together": "m",
@@ -1229,7 +1229,8 @@
     "magictheegg_FAE_rehearsal-elixir": "m",
     "magictheegg_GSC_transcend": "m",
     "magictheegg_GLC_descent-of-the-icewings": "m",
-    "magictheegg_GSS_drown-in-ken-of-shore": "m"
+    "magictheegg_GSS_drown-in-ken-of-shore": "m",
+    "magictheegg_ICO_the-sphinxs-expertise": "m"
    }
   },
   "lmy6rdqw62lj6y": {
