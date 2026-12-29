@@ -2057,8 +2057,10 @@
    "name": "Mid tier Temur cards",
    "target": 360,
    "created": 1798430997782,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798522602125,
+   "cards": {
+    "magictheegg_GOD_the-shattered-eclipse": "m"
+   }
   },
   "lmy6rdqw64xm7r": {
    "name": "Mid tier Abzan cards",
