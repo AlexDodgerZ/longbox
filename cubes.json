@@ -2093,10 +2093,11 @@
    "name": "Top tier colorless lands",
    "target": 360,
    "created": 1798430997794,
-   "updated": 1798488725756,
+   "updated": 1798505510136,
    "cards": {
     "alexdodgerz_ADC_cloudskate-wave": "m",
-    "magictheegg_FAU_seeping-crater": "m"
+    "magictheegg_FAU_seeping-crater": "m",
+    "magictheegg_GLC_strahn-the-frozen-foundation": "m"
    }
   },
   "lmy6rdqw659mv2": {
