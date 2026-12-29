@@ -1705,14 +1705,15 @@
    "name": "Mid tier RG cards",
    "target": 360,
    "created": 1798430997759,
-   "updated": 1798505244836,
+   "updated": 1798505319258,
    "cards": {
     "magictheegg_AEX_dante-ruler-of-wintertide": "m",
     "magictheegg_AOD_cuitla-chieftain": "m",
     "magictheegg_AOD_sarkhan-god-of-cataclysm": "",
     "magictheegg_FAU_thorned-basilisk-fanged-butcher": "m",
     "magictheegg_GSC_elder-stag": "m",
-    "magictheegg_GLC_decree-of-the-jurgsen": "m"
+    "magictheegg_GLC_decree-of-the-jurgsen": "m",
+    "magictheegg_GLC_bruv-of-the-jurgsen-clan": "m"
    }
   },
   "lmy6rdqw64aard": {
