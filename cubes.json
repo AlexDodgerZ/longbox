@@ -964,12 +964,13 @@
    "name": "Top tier blue 1-3 sorceries",
    "target": 360,
    "created": 1798430997688,
-   "updated": 1798484570056,
+   "updated": 1798520837529,
    "cards": {
     "alexdodgerz_ADC_circumnavigate": "m",
     "alexdodgerz_ADC_fly-south": "m",
     "magictheegg_BLD_glimpse-the-truth": "m",
-    "magictheegg_FAE_essence-of-temptation": "m"
+    "magictheegg_FAE_essence-of-temptation": "m",
+    "magictheegg_GOD_uncover": "m"
    }
   },
   "lmy6rdqw62bh9r": {
