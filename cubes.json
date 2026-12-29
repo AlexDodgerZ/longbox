@@ -1807,7 +1807,7 @@
    "name": "Mid tier GW cards",
    "target": 360,
    "created": 1798430997760,
-   "updated": 1798505334743,
+   "updated": 1798522343653,
    "cards": {
     "alexdodgerz_ADC_eagle-eyed-platoon": "m",
     "alexdodgerz_ADC_eagle-empires": "m",
@@ -1815,7 +1815,8 @@
     "magictheegg_AEX_fleet-admiral-otto": "m",
     "magictheegg_GSC_greenglade-chevalier": "m",
     "magictheegg_GSC_warband-lieutenant": "m",
-    "magictheegg_GLC_stanislav-captain-of-strahn": "m"
+    "magictheegg_GLC_stanislav-captain-of-strahn": "m",
+    "magictheegg_GOD_companions-follower": "m"
    }
   },
   "lmy6rdqw64b6rk": {
