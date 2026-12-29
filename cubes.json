@@ -565,11 +565,12 @@
    "name": "Mid tier black 6+-drops",
    "target": 360,
    "created": 1798430997653,
-   "updated": 1798489636542,
+   "updated": 1798521449102,
    "cards": {
     "magictheegg_AOD_karn-god-of-impurity": "m",
     "magictheegg_BLD_merciless-trio": "",
-    "magictheegg_GSC_silt-basin-scorpion": "m"
+    "magictheegg_GSC_silt-basin-scorpion": "m",
+    "magictheegg_GOD_death-rattle-behemoth": "m"
    }
   },
   "lmy6rdqw61cfy9": {
