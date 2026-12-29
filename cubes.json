@@ -480,10 +480,11 @@
    "name": "Mid tier blue 6+-drops",
    "target": 360,
    "created": 1798430997647,
-   "updated": 1798521107417,
+   "updated": 1798521136155,
    "cards": {
     "magictheegg_GOD_slumbering-terror": "m",
-    "magictheegg_GOD_voice-of-frost": ""
+    "magictheegg_GOD_voice-of-frost": "",
+    "magictheegg_GOD_iced-kraken": "m"
    }
   },
   "lmy6rdqw616yfv": {
