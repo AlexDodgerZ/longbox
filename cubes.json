@@ -1239,12 +1239,13 @@
    "name": "Top tier white planeswalkers/battles",
    "target": 360,
    "created": 1798430997706,
-   "updated": 1798487713988,
+   "updated": 1798551629366,
    "cards": {
     "alexdodgerz_ADC_sora-ruler-on-high": "m",
     "magictheegg_AEX_seto-san-glorious-general": "m",
     "magictheegg_AEX_iapetus-aureate-lord": "m",
-    "magictheegg_FAU_tiny-heroine-totti": "m"
+    "magictheegg_FAU_tiny-heroine-totti": "m",
+    "magictheegg_GSS_battle-for-castle-cay-the-royal-moors": "m"
    }
   },
   "lmy6rdqw62twu4": {
@@ -1285,10 +1286,10 @@
    "name": "Mid tier white planeswalkers/battles",
    "target": 360,
    "created": 1798430997711,
-   "updated": 1798551613785,
+   "updated": 1798551628810,
    "cards": {
     "magictheegg_AEX_admiraltus-the-reverent-king": "m",
-    "magictheegg_GSS_battle-for-castle-cay-the-royal-moors": "m"
+    "magictheegg_GSS_battle-for-castle-cay-the-royal-moors": ""
    }
   },
   "lmy6rdqw62yfw3": {
