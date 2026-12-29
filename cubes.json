@@ -456,7 +456,7 @@
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798554638919,
+   "updated": 1798554645193,
    "cards": {
     "magictheegg_AEX_skyskipper": "m",
     "magictheegg_BLD_choir-minister": "m",
@@ -468,7 +468,8 @@
     "magictheegg_GSS_crains-creation": "m",
     "magictheegg_GSS_dreadlich-captain": "",
     "magictheegg_GSS_windwise-drake": "m",
-    "magictheegg_ICH_grove-peacock": "m"
+    "magictheegg_ICH_grove-peacock": "m",
+    "magictheegg_ICH_warden-of-bones": "m"
    }
   },
   "lmy6rdqw612gxc": {
