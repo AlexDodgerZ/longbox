@@ -838,14 +838,15 @@
    "name": "Mid tier green 5-drops",
    "target": 360,
    "created": 1798430997664,
-   "updated": 1798560583302,
+   "updated": 1798560589262,
    "cards": {
     "alexdodgerz_ADC_gengrin-the-stormtouched": "m",
     "magictheegg_BLD_great-amygdala": "m",
     "magictheegg_FAU_lady-rylla-thegwyn": "m",
     "magictheegg_GOD_moltenhorn-herd": "m",
     "magictheegg_GSS_pelagic-conduit": "m",
-    "magictheegg_ICO_oridian-clique": "m"
+    "magictheegg_ICO_oridian-clique": "m",
+    "magictheegg_ICO_torrent-of-fangs": "m"
    }
   },
   "lmy6rdqw61n7oy": {
