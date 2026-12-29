@@ -193,10 +193,11 @@
    "name": "Top tier black 6+-drops",
    "target": 360,
    "created": 1798430997623,
-   "updated": 1798521457935,
+   "updated": 1798521498787,
    "cards": {
     "magictheegg_BLD_ludwig-the-accursed-ludwig-the-holy-blade": "m",
-    "magictheegg_GOD_demon-of-frozen-secrets": "m"
+    "magictheegg_GOD_demon-of-frozen-secrets": "m",
+    "magictheegg_GOD_shambling-gravesite": "m"
    }
   },
   "lmy6rdqw60i0gu": {
