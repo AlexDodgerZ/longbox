@@ -748,12 +748,13 @@
    "name": "Mid tier green 6+-drops",
    "target": 360,
    "created": 1798430997665,
-   "updated": 1798505003092,
+   "updated": 1798522116268,
    "cards": {
     "magictheegg_BLD_giant-fishman": "m",
     "magictheegg_FAU_wriwth-oaken-elder": "m",
     "magictheegg_GSC_lumbering-ancient": "m",
-    "magictheegg_GLC_ironhoof-goliath": "m"
+    "magictheegg_GLC_ironhoof-goliath": "m",
+    "magictheegg_GOD_ji-promise-of-passage": "m"
    }
   },
   "lmy6rdqw61oe9w": {
