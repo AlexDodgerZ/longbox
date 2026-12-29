@@ -1422,9 +1422,10 @@
    "name": "Top tier red planeswalkers/battles",
    "target": 360,
    "created": 1798430997709,
-   "updated": 1798476444746,
+   "updated": 1798560228030,
    "cards": {
-    "magictheegg_AEX_menna-the-deserter": "m"
+    "magictheegg_AEX_menna-the-deserter": "m",
+    "magictheegg_ICO_sarkhan-scalebound": "m"
    }
   },
   "lmy6rdqw62w222": {
