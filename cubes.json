@@ -257,8 +257,10 @@
    "name": "Top tier red 3-drops",
    "target": 360,
    "created": 1798430997626,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798559966990,
+   "cards": {
+    "magictheegg_ICO_atsinil-freeblade": "m"
+   }
   },
   "lmy6rdqw60llsn": {
    "name": "Top tier red 4-drops",
