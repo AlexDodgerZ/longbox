@@ -1720,12 +1720,13 @@
    "name": "Top tier BR cards",
    "target": 360,
    "created": 1798430997748,
-   "updated": 1798552847287,
+   "updated": 1798553653302,
    "cards": {
     "magictheegg_AEX_sigrid-lady-ablaze": "m",
     "magictheegg_FAE_gibliver-ruffians": "m",
     "magictheegg_GLC_sarkhan-heir-to-kraek": "m",
-    "magictheegg_GSS_curse-of-skull-pass": "m"
+    "magictheegg_GSS_curse-of-skull-pass": "m",
+    "magictheegg_GSM_the-spite-and-the-scorn": "m"
    }
   },
   "lmy6rdqw63zrk1": {
