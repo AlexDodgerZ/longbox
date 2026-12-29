@@ -1853,7 +1853,7 @@
    "name": "Mid tier UB cards",
    "target": 360,
    "created": 1798430997757,
-   "updated": 1798522224149,
+   "updated": 1798552794625,
    "cards": {
     "magictheegg_AEX_runepearl-diver": "m",
     "magictheegg_AEX_arli-vile-manipulator": "m",
@@ -1862,7 +1862,8 @@
     "magictheegg_GSC_murk-maiden": "m",
     "magictheegg_GSC_soulstirrer-hag": "m",
     "magictheegg_GLC_sweet-nothings": "m",
-    "magictheegg_GOD_keeper-of-the-mount": "m"
+    "magictheegg_GOD_keeper-of-the-mount": "m",
+    "magictheegg_GSS_captain-darwin-smythe": "m"
    }
   },
   "lmy6rdqw648a37": {
