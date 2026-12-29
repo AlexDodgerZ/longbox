@@ -659,8 +659,10 @@
    "name": "Mid tier red 6+-drops",
    "target": 360,
    "created": 1798430997659,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521783919,
+   "cards": {
+    "magictheegg_GOD_bo-promise-of-fury": "m"
+   }
   },
   "lmy6rdqw61ii2x": {
    "name": "Mid tier green 1-drops",
