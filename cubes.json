@@ -996,9 +996,10 @@
    "name": "Top tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997693,
-   "updated": 1798432704302,
+   "updated": 1798504622695,
    "cards": {
-    "alexdodgerz_ADC_red-sun-mandate": "m"
+    "alexdodgerz_ADC_red-sun-mandate": "m",
+    "magictheegg_GLC_splinter-symmetry": "m"
    }
   },
   "lmy6rdqw62gwma": {
@@ -1120,11 +1121,11 @@
    "name": "Mid tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997703,
-   "updated": 1798504617824,
+   "updated": 1798504621614,
    "cards": {
     "magictheegg_FAE_raucous-eruption": "m",
     "magictheegg_FAU_burning-at-castle-jhalach": "m",
-    "magictheegg_GLC_splinter-symmetry": "m"
+    "magictheegg_GLC_splinter-symmetry": ""
    }
   },
   "lmy6rdqw62qxak": {
