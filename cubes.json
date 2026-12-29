@@ -1579,8 +1579,10 @@
    "name": "Mid tier green 1-3 enchantments",
    "target": 360,
    "created": 1798430997744,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798521911666,
+   "cards": {
+    "magictheegg_GOD_winter-claims-what-it-will": "m"
+   }
   },
   "lmy6rdqw63v3s5": {
    "name": "Mid tier green 4+ enchantments",
