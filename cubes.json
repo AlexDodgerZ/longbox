@@ -1109,10 +1109,11 @@
    "name": "Mid tier green 4+ instants",
    "target": 360,
    "created": 1798430997685,
-   "updated": 1798555215694,
+   "updated": 1798560553231,
    "cards": {
     "magictheegg_FAU_epic-triumph": "m",
-    "magictheegg_ICH_death-by-serpents": "m"
+    "magictheegg_ICH_death-by-serpents": "m",
+    "magictheegg_ICO_vidirs-command": "m"
    }
   },
   "lmy6rdqw628onn": {
