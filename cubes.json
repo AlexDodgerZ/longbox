@@ -491,8 +491,10 @@
    "name": "Mid tier blue 1-drops",
    "target": 360,
    "created": 1798430997642,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798589234046,
+   "cards": {
+    "magictheegg_KND_croaking-chronicler": "m"
+   }
   },
   "lmy6rdqw611kql": {
    "name": "Mid tier blue 2-drops",
