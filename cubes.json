@@ -493,9 +493,10 @@
    "name": "Mid tier blue 1-drops",
    "target": 360,
    "created": 1798430997642,
-   "updated": 1798589239711,
+   "updated": 1798589274087,
    "cards": {
-    "magictheegg_KND_croaking-chronicler": ""
+    "magictheegg_KND_croaking-chronicler": "",
+    "magictheegg_KND_sophic-augur-days-of-yore": "m"
    }
   },
   "lmy6rdqw611kql": {
