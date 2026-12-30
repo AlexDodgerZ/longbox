@@ -2680,13 +2680,14 @@
    "name": "Top tier colorless lands",
    "target": 360,
    "created": 1798430997794,
-   "updated": 1798590977149,
+   "updated": 1798591023990,
    "cards": {
     "alexdodgerz_ADC_cloudskate-wave": "m",
     "magictheegg_FAU_seeping-crater": "m",
     "magictheegg_GLC_strahn-the-frozen-foundation": "m",
     "magictheegg_GSM_brine-fleet-bay": "m",
-    "magictheegg_KND_desolate-tract": "m"
+    "magictheegg_KND_desolate-tract": "m",
+    "magictheegg_KND_the-god-hand": "m"
    }
   },
   "lmy6rdqw659mv2": {
