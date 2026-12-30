@@ -1334,13 +1334,14 @@
    "name": "Mid tier blue 4+ sorceries",
    "target": 360,
    "created": 1798430997699,
-   "updated": 1798551976335,
+   "updated": 1798589562129,
    "cards": {
     "alexdodgerz_ADC_blue-sky-mandate": "m",
     "alexdodgerz_ADC_worldtwister": "m",
     "magictheegg_GOD_false-sunrise": "m",
     "magictheegg_GSS_throw-overboard": "m",
-    "magictheegg_GSS_the-price-of-prosperity": "m"
+    "magictheegg_GSS_the-price-of-prosperity": "m",
+    "magictheegg_KND_ceremony-of-tribes": "m"
    }
   },
   "lmy6rdqw62mke5": {
