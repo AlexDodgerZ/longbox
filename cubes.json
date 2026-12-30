@@ -2760,9 +2760,10 @@
    "name": "Mid tier 5C cards",
    "target": 360,
    "created": 1798589173527,
-   "updated": 1798589184314,
+   "updated": 1798590902046,
    "cards": {
-    "magictheegg_KND_malika-khazra-the-unifier": "m"
+    "magictheegg_KND_malika-khazra-the-unifier": "m",
+    "magictheegg_KND_star-of-the-sands": "m"
    }
   }
  },
