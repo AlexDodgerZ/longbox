@@ -2737,11 +2737,12 @@
    "name": "Mid tier gold lands",
    "target": 360,
    "created": 1798430997798,
-   "updated": 1798561059348,
+   "updated": 1798591036519,
    "cards": {
     "alexdodgerz_ADC_barcero-port": "",
     "magictheegg_GSS_treasure-cove": "m",
-    "magictheegg_ICO_rambling-trail": "m"
+    "magictheegg_ICO_rambling-trail": "m",
+    "magictheegg_KND_unending-sands": "m"
    }
   },
   "lmy6rdqw65dmkp": {
