@@ -2630,7 +2630,7 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798590970121,
+   "updated": 1798590990545,
    "cards": {
     "magictheegg_BLD_astral-clocktower": "m",
     "magictheegg_BLD_cainhurst-throne-room": "m",
@@ -2644,7 +2644,10 @@
     "magictheegg_BLD_byrgenwerth-lunarium": "m",
     "magictheegg_KND_bitter-expanse": "m",
     "magictheegg_KND_blistering-flats": "m",
-    "magictheegg_KND_cape-of-plenty": "m"
+    "magictheegg_KND_cape-of-plenty": "m",
+    "magictheegg_KND_magmatic-rift": "m",
+    "magictheegg_KND_paradise-shores": "m",
+    "magictheegg_KND_plague-shrine": "m"
    }
   },
   "lmy6rdqw656fs0": {
@@ -2739,7 +2742,7 @@
    "name": "Mid tier colorless lands",
    "target": 360,
    "created": 1798430997799,
-   "updated": 1798561063357,
+   "updated": 1798590985885,
    "cards": {
     "alexdodgerz_ADC_erupting-typhoon": "m",
     "alexdodgerz_ADC_murkspace-portal": "m",
@@ -2747,7 +2750,8 @@
     "magictheegg_AEX_aldmore-academy": "m",
     "magictheegg_BLD_unseen-village": "m",
     "magictheegg_GOD_snow-filled-graveyard": "m",
-    "magictheegg_ICO_shrouded-citadel": "m"
+    "magictheegg_ICO_shrouded-citadel": "m",
+    "magictheegg_KND_forsaken-sanctuary": "m"
    }
   },
   "cmy530y02nq5v": {
