@@ -1350,7 +1350,7 @@
    "name": "Mid tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997700,
-   "updated": 1798559683427,
+   "updated": 1798589634047,
    "cards": {
     "alexdodgerz_ADC_black-storm-mandate": "m",
     "alexdodgerz_ADC_voldoras-collapse": "m",
@@ -1368,7 +1368,8 @@
     "magictheegg_ICO_perilous-brainwork": "m",
     "magictheegg_ICO_the-demons-covenant": "m",
     "magictheegg_ICO_writhing-shadows": "m",
-    "magictheegg_ICO_reapers-promenade": "m"
+    "magictheegg_ICO_reapers-promenade": "m",
+    "magictheegg_KND_as-the-king-decrees": "m"
    }
   },
   "lmy6rdqw62nfap": {
