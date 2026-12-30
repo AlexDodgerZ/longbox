@@ -2269,7 +2269,7 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798553575214,
+   "updated": 1798590681697,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
@@ -2282,7 +2282,8 @@
     "magictheegg_GOD_the-eyeless-screecher": "m",
     "magictheegg_GSS_runix-of-the-blacksea": "m",
     "magictheegg_GSS_withering-wanderers": "m",
-    "magictheegg_GSM_the-abyssal-pilgrim": "m"
+    "magictheegg_GSM_the-abyssal-pilgrim": "m",
+    "magictheegg_KND_nyoka-festerlord": "m"
    }
   },
   "lmy6rdqw64enw8": {
