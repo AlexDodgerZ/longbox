@@ -2380,10 +2380,11 @@
    "name": "Top tier Naya cards",
    "target": 360,
    "created": 1798430997770,
-   "updated": 1798553221966,
+   "updated": 1798590787750,
    "cards": {
     "magictheegg_GSC_jin-the-fabled-child": "m",
-    "magictheegg_GSS_jara-glade-sovereign": "m"
+    "magictheegg_GSS_jara-glade-sovereign": "m",
+    "magictheegg_KND_siege-hippo": "m"
    }
   },
   "lmy6rdqw64lxdv": {
