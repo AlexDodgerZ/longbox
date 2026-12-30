@@ -2391,8 +2391,10 @@
    "name": "Top tier Mardu cards",
    "target": 360,
    "created": 1798430997771,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798590793911,
+   "cards": {
+    "magictheegg_KND_mpumo-the-rebel-lord": "m"
+   }
   },
   "lmy6rdqw64myd6": {
    "name": "Top tier Temur cards",
