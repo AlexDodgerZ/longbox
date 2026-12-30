@@ -2630,7 +2630,7 @@
    "name": "Top tier dual lands",
    "target": 360,
    "created": 1798430997791,
-   "updated": 1798591012821,
+   "updated": 1798591017444,
    "cards": {
     "magictheegg_BLD_astral-clocktower": "m",
     "magictheegg_BLD_cainhurst-throne-room": "m",
@@ -2650,7 +2650,8 @@
     "magictheegg_KND_plague-shrine": "m",
     "magictheegg_KND_rugged-sedge": "m",
     "magictheegg_KND_scorched-pass": "m",
-    "magictheegg_KND_shackled-chasm": "m"
+    "magictheegg_KND_shackled-chasm": "m",
+    "magictheegg_KND_sunkissed-sanctuary": "m"
    }
   },
   "lmy6rdqw656fs0": {
