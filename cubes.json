@@ -465,13 +465,14 @@
    "name": "Mid tier white 5-drops",
    "target": 360,
    "created": 1798430997640,
-   "updated": 1798554565015,
+   "updated": 1798589200086,
    "cards": {
     "magictheegg_BLD_annalise-vileblood-queen": "m",
     "magictheegg_FAU_fae-court-councilor-conclave-conscription": "m",
     "magictheegg_GSC_jorah-the-high-and-holy": "m",
     "magictheegg_GOD_va-promise-of-solitude": "",
-    "magictheegg_ICH_adjudicator-of-the-gods": "m"
+    "magictheegg_ICH_adjudicator-of-the-gods": "m",
+    "magictheegg_KND_rescue-strix": "m"
    }
   },
   "lmy6rdqw60z7vq": {
