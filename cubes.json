@@ -2529,7 +2529,7 @@
    "name": "Top tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997787,
-   "updated": 1798590829176,
+   "updated": 1798590847732,
    "cards": {
     "alexdodgerz_ADC_brass-observatory": "m",
     "alexdodgerz_ADC_danger": "m",
@@ -2550,7 +2550,8 @@
     "magictheegg_GSM_draco-ligneus": "m",
     "magictheegg_ICO_austere-quadralith": "m",
     "magictheegg_ICO_mithril-vein": "m",
-    "magictheegg_KND_horn-of-reflection": "m"
+    "magictheegg_KND_horn-of-reflection": "m",
+    "magictheegg_KND_kopesh-of-the-veil": "m"
    }
   },
   "lmy6rdqw65204n": {
