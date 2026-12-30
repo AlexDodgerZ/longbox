@@ -1116,7 +1116,7 @@
    "name": "Mid tier red 1-3 instants",
    "target": 360,
    "created": 1798430997682,
-   "updated": 1798589902266,
+   "updated": 1798590066561,
    "cards": {
     "alexdodgerz_ADC_charged-strike": "m",
     "alexdodgerz_ADC_profit-blitz": "m",
@@ -1128,7 +1128,8 @@
     "magictheegg_ICO_act-of-contempt": "m",
     "magictheegg_ICO_molten-deluge": "m",
     "magictheegg_KND_feral-ambush": "m",
-    "magictheegg_KND_champions-rage": "m"
+    "magictheegg_KND_champions-rage": "m",
+    "magictheegg_KND_sandspout": "m"
    }
   },
   "lmy6rdqw625cdm": {
