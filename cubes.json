@@ -2523,7 +2523,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798731675083,
+   "updated": 1798738882184,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -2548,7 +2548,9 @@
     "magictheegg_KND_the-three-rites-of-ekere": "m",
     "magictheegg_KND_morass-vanquisher": "m",
     "magictheegg_MVA_ardent-pioneer": "m",
-    "magictheegg_MSR_venerable-sage": "m"
+    "magictheegg_MSR_venerable-sage": "m",
+    "magictheegg_SAS_coral-matron": "m",
+    "magictheegg_SAS_krill-seekers": "m"
    }
   },
   "lmy6rdqw64ghs7": {
