@@ -2293,7 +2293,7 @@
    "name": "Mid tier UB cards",
    "target": 360,
    "created": 1798430997757,
-   "updated": 1798731406606,
+   "updated": 1798738513345,
    "cards": {
     "magictheegg_AEX_runepearl-diver": "m",
     "magictheegg_AEX_arli-vile-manipulator": "m",
@@ -2310,7 +2310,8 @@
     "magictheegg_ICO_ebon-tomb-occultist": "m",
     "magictheegg_ICO_devora-the-persecutor": "m",
     "magictheegg_KND_swezi-steals-the-moon": "m",
-    "magictheegg_MSR_tezzeret-the-mad-tinkerer": "m"
+    "magictheegg_MSR_tezzeret-the-mad-tinkerer": "m",
+    "magictheegg_SAS_deepbrine-trawler": "m"
    }
   },
   "lmy6rdqw648a37": {
