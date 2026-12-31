@@ -1500,7 +1500,7 @@
    "name": "Mid tier green 1-3 sorceries",
    "target": 360,
    "created": 1798430997704,
-   "updated": 1798590287382,
+   "updated": 1798730555098,
    "cards": {
     "magictheegg_FAE_aromatic-balm": "m",
     "magictheegg_GSS_the-mortal-plays-god": "m",
@@ -1508,7 +1508,8 @@
     "magictheegg_ICO_the-hydras-persistence": "m",
     "magictheegg_ICO_streaking-silver": "m",
     "magictheegg_ICO_expansions-embrace": "m",
-    "magictheegg_KND_barren-passage": "m"
+    "magictheegg_KND_barren-passage": "m",
+    "magictheegg_MVA_the-ancient-awaits": "m"
    }
   },
   "lmy6rdqw62rs3r": {
