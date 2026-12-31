@@ -1479,7 +1479,7 @@
    "name": "Mid tier red 1-3 sorceries",
    "target": 360,
    "created": 1798430997702,
-   "updated": 1798589927115,
+   "updated": 1798731197274,
    "cards": {
     "alexdodgerz_ADC_fast-travel": "m",
     "alexdodgerz_ADC_hot-air": "m",
@@ -1495,7 +1495,8 @@
     "magictheegg_GSS_self-guided-ballistics": "m",
     "magictheegg_ICO_the-dragons-majesty": "m",
     "magictheegg_KND_between-sun-and-sand": "m",
-    "magictheegg_KND_rise-of-cinders-ignite": "m"
+    "magictheegg_KND_rise-of-cinders-ignite": "m",
+    "magictheegg_MSR_slapdash-raid": "m"
    }
   },
   "lmy6rdqw62p8zo": {
