@@ -996,7 +996,7 @@
    "name": "Top tier black 1-3 instants",
    "target": 360,
    "created": 1798430997670,
-   "updated": 1798589656704,
+   "updated": 1798731097982,
    "cards": {
     "magictheegg_GSC_canker-purge": "m",
     "magictheegg_GLC_resurrect": "m",
@@ -1004,7 +1004,8 @@
     "magictheegg_ICO_harvest-the-host": "m",
     "magictheegg_ICO_peace-at-last": "m",
     "magictheegg_ICO_blood-begets-blood": "m",
-    "magictheegg_KND_fester-and-fade": "m"
+    "magictheegg_KND_fester-and-fade": "m",
+    "magictheegg_MSR_strike-from-the-darkness": "m"
    }
   },
   "lmy6rdqw61t92r": {
