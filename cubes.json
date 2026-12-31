@@ -1750,12 +1750,13 @@
    "name": "Top tier red artifacts",
    "target": 360,
    "created": 1798430997719,
-   "updated": 1798737987164,
+   "updated": 1798738001115,
    "cards": {
     "alexdodgerz_ADC_the-phoenix-seed": "m",
     "magictheegg_SAS_gliding-catboat": "m",
     "magictheegg_SAS_tradewinds-tracer": "m",
-    "magictheegg_SAS_sun-fleet-flagship": "m"
+    "magictheegg_SAS_sun-fleet-flagship": "m",
+    "magictheegg_SAS_blast-furnace": "m"
    }
   },
   "lmy6rdqw6361du": {
