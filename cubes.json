@@ -2560,8 +2560,10 @@
    "name": "Top tier Bant cards",
    "target": 360,
    "created": 1798430997766,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798738909482,
+   "cards": {
+    "magictheegg_SAS_welkin-rayfin": "m"
+   }
   },
   "lmy6rdqw64hxxq": {
    "name": "Top tier Esper cards",
