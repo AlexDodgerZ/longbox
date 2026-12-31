@@ -1346,12 +1346,13 @@
    "name": "Mid tier white 4+ sorceries",
    "target": 360,
    "created": 1798430997697,
-   "updated": 1798551678894,
+   "updated": 1798729796714,
    "cards": {
     "alexdodgerz_ADC_sail-into-the-sun": "m",
     "magictheegg_AEX_crimson-rapture": "m",
     "magictheegg_GOD_suicidal-hysteria": "m",
-    "magictheegg_GSS_arrival-of-the-sun-fleet": "m"
+    "magictheegg_GSS_arrival-of-the-sun-fleet": "m",
+    "magictheegg_MVA_gift-of-fealty": "m"
    }
   },
   "lmy6rdqw62kgc7": {
