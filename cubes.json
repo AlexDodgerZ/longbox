@@ -391,12 +391,13 @@
    "name": "Top tier green 6+-drops",
    "target": 360,
    "created": 1798430997635,
-   "updated": 1798560622204,
+   "updated": 1798730615924,
    "cards": {
     "magictheegg_AEX_training-hydra-personal-growth": "m",
     "magictheegg_BLD_bloodletting-beast": "m",
     "magictheegg_ICO_virulent-scourge": "m",
-    "magictheegg_ICO_elder-hydra-vidir": "m"
+    "magictheegg_ICO_elder-hydra-vidir": "m",
+    "magictheegg_MVA_quivering-willow": "m"
    }
   },
   "lmy6rdqw60uhi2": {
