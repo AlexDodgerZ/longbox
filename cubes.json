@@ -710,7 +710,7 @@
    "name": "Mid tier black 6+-drops",
    "target": 360,
    "created": 1798430997653,
-   "updated": 1798559864079,
+   "updated": 1798731174159,
    "cards": {
     "magictheegg_AOD_karn-god-of-impurity": "m",
     "magictheegg_BLD_merciless-trio": "",
@@ -719,7 +719,8 @@
     "magictheegg_GOD_ke-promise-of-endings": "m",
     "magictheegg_ICO_mindrender-demon": "m",
     "magictheegg_ICO_quag-prowler": "m",
-    "magictheegg_ICO_naev-the-sinners-bane": "m"
+    "magictheegg_ICO_naev-the-sinners-bane": "m",
+    "magictheegg_MSR_gatekeeper-demon": "m"
    }
   },
   "lmy6rdqw61cfy9": {
