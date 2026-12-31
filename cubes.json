@@ -2841,11 +2841,12 @@
    "name": "Mid tier 5C cards",
    "target": 360,
    "created": 1798589173527,
-   "updated": 1798590943401,
+   "updated": 1798730827196,
    "cards": {
     "magictheegg_KND_malika-khazra-the-unifier": "m",
     "magictheegg_KND_star-of-the-sands": "m",
-    "magictheegg_KND_tika-shuguru-blood-effigy": "m"
+    "magictheegg_KND_tika-shuguru-blood-effigy": "m",
+    "magictheegg_MVA_aqaath-of-the-cosmos": "m"
    }
   }
  },
