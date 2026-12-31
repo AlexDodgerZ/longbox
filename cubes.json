@@ -1773,9 +1773,10 @@
    "name": "Top tier black 4+ enchantments",
    "target": 360,
    "created": 1798430997731,
-   "updated": 1798481794192,
+   "updated": 1798730227859,
    "cards": {
-    "magictheegg_BLD_the-hunters-lament": "m"
+    "magictheegg_BLD_the-hunters-lament": "m",
+    "magictheegg_MVA_mad-queens-contract": "m"
    }
   },
   "lmy6rdqw63i992": {
