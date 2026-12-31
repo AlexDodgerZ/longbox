@@ -1704,8 +1704,10 @@
    "name": "Top tier blue artifacts",
    "target": 360,
    "created": 1798430997717,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798737089239,
+   "cards": {
+    "magictheegg_SAS_valus-harbor-flagship": "m"
+   }
   },
   "lmy6rdqw634ocl": {
    "name": "Top tier black artifacts",
