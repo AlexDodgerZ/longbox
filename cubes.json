@@ -2787,7 +2787,7 @@
    "name": "Mid tier colorless creature cards",
    "target": 360,
    "created": 1798430997788,
-   "updated": 1798738940532,
+   "updated": 1798738989355,
    "cards": {
     "magictheegg_AOD_breath-of-the-bewitched": "m",
     "magictheegg_BLD_isz-gargoyle": "m",
@@ -2796,7 +2796,8 @@
     "magictheegg_ICO_galvanic-golem": "m",
     "magictheegg_KND_timeless-watchers": "m",
     "magictheegg_KND_overseer-of-the-vast": "m",
-    "magictheegg_SAS_aethersilt-collector": "m"
+    "magictheegg_SAS_aethersilt-collector": "m",
+    "magictheegg_SAS_platinum-imperator": "m"
    }
   },
   "lmy6rdqw653bcs": {
