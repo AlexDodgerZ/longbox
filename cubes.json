@@ -1810,9 +1810,10 @@
    "name": "Mid tier red artifacts",
    "target": 360,
    "created": 1798430997724,
-   "updated": 1798476398815,
+   "updated": 1798737959300,
    "cards": {
-    "magictheegg_AEX_seas-spoils": "m"
+    "magictheegg_AEX_seas-spoils": "m",
+    "magictheegg_SAS_livewire-trebuchet": "m"
    }
   },
   "lmy6rdqw63b9ex": {
