@@ -772,7 +772,7 @@
    "name": "Mid tier red 2-drops",
    "target": 360,
    "created": 1798430997655,
-   "updated": 1798589955982,
+   "updated": 1798737558806,
    "cards": {
     "magictheegg_AGH_expert-gemworker": "m",
     "magictheegg_AEX_floe-prowler": "m",
@@ -790,7 +790,8 @@
     "magictheegg_ICO_soulblaze-shaman": "m",
     "magictheegg_KND_butcher-of-providence": "m",
     "magictheegg_KND_dust-conjurer-sun-dance": "m",
-    "magictheegg_KND_twirling-duelist": "m"
+    "magictheegg_KND_twirling-duelist": "m",
+    "magictheegg_SAS_galvanic-ruffian": "m"
    }
   },
   "lmy6rdqw61ewn1": {
