@@ -2268,7 +2268,7 @@
    "name": "Top tier GU cards",
    "target": 360,
    "created": 1798430997755,
-   "updated": 1798731672239,
+   "updated": 1798738896518,
    "cards": {
     "magictheegg_AEX_amatambi-silken-poet": "m",
     "magictheegg_BLD_orphan-of-kos": "m",
@@ -2278,7 +2278,8 @@
     "magictheegg_GSS_glimpse-worlds-within-worlds": "m",
     "magictheegg_GSM_the-earth-and-the-sea": "m",
     "magictheegg_KND_six-strike-mantid": "m",
-    "magictheegg_MSR_reeti-the-chosen": "m"
+    "magictheegg_MSR_reeti-the-chosen": "m",
+    "magictheegg_SAS_journey-towards-lor": ""
    }
   },
   "lmy6rdqw646k7w": {
@@ -2523,7 +2524,7 @@
    "name": "Mid tier GU cards",
    "target": 360,
    "created": 1798430997765,
-   "updated": 1798738882184,
+   "updated": 1798738896777,
    "cards": {
     "magictheegg_AGH_vallen-drakespeaker": "m",
     "magictheegg_AGH_wardens-staff": "m",
@@ -2550,7 +2551,8 @@
     "magictheegg_MVA_ardent-pioneer": "m",
     "magictheegg_MSR_venerable-sage": "m",
     "magictheegg_SAS_coral-matron": "m",
-    "magictheegg_SAS_krill-seekers": "m"
+    "magictheegg_SAS_krill-seekers": "m",
+    "magictheegg_SAS_journey-towards-lor": "m"
    }
   },
   "lmy6rdqw64ghs7": {
