@@ -98,7 +98,7 @@
    "name": "Top tier blue 2-drops",
    "target": 360,
    "created": 1798430997613,
-   "updated": 1798729873879,
+   "updated": 1798729876666,
    "cards": {
     "alexdodgerz_ADC_typhoon-crow": "m",
     "alexdodgerz_ADC_zuma-unruly-disciple-zuma-blue-sky-pinnacle": "m",
@@ -110,7 +110,7 @@
     "magictheegg_KND_aurora-harnesser-lights-out": "m",
     "magictheegg_KND_the-crowspeaker-the-gift": "m",
     "magictheegg_MVA_ashscatter-drake": "m",
-    "magictheegg_MVA_belle-of-the-ball": "m"
+    "magictheegg_MVA_belle-of-the-ball": ""
    }
   },
   "lmy6rdqw6088v1": {
@@ -526,7 +526,7 @@
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798729862681,
+   "updated": 1798729877215,
    "cards": {
     "magictheegg_AEX_skyskipper": "m",
     "magictheegg_BLD_choir-minister": "m",
@@ -541,7 +541,8 @@
     "magictheegg_ICH_grove-peacock": "m",
     "magictheegg_ICH_warden-of-bones": "m",
     "magictheegg_KND_illusion-evoker-twilit-dream": "m",
-    "magictheegg_MVA_basilisk-trainer": "m"
+    "magictheegg_MVA_basilisk-trainer": "m",
+    "magictheegg_MVA_belle-of-the-ball": "m"
    }
   },
   "lmy6rdqw612gxc": {
