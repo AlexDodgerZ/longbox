@@ -1713,8 +1713,10 @@
    "name": "Mid tier white artifacts",
    "target": 360,
    "created": 1798430997721,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798736470159,
+   "cards": {
+    "magictheegg_SAS_auto-rigger-transit": "m"
+   }
   },
   "lmy6rdqw638keh": {
    "name": "Mid tier blue artifacts",
