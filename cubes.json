@@ -1307,12 +1307,13 @@
    "name": "Top tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997693,
-   "updated": 1798590142897,
+   "updated": 1798730413539,
    "cards": {
     "alexdodgerz_ADC_red-sun-mandate": "m",
     "magictheegg_GLC_splinter-symmetry": "m",
     "magictheegg_KND_tactical-commerce": "m",
-    "magictheegg_KND_cataclysmic-downfall": "m"
+    "magictheegg_KND_cataclysmic-downfall": "m",
+    "magictheegg_MVA_fiery-justice": "m"
    }
   },
   "lmy6rdqw62gwma": {
