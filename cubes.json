@@ -2579,8 +2579,10 @@
    "name": "Top tier Grixis cards",
    "target": 360,
    "created": 1798430997768,
-   "updated": 1798430997606,
-   "cards": {}
+   "updated": 1798738916159,
+   "cards": {
+    "magictheegg_SAS_sea-king-crain": "m"
+   }
   },
   "lmy6rdqw64j3i5": {
    "name": "Top tier Jund cards",
