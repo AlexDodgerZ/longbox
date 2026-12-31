@@ -2752,7 +2752,7 @@
    "name": "Top tier colorless noncreature cards",
    "target": 360,
    "created": 1798430997787,
-   "updated": 1798738919411,
+   "updated": 1798738977871,
    "cards": {
     "alexdodgerz_ADC_brass-observatory": "m",
     "alexdodgerz_ADC_danger": "m",
@@ -2778,7 +2778,8 @@
     "magictheegg_KND_ironhide-processional": "m",
     "magictheegg_KND_the-exile-queens-crown": "m",
     "magictheegg_KND_the-veil-betwixt": "m",
-    "magictheegg_SAS_gearsmithy-workbench": "m"
+    "magictheegg_SAS_gearsmithy-workbench": "m",
+    "magictheegg_SAS_steamsurge-forge": "m"
    }
   },
   "lmy6rdqw65204n": {
