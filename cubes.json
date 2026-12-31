@@ -1771,11 +1771,12 @@
    "name": "Top tier green artifacts",
    "target": 360,
    "created": 1798430997720,
-   "updated": 1798738384052,
+   "updated": 1798738460837,
    "cards": {
     "alexdodgerz_ADC_grand-armada-flagship": "m",
     "magictheegg_SAS_bayou-excavator": "m",
-    "magictheegg_SAS_the-hollow-colossus": "m"
+    "magictheegg_SAS_the-hollow-colossus": "m",
+    "magictheegg_SAS_verdigris-reef-flagship": "m"
    }
   },
   "lmy6rdqw637j0q": {
