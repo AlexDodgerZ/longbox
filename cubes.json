@@ -1330,14 +1330,15 @@
    "name": "Top tier black 4+ sorceries",
    "target": 360,
    "created": 1798430997691,
-   "updated": 1798730206451,
+   "updated": 1798737407775,
    "cards": {
     "alexdodgerz_ADC_inevitable-return": "m",
     "magictheegg_AEX_initiation-ritual": "m",
     "magictheegg_BLD_night-of-the-plague": "m",
     "magictheegg_ICH_shadowed-history": "m",
     "magictheegg_KND_necrotic-duality": "m",
-    "magictheegg_MVA_end-of-an-era": "m"
+    "magictheegg_MVA_end-of-an-era": "m",
+    "magictheegg_SAS_scour-the-heap": "m"
    }
   },
   "lmy6rdqw62eoec": {
