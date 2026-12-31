@@ -2355,7 +2355,7 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798730190177,
+   "updated": 1798731771301,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
@@ -2372,7 +2372,8 @@
     "magictheegg_KND_nyoka-festerlord": "m",
     "magictheegg_KND_nkosi-enters-the-veil": "m",
     "magictheegg_KND_false-liege-of-luxury": "m",
-    "magictheegg_MVA_skitter-of-spiders": "m"
+    "magictheegg_MVA_skitter-of-spiders": "m",
+    "magictheegg_MSR_hydra-maw": "m"
    }
   },
   "lmy6rdqw64enw8": {
