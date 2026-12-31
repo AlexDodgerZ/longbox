@@ -1907,12 +1907,13 @@
    "name": "Mid tier red 1-3 enchantments",
    "target": 360,
    "created": 1798430997742,
-   "updated": 1798589991443,
+   "updated": 1798730359428,
    "cards": {
     "magictheegg_AEX_captains-chart": "m",
     "magictheegg_BLD_revelation-of-old-blood": "m",
     "magictheegg_ICH_eyes-of-the-hunter": "",
-    "magictheegg_KND_all-mothers-hostility": "m"
+    "magictheegg_KND_all-mothers-hostility": "m",
+    "magictheegg_MVA_recruitment-faire": "m"
    }
   },
   "lmy6rdqw63t9a5": {
