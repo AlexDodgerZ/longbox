@@ -2410,9 +2410,10 @@
    "name": "Top tier Esper cards",
    "target": 360,
    "created": 1798430997767,
-   "updated": 1798489973114,
+   "updated": 1798730729865,
    "cards": {
-    "magictheegg_GSC_vera-the-corrupted": "m"
+    "magictheegg_GSC_vera-the-corrupted": "m",
+    "magictheegg_MVA_syn-spectral-empress": "m"
    }
   },
   "lmy6rdqw64i8cw": {
