@@ -868,7 +868,7 @@
    "name": "Mid tier green 3-drops",
    "target": 360,
    "created": 1798430997662,
-   "updated": 1798730529731,
+   "updated": 1798730562801,
    "cards": {
     "magictheegg_AGH_seer-of-a-blue-future": "m",
     "magictheegg_AEX_attuned-archdruid": "m",
@@ -883,7 +883,8 @@
     "magictheegg_ICH_stalker-of-the-night": "m",
     "magictheegg_ICO_keeper-of-the-godhold": "m",
     "magictheegg_KND_budding-harmonist": "m",
-    "magictheegg_MVA_elder-of-the-arbor-song": "m"
+    "magictheegg_MVA_elder-of-the-arbor-song": "m",
+    "magictheegg_MVA_unflinching-forager": "m"
    }
   },
   "lmy6rdqw61lrlr": {
