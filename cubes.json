@@ -1556,10 +1556,11 @@
    "name": "Mid tier white planeswalkers/battles",
    "target": 360,
    "created": 1798430997711,
-   "updated": 1798551628810,
+   "updated": 1798729774978,
    "cards": {
     "magictheegg_AEX_admiraltus-the-reverent-king": "m",
-    "magictheegg_GSS_battle-for-castle-cay-the-royal-moors": ""
+    "magictheegg_GSS_battle-for-castle-cay-the-royal-moors": "",
+    "magictheegg_MVA_brie-daughter-of-the-council": "m"
    }
   },
   "lmy6rdqw62yfw3": {
