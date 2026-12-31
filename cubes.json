@@ -1722,10 +1722,11 @@
    "name": "Mid tier white artifacts",
    "target": 360,
    "created": 1798430997721,
-   "updated": 1798736545831,
+   "updated": 1798736598741,
    "cards": {
     "magictheegg_SAS_auto-rigger-transit": "m",
-    "magictheegg_SAS_mere-et-pere": "m"
+    "magictheegg_SAS_mere-et-pere": "m",
+    "magictheegg_SAS_sovereign-galleon": "m"
    }
   },
   "lmy6rdqw638keh": {
