@@ -1270,7 +1270,7 @@
    "name": "Top tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997690,
-   "updated": 1798730024829,
+   "updated": 1798731091676,
    "cards": {
     "alexdodgerz_ADC_certain-downfall": "m",
     "magictheegg_FAE_cauldron-of-sin": "m",
@@ -1279,7 +1279,8 @@
     "magictheegg_AGH_strip-search": "m",
     "magictheegg_ICO_perilous-brainwork": "",
     "magictheegg_KND_fall-prey-to-the-hunt": "m",
-    "magictheegg_MVA_hunt-for-the-truth": "m"
+    "magictheegg_MVA_hunt-for-the-truth": "m",
+    "magictheegg_MSR_riddle-of-the-crypt": "m"
    }
   },
   "lmy6rdqw62dd78": {
