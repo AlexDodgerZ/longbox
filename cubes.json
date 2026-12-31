@@ -1305,7 +1305,7 @@
    "name": "Top tier red 1-3 sorceries",
    "target": 360,
    "created": 1798430997692,
-   "updated": 1798730307042,
+   "updated": 1798731184042,
    "cards": {
     "alexdodgerz_ADC_ruminate": "m",
     "alexdodgerz_ADC_solar-bolt": "m",
@@ -1316,7 +1316,8 @@
     "magictheegg_GOD_push-too-far": "m",
     "magictheegg_GOD_taken-from-the-flames": "m",
     "magictheegg_ICH_hopes-dreams": "m",
-    "magictheegg_MVA_warped-visions": "m"
+    "magictheegg_MVA_warped-visions": "m",
+    "magictheegg_MSR_eccentric-visions": "m"
    }
   },
   "lmy6rdqw62fd58": {
