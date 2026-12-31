@@ -2505,10 +2505,11 @@
    "name": "Mid tier Grixis cards",
    "target": 360,
    "created": 1798430997778,
-   "updated": 1798553209175,
+   "updated": 1798730743248,
    "cards": {
     "magictheegg_AEX_crain-black-blooded": "m",
-    "magictheegg_GSS_captain-crain": "m"
+    "magictheegg_GSS_captain-crain": "m",
+    "magictheegg_MVA_odelia-driskelle": "m"
    }
   },
   "lmy6rdqw64t2l3": {
