@@ -2427,9 +2427,10 @@
    "name": "Top tier Jund cards",
    "target": 360,
    "created": 1798430997769,
-   "updated": 1798476992501,
+   "updated": 1798730755039,
    "cards": {
-    "magictheegg_AEX_xiong-mao-pathfinder": "m"
+    "magictheegg_AEX_xiong-mao-pathfinder": "m",
+    "magictheegg_MVA_aghar-the-last-dragonkin": "m"
    }
   },
   "lmy6rdqw64kydj": {
