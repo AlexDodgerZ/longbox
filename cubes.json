@@ -727,13 +727,14 @@
    "name": "Mid tier red 1-drops",
    "target": 360,
    "created": 1798430997654,
-   "updated": 1798730271184,
+   "updated": 1798731189087,
    "cards": {
     "alexdodgerz_ADC_stormkin-medium": "m",
     "magictheegg_AEX_herald-of-the-onslaught": "m",
     "magictheegg_GSS_mottled-snapwing": "m",
     "magictheegg_ICO_antiquities-hoarder": "m",
-    "magictheegg_MVA_goblin-fireshot": "m"
+    "magictheegg_MVA_goblin-fireshot": "m",
+    "magictheegg_MSR_maniacal-scourge": "m"
    }
   },
   "lmy6rdqw61dwrr": {
