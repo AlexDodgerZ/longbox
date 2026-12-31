@@ -1678,9 +1678,10 @@
    "name": "Top tier white artifacts",
    "target": 360,
    "created": 1798430997716,
-   "updated": 1798487696965,
+   "updated": 1798736628928,
    "cards": {
-    "magictheegg_FAU_honorbound": "m"
+    "magictheegg_FAU_honorbound": "m",
+    "magictheegg_SAS_port-pearl-flagship": "m"
    }
   },
   "lmy6rdqw6331gf": {
