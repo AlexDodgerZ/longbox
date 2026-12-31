@@ -312,11 +312,12 @@
    "name": "Top tier red 6+-drops",
    "target": 360,
    "created": 1798430997629,
-   "updated": 1798552391208,
+   "updated": 1798730447663,
    "cards": {
     "magictheegg_AEX_summit-crusher": "m",
     "magictheegg_GSS_the-butcher-of-bandura": "m",
-    "magictheegg_GSS_giradrus-the-cataclysm": "m"
+    "magictheegg_GSS_giradrus-the-cataclysm": "m",
+    "magictheegg_MVA_grigorhon-the-vast": "m"
    }
   },
   "lmy6rdqw60ondy": {
