@@ -2401,7 +2401,7 @@
    "name": "Mid tier WB cards",
    "target": 360,
    "created": 1798430997761,
-   "updated": 1798738735338,
+   "updated": 1798738745482,
    "cards": {
     "alexdodgerz_ADC_high-marshal-of-zephys": "m",
     "magictheegg_AGH_draining-chant": "m",
@@ -2423,7 +2423,8 @@
     "magictheegg_MVA_without-a-trace": "m",
     "magictheegg_MSR_acolyte-of-the-bloodvell": "",
     "magictheegg_MSR_bitter-incarcerator": "m",
-    "magictheegg_SAS_lymph-mechanist": "m"
+    "magictheegg_SAS_lymph-mechanist": "m",
+    "magictheegg_SAS_schematic-prodigy": "m"
    }
   },
   "lmy6rdqw64cln8": {
