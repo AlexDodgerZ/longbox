@@ -544,7 +544,7 @@
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798736834220,
+   "updated": 1798736867176,
    "cards": {
     "magictheegg_AEX_skyskipper": "m",
     "magictheegg_BLD_choir-minister": "m",
@@ -562,7 +562,8 @@
     "magictheegg_MVA_basilisk-trainer": "m",
     "magictheegg_MVA_belle-of-the-ball": "m",
     "magictheegg_MSR_mimic-of-the-stag": "m",
-    "magictheegg_SAS_abyssal-scuttler": "m"
+    "magictheegg_SAS_abyssal-scuttler": "m",
+    "magictheegg_SAS_helmsman-garriway": "m"
    }
   },
   "lmy6rdqw612gxc": {
