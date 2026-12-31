@@ -426,7 +426,7 @@
    "name": "Mid tier white 2-drops",
    "target": 360,
    "created": 1798430997637,
-   "updated": 1798736495453,
+   "updated": 1798736512346,
    "cards": {
     "alexdodgerz_ADC_lofty-eyed-youth": "m",
     "magictheegg_AEX_angora-paladin": "m",
@@ -452,7 +452,8 @@
     "magictheegg_MVA_continuum-tourist": "m",
     "magictheegg_MVA_count-cockatoo": "m",
     "magictheegg_MVA_snowfield-sentry": "m",
-    "magictheegg_SAS_skystream-lookout": "m"
+    "magictheegg_SAS_skystream-lookout": "m",
+    "magictheegg_SAS_zephyr-trailblazer": "m"
    }
   },
   "lmy6rdqw60w92i": {
@@ -1869,7 +1870,7 @@
    "name": "Mid tier white 1-3 enchantments",
    "target": 360,
    "created": 1798430997736,
-   "updated": 1798736077932,
+   "updated": 1798736510428,
    "cards": {
     "alexdodgerz_ADC_chasing-the-horizon": "m",
     "alexdodgerz_ADC_settling-down": "m",
@@ -1880,7 +1881,8 @@
     "magictheegg_GSS_ataxia": "m",
     "magictheegg_GSS_another-mans-treasure": "m",
     "magictheegg_KND_united-we-stand": "m",
-    "magictheegg_SAS_best-laid-plans": "m"
+    "magictheegg_SAS_best-laid-plans": "m",
+    "magictheegg_SAS_trial-of-the-deepbrine": "m"
    }
   },
   "lmy6rdqw63n54o": {
