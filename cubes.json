@@ -1578,7 +1578,7 @@
    "name": "Mid tier blue planeswalkers/battles",
    "target": 360,
    "created": 1798430997712,
-   "updated": 1798554783776,
+   "updated": 1798730005180,
    "cards": {
     "magictheegg_AEX_froggle-myopic-prophet": "m",
     "magictheegg_AEX_herrea-the-stars-muse": "m",
@@ -1586,7 +1586,8 @@
     "magictheegg_AEX_ingwei-aqueous-shaper": "m",
     "magictheegg_FAU_herrea-celestial-queen": "m",
     "magictheegg_GLC_veshaa-twins-tundraborn": "m",
-    "magictheegg_ICH_urza-unbound-by-time": "m"
+    "magictheegg_ICH_urza-unbound-by-time": "m",
+    "magictheegg_MVA_kritch-lab-rat": "m"
    }
   },
   "lmy6rdqw62zxk6": {
