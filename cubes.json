@@ -532,17 +532,18 @@
    "name": "Mid tier blue 1-drops",
    "target": 360,
    "created": 1798430997642,
-   "updated": 1798589274087,
+   "updated": 1798736832487,
    "cards": {
     "magictheegg_KND_croaking-chronicler": "",
-    "magictheegg_KND_sophic-augur-days-of-yore": "m"
+    "magictheegg_KND_sophic-augur-days-of-yore": "m",
+    "magictheegg_SAS_sunken-minstrel": "m"
    }
   },
   "lmy6rdqw611kql": {
    "name": "Mid tier blue 2-drops",
    "target": 360,
    "created": 1798430997643,
-   "updated": 1798731008525,
+   "updated": 1798736834220,
    "cards": {
     "magictheegg_AEX_skyskipper": "m",
     "magictheegg_BLD_choir-minister": "m",
@@ -559,7 +560,8 @@
     "magictheegg_KND_illusion-evoker-twilit-dream": "m",
     "magictheegg_MVA_basilisk-trainer": "m",
     "magictheegg_MVA_belle-of-the-ball": "m",
-    "magictheegg_MSR_mimic-of-the-stag": "m"
+    "magictheegg_MSR_mimic-of-the-stag": "m",
+    "magictheegg_SAS_abyssal-scuttler": "m"
    }
   },
   "lmy6rdqw612gxc": {
