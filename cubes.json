@@ -2093,7 +2093,7 @@
    "name": "Top tier UB cards",
    "target": 360,
    "created": 1798430997747,
-   "updated": 1798590551983,
+   "updated": 1798738532022,
    "cards": {
     "alexdodgerz_ADC_baleful-propheseer": "m",
     "magictheegg_AEX_abyxya-danithra-baroness": "m",
@@ -2104,7 +2104,8 @@
     "magictheegg_GSS_touch-of-the-omen": "m",
     "magictheegg_GSM_the-bones-and-the-brine": "m",
     "magictheegg_KND_baneful-seer-malefic-touch": "m",
-    "magictheegg_KND_yusi-the-sable-crow-screeching-umbra": "m"
+    "magictheegg_KND_yusi-the-sable-crow-screeching-umbra": "m",
+    "magictheegg_SAS_baleful-squall": "m"
    }
   },
   "lmy6rdqw63y203": {
