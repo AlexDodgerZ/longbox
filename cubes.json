@@ -985,7 +985,7 @@
    "name": "Mid tier green 4-drops",
    "target": 360,
    "created": 1798430997663,
-   "updated": 1798590372698,
+   "updated": 1798765975536,
    "cards": {
     "alexdodgerz_ADC_patient-grakthid": "m",
     "magictheegg_AGH_mimic-of-the-python": "m",
@@ -997,7 +997,8 @@
     "magictheegg_ICH_akna-god-of-the-wild": "m",
     "magictheegg_ICO_brackish-hydra": "m",
     "magictheegg_ICO_uthrun-devotee": "m",
-    "magictheegg_KND_horde-historian": "m"
+    "magictheegg_KND_horde-historian": "m",
+    "magictheegg_ATR_verdure-shaper": "m"
    }
   },
   "lmy6rdqw61mq3v": {
