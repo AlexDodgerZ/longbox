@@ -165,12 +165,13 @@
    "name": "Top tier blue 6+-drops",
    "target": 360,
    "created": 1798430997617,
-   "updated": 1798763841501,
+   "updated": 1798763857322,
    "cards": {
     "magictheegg_GOD_winterlight-cavalry": "m",
     "magictheegg_ICO_curio-antiquary": "m",
     "magictheegg_SAS_silversea-archfiend": "m",
-    "magictheegg_ATR_astral-seamstress": "m"
+    "magictheegg_ATR_astral-seamstress": "m",
+    "magictheegg_ATR_watchers-on-high": "m"
    }
   },
   "lmy6rdqw60c2ms": {
