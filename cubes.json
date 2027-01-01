@@ -3052,7 +3052,7 @@
    "name": "Top tier colorless lands",
    "target": 360,
    "created": 1798430997794,
-   "updated": 1798766581653,
+   "updated": 1798766586950,
    "cards": {
     "alexdodgerz_ADC_cloudskate-wave": "m",
     "magictheegg_FAU_seeping-crater": "m",
@@ -3063,7 +3063,8 @@
     "magictheegg_KND_warped-wilds-distortion": "m",
     "magictheegg_MVA_hive-of-legs": "m",
     "magictheegg_SAS_king-krakens-lair": "m",
-    "magictheegg_ATR_tower-of-measure": "m"
+    "magictheegg_ATR_tower-of-measure": "m",
+    "magictheegg_ATR_war-scarred-remnants": "m"
    }
   },
   "lmy6rdqw659mv2": {
