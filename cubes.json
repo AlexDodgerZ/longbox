@@ -1296,7 +1296,7 @@
    "name": "Mid tier green 1-3 instants",
    "target": 360,
    "created": 1798430997684,
-   "updated": 1798738387051,
+   "updated": 1798765843982,
    "cards": {
     "magictheegg_AEX_riverbank-ambush": "m",
     "magictheegg_BLD_quicksilver-reflex": "m",
@@ -1305,7 +1305,8 @@
     "magictheegg_GOD_mans-best-friend": "m",
     "magictheegg_GSS_ram": "m",
     "magictheegg_MSR_unprecedented-stature": "m",
-    "magictheegg_SAS_throttled-salvo": "m"
+    "magictheegg_SAS_throttled-salvo": "m",
+    "magictheegg_ATR_defile-pious-halls": "m"
    }
   },
   "lmy6rdqw62716m": {
