@@ -915,7 +915,7 @@
    "name": "Mid tier green 1-drops",
    "target": 360,
    "created": 1798430997660,
-   "updated": 1798488390068,
+   "updated": 1798765809970,
    "cards": {
     "magictheegg_AEX_rime-leopard": "m",
     "magictheegg_AOD_slithering-shredder": "",
@@ -923,7 +923,8 @@
     "magictheegg_FAE_fungahydra": "m",
     "magictheegg_FAE_wistari-shepherd-of-flora": "m",
     "magictheegg_FAE_wriwth-ranger": "m",
-    "magictheegg_FAU_westwind-outrider": "m"
+    "magictheegg_FAU_westwind-outrider": "m",
+    "magictheegg_ATR_skys-eye-recruit": "m"
    }
   },
   "lmy6rdqw61jkvq": {
