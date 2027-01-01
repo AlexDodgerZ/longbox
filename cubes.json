@@ -1021,7 +1021,7 @@
    "name": "Top tier blue 1-3 instants",
    "target": 360,
    "created": 1798430997668,
-   "updated": 1798737018141,
+   "updated": 1798763617883,
    "cards": {
     "magictheegg_AEX_maritime-order": "m",
     "magictheegg_BLD_commune-with-ebrietas": "m",
@@ -1034,7 +1034,8 @@
     "magictheegg_MSR_repress": "m",
     "magictheegg_SAS_abrupt-teleportation": "m",
     "magictheegg_SAS_calibrate-the-cogworks": "m",
-    "magictheegg_SAS_offshore-assignment": "m"
+    "magictheegg_SAS_offshore-assignment": "m",
+    "magictheegg_ATR_ingweis-artistry": "m"
    }
   },
   "lmy6rdqw61r4tu": {
