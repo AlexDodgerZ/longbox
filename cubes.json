@@ -2759,9 +2759,10 @@
    "name": "Top tier Jeskai cards",
    "target": 360,
    "created": 1798430997774,
-   "updated": 1798590803936,
+   "updated": 1798766448043,
    "cards": {
-    "magictheegg_KND_the-kundege-oath": "m"
+    "magictheegg_KND_the-kundege-oath": "m",
+    "magictheegg_ATR_the-fire-and-the-flood": "m"
    }
   },
   "lmy6rdqw64p5kh": {
