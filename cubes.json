@@ -2323,7 +2323,7 @@
    "name": "Top tier BG cards",
    "target": 360,
    "created": 1798430997753,
-   "updated": 1798766356582,
+   "updated": 1798766363208,
    "cards": {
     "alexdodgerz_ADC_natural-disaster": "m",
     "magictheegg_AGH_arboreal-contortion": "m",
@@ -2345,7 +2345,8 @@
     "magictheegg_MSR_proclamation-of-vetrayel": "m",
     "magictheegg_SAS_sea-queens-conch": "m",
     "magictheegg_SAS_rancorous-puppeteer": "m",
-    "magictheegg_ATR_iris-crypt-reaper": "m"
+    "magictheegg_ATR_iris-crypt-reaper": "m",
+    "magictheegg_ATR_pestilent-lieutenant": "m"
    }
   },
   "lmy6rdqw644kg4": {
