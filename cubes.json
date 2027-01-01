@@ -1960,11 +1960,12 @@
    "name": "Top tier red 1-3 enchantments",
    "target": 360,
    "created": 1798430997732,
-   "updated": 1798554961707,
+   "updated": 1798765685453,
    "cards": {
     "magictheegg_FAU_high-tower-gricz": "m",
     "magictheegg_GOD_trail-of-blood": "m",
-    "magictheegg_ICH_eyes-of-the-hunter": "m"
+    "magictheegg_ICH_eyes-of-the-hunter": "m",
+    "magictheegg_ATR_the-liberated-onslaught": "m"
    }
   },
   "lmy6rdqw63j435": {
@@ -2083,14 +2084,15 @@
    "name": "Mid tier red 1-3 enchantments",
    "target": 360,
    "created": 1798430997742,
-   "updated": 1798764129066,
+   "updated": 1798765685075,
    "cards": {
     "magictheegg_AEX_captains-chart": "m",
     "magictheegg_BLD_revelation-of-old-blood": "m",
     "magictheegg_ICH_eyes-of-the-hunter": "",
     "magictheegg_KND_all-mothers-hostility": "m",
     "magictheegg_MVA_recruitment-faire": "m",
-    "magictheegg_ATR_hollow-yew-halo": "m"
+    "magictheegg_ATR_hollow-yew-halo": "m",
+    "magictheegg_ATR_the-liberated-onslaught": ""
    }
   },
   "lmy6rdqw63t9a5": {
