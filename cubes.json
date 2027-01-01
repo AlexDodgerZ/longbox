@@ -522,7 +522,7 @@
    "name": "Mid tier white 5-drops",
    "target": 360,
    "created": 1798430997640,
-   "updated": 1798730963628,
+   "updated": 1798763454350,
    "cards": {
     "magictheegg_BLD_annalise-vileblood-queen": "m",
     "magictheegg_FAU_fae-court-councilor-conclave-conscription": "m",
@@ -531,7 +531,8 @@
     "magictheegg_ICH_adjudicator-of-the-gods": "m",
     "magictheegg_KND_rescue-strix": "m",
     "magictheegg_MVA_sheil-academy-partisan": "m",
-    "magictheegg_MSR_grand-arsenal-of-the-keep": "m"
+    "magictheegg_MSR_grand-arsenal-of-the-keep": "m",
+    "magictheegg_ATR_empyrean-challenger": "m"
    }
   },
   "lmy6rdqw60z7vq": {
