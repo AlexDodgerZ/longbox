@@ -1482,12 +1482,13 @@
    "name": "Top tier green 4+ sorceries",
    "target": 360,
    "created": 1798430997695,
-   "updated": 1798552662752,
+   "updated": 1798765944160,
    "cards": {
     "alexdodgerz_ADC_green-air-mandate": "m",
     "magictheegg_AOD_beastcall-beastfall": "m",
     "magictheegg_GSS_the-roil-stakes-its-claim": "m",
-    "magictheegg_GSS_growth-of-arbre-mere": "m"
+    "magictheegg_GSS_growth-of-arbre-mere": "m",
+    "magictheegg_ATR_mantra-of-ferocity": "m"
    }
   },
   "lmy6rdqw62i6p5": {
