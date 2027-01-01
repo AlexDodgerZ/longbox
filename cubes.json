@@ -1024,7 +1024,7 @@
    "name": "Mid tier green 6+-drops",
    "target": 360,
    "created": 1798430997665,
-   "updated": 1798560606316,
+   "updated": 1798766030622,
    "cards": {
     "magictheegg_BLD_giant-fishman": "m",
     "magictheegg_FAU_wriwth-oaken-elder": "m",
@@ -1034,7 +1034,8 @@
     "magictheegg_GOD_mammoth-herd": "m",
     "magictheegg_ICH_dragon-of-the-cuahuitl": "m",
     "magictheegg_ICO_territorial-hydra": "m",
-    "magictheegg_ICO_selidith-the-hunger": "m"
+    "magictheegg_ICO_selidith-the-hunger": "m",
+    "magictheegg_ATR_grotweaver": "m"
    }
   },
   "lmy6rdqw61oe9w": {
