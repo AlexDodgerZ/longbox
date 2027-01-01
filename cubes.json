@@ -1628,12 +1628,13 @@
    "name": "Mid tier red 4+ sorceries",
    "target": 360,
    "created": 1798430997703,
-   "updated": 1798552375520,
+   "updated": 1798765727450,
    "cards": {
     "magictheegg_FAE_raucous-eruption": "m",
     "magictheegg_FAU_burning-at-castle-jhalach": "m",
     "magictheegg_GLC_splinter-symmetry": "",
-    "magictheegg_GSS_formation-of-merida": "m"
+    "magictheegg_GSS_formation-of-merida": "m",
+    "magictheegg_ATR_hoard": "m"
    }
   },
   "lmy6rdqw62qxak": {
