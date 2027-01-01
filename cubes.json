@@ -667,12 +667,13 @@
    "name": "Mid tier black 1-drops",
    "target": 360,
    "created": 1798430997648,
-   "updated": 1798730017080,
+   "updated": 1798763898889,
    "cards": {
     "magictheegg_FAU_rafter-dastard": "m",
     "magictheegg_GLC_sootland-scourge": "m",
     "magictheegg_KND_highland-huntress": "m",
-    "magictheegg_MVA_blackthorn-knight": "m"
+    "magictheegg_MVA_blackthorn-knight": "m",
+    "magictheegg_ATR_shadow-lancer": "m"
    }
   },
   "lmy6rdqw617cca": {
