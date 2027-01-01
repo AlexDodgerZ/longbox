@@ -807,7 +807,7 @@
    "name": "Mid tier red 2-drops",
    "target": 360,
    "created": 1798430997655,
-   "updated": 1798764148652,
+   "updated": 1798765556809,
    "cards": {
     "magictheegg_AGH_expert-gemworker": "m",
     "magictheegg_AEX_floe-prowler": "m",
@@ -828,7 +828,8 @@
     "magictheegg_KND_twirling-duelist": "m",
     "magictheegg_SAS_galvanic-ruffian": "m",
     "magictheegg_ATR_bearer-of-the-blood-chalice": "m",
-    "magictheegg_ATR_conflagrant-legionnaire": "m"
+    "magictheegg_ATR_conflagrant-legionnaire": "m",
+    "magictheegg_ATR_perfervid-oracle": "m"
    }
   },
   "lmy6rdqw61ewn1": {
