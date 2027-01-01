@@ -2979,7 +2979,7 @@
    "name": "Top tier single lands",
    "target": 360,
    "created": 1798430997790,
-   "updated": 1798766575040,
+   "updated": 1798766577672,
    "cards": {
     "magictheegg_FAE_desolate-mire": "m",
     "magictheegg_FAE_simmering-lava-pit": "m",
@@ -2989,7 +2989,8 @@
     "magictheegg_ATR_gloom-stone-path": "m",
     "magictheegg_ATR_lunar-beck-path": "m",
     "magictheegg_ATR_mystic-arbor-path": "m",
-    "magictheegg_ATR_painted-cliff-path": "m"
+    "magictheegg_ATR_painted-cliff-path": "m",
+    "magictheegg_ATR_paper-birch-path": "m"
    }
   },
   "lmy6rdqw6559tp": {
