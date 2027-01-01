@@ -1673,7 +1673,7 @@
    "name": "Mid tier green 4+ sorceries",
    "target": 360,
    "created": 1798430997705,
-   "updated": 1798766016656,
+   "updated": 1798766048462,
    "cards": {
     "alexdodgerz_ADC_lifes-resurgence": "m",
     "magictheegg_BLD_beasthoods-clutches": "m",
@@ -1682,7 +1682,8 @@
     "magictheegg_ICO_hinterland-ceremony": "m",
     "magictheegg_ICO_scour-the-nest": "m",
     "magictheegg_ICO_verdant-tactics": "",
-    "magictheegg_ATR_arboreal-embrace": "m"
+    "magictheegg_ATR_arboreal-embrace": "m",
+    "magictheegg_ATR_behold-the-aeons": "m"
    }
   },
   "lmy6rdqw62s5c3": {
