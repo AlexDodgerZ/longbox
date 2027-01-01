@@ -128,11 +128,12 @@
    "name": "Top tier blue 3-drops",
    "target": 360,
    "created": 1798430997614,
-   "updated": 1798763732993,
+   "updated": 1798763766758,
    "cards": {
     "magictheegg_FAU_powder-scatterer": "m",
     "magictheegg_GSS_cloudbreacher": "m",
-    "magictheegg_ATR_panya-swift-and-sure": "m"
+    "magictheegg_ATR_panya-swift-and-sure": "m",
+    "magictheegg_ATR_selenic-augur": "m"
    }
   },
   "lmy6rdqw609gzl": {
