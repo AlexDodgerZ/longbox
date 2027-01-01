@@ -2865,14 +2865,15 @@
    "name": "Top tier colorless creature cards",
    "target": 360,
    "created": 1798430997786,
-   "updated": 1798590911646,
+   "updated": 1798766531907,
    "cards": {
     "alexdodgerz_ADC_voldoran-remodeler": "m",
     "magictheegg_GLC_whiptail-masticore": "",
     "magictheegg_ICO_uplifting-thopter": "m",
     "magictheegg_ICO_chitinous-escort": "m",
     "magictheegg_KND_ocular-parasite": "m",
-    "magictheegg_KND_silt-shrieker": "m"
+    "magictheegg_KND_silt-shrieker": "m",
+    "magictheegg_ATR_oracle-of-azumoth": "m"
    }
   },
   "lmy6rdqw651vjf": {
