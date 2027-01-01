@@ -1048,13 +1048,14 @@
    "name": "Top tier blue 4+ instants",
    "target": 360,
    "created": 1798430997669,
-   "updated": 1798589553491,
+   "updated": 1798763812524,
    "cards": {
     "magictheegg_BLD_fleeting-contact": "m",
     "magictheegg_FAU_breach-the-clouds": "m",
     "magictheegg_GSS_waveshaping": "m",
     "magictheegg_ICO_veritanoss-command": "m",
-    "magictheegg_KND_sundry-revelations": "m"
+    "magictheegg_KND_sundry-revelations": "m",
+    "magictheegg_ATR_saviors-quandary": "m"
    }
   },
   "lmy6rdqw61s059": {
