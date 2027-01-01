@@ -1359,7 +1359,7 @@
    "name": "Top tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997690,
-   "updated": 1798737301773,
+   "updated": 1798763892738,
    "cards": {
     "alexdodgerz_ADC_certain-downfall": "m",
     "magictheegg_FAE_cauldron-of-sin": "m",
@@ -1372,7 +1372,8 @@
     "magictheegg_MSR_riddle-of-the-crypt": "m",
     "magictheegg_SAS_swashbuckle": "m",
     "magictheegg_SAS_dead-cell-protocol": "m",
-    "magictheegg_SAS_process-slag": "m"
+    "magictheegg_SAS_process-slag": "m",
+    "magictheegg_ATR_mantra-of-necrosis": ""
    }
   },
   "lmy6rdqw62dd78": {
@@ -1530,7 +1531,7 @@
    "name": "Mid tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997700,
-   "updated": 1798730147766,
+   "updated": 1798763893330,
    "cards": {
     "alexdodgerz_ADC_black-storm-mandate": "m",
     "alexdodgerz_ADC_voldoras-collapse": "m",
@@ -1552,7 +1553,8 @@
     "magictheegg_KND_as-the-king-decrees": "m",
     "magictheegg_KND_visions-of-the-uprising": "m",
     "magictheegg_MVA_grave-mistake": "m",
-    "magictheegg_MVA_illicit-studies": "m"
+    "magictheegg_MVA_illicit-studies": "m",
+    "magictheegg_ATR_mantra-of-necrosis": "m"
    }
   },
   "lmy6rdqw62nfap": {
