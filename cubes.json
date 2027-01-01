@@ -371,14 +371,15 @@
    "name": "Top tier green 2-drops",
    "target": 360,
    "created": 1798430997631,
-   "updated": 1798738266407,
+   "updated": 1798765886481,
    "cards": {
     "magictheegg_FAU_glyris-greenhorn-deepwood-ranger": "m",
     "magictheegg_GSC_greenglade-bugler": "m",
     "magictheegg_GLC_bloom-protector": "m",
     "magictheegg_GSS_fathoms-spearhunter": "m",
     "magictheegg_ICO_shriving-piper": "m",
-    "magictheegg_SAS_sworn-reefguard": "m"
+    "magictheegg_SAS_sworn-reefguard": "m",
+    "magictheegg_ATR_wilderwarper": "m"
    }
   },
   "lmy6rdqw60qt5t": {
