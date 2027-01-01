@@ -1340,11 +1340,12 @@
    "name": "Top tier blue 4+ sorceries",
    "target": 360,
    "created": 1798430997689,
-   "updated": 1798737058127,
+   "updated": 1798763783260,
    "cards": {
     "magictheegg_GSS_the-silversea-swirls": "m",
     "magictheegg_KND_skin-to-stone": "m",
-    "magictheegg_SAS_tinkerers-trial": "m"
+    "magictheegg_SAS_tinkerers-trial": "m",
+    "magictheegg_ATR_better-thy-ken": "m"
    }
   },
   "lmy6rdqw62cwyb": {
