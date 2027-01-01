@@ -622,12 +622,13 @@
    "name": "Mid tier blue 4-drops",
    "target": 360,
    "created": 1798430997645,
-   "updated": 1798589474928,
+   "updated": 1798763792648,
    "cards": {
     "magictheegg_BLD_provost-willem": "m",
     "magictheegg_ICO_eye-of-the-obelisk": "m",
     "magictheegg_ICO_vizier-of-many-ends": "m",
-    "magictheegg_KND_aspiring-astronomer": "m"
+    "magictheegg_KND_aspiring-astronomer": "m",
+    "magictheegg_ATR_prismatic-nightjar": "m"
    }
   },
   "lmy6rdqw614aba": {
