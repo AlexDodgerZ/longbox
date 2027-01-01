@@ -1360,7 +1360,7 @@
    "name": "Top tier black 1-3 sorceries",
    "target": 360,
    "created": 1798430997690,
-   "updated": 1798763892738,
+   "updated": 1798763919121,
    "cards": {
     "alexdodgerz_ADC_certain-downfall": "m",
     "magictheegg_FAE_cauldron-of-sin": "m",
@@ -1374,7 +1374,8 @@
     "magictheegg_SAS_swashbuckle": "m",
     "magictheegg_SAS_dead-cell-protocol": "m",
     "magictheegg_SAS_process-slag": "m",
-    "magictheegg_ATR_mantra-of-necrosis": ""
+    "magictheegg_ATR_mantra-of-necrosis": "",
+    "magictheegg_ATR_extinguish-legacies": "m"
    }
   },
   "lmy6rdqw62dd78": {
