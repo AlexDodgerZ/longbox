@@ -2588,7 +2588,7 @@
    "name": "Mid tier BG cards",
    "target": 360,
    "created": 1798430997763,
-   "updated": 1798766370224,
+   "updated": 1798766392500,
    "cards": {
     "alexdodgerz_ADC_murkspace-shade": "m",
     "magictheegg_AGH_corpse-dredger": "m",
@@ -2608,7 +2608,8 @@
     "magictheegg_MVA_skitter-of-spiders": "m",
     "magictheegg_MSR_hydra-maw": "m",
     "magictheegg_SAS_greensea-savage": "m",
-    "magictheegg_ATR_wickerwretch": "m"
+    "magictheegg_ATR_wickerwretch": "m",
+    "magictheegg_ATR_oakblight-sage": "m"
    }
   },
   "lmy6rdqw64enw8": {
