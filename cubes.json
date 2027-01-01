@@ -1274,7 +1274,7 @@
    "name": "Top tier white 1-3 sorceries",
    "target": 360,
    "created": 1798430997686,
-   "updated": 1798588915899,
+   "updated": 1798763213610,
    "cards": {
     "magictheegg_AGH_sacred-harmony": "m",
     "magictheegg_BLD_the-hunt-begins-anew": "m",
@@ -1282,7 +1282,8 @@
     "magictheegg_GOD_journey-unending": "m",
     "magictheegg_ICO_judgment-of-the-tiranos": "m",
     "magictheegg_KND_channel-the-microcosmos": "m",
-    "magictheegg_KND_begone": "m"
+    "magictheegg_KND_begone": "m",
+    "magictheegg_ATR_become-faceless": "m"
    }
   },
   "lmy6rdqw629av7": {
